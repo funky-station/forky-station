@@ -1,6 +1,64 @@
 ﻿# Revealed only while the manager wire is cut
 
 - type: document
+  id: DocMemoAssistant
+  name: doc-memo-assistant-name
+  description: doc-memo-assistant-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: assistant_memo.txt
+
+- type: document
+  id: DocMemoAutoma
+  name: doc-memo-automa-name
+  description: doc-memo-automa-desc
+  category: DocCatUnregulatedForms
+  paperPrototype: Paper
+  contentFileName: automa_memo.txt
+
+- type: document
+  id: DocMemoCommandMaid
+  name: doc-memo-command-maid-name
+  description: doc-memo-command-maid-desc
+  category: DocCatUnregulatedForms
+  paperPrototype: Paper
+  contentFileName: command_maid_memo.txt
+
+- type: document
+  id: DocMemoMime
+  name: doc-memo-mime-name
+  description: doc-memo-mime-desc
+  category: DocCatUnregulatedForms
+  paperPrototype: Paper
+  contentFileName: mime_memo.txt
+
+- type: document
+  id: DocMemoPartyMaker
+  name: doc-memo-party-maker-name
+  description: doc-memo-party-maker-desc
+  category: DocCatUnregulatedForms
+  paperPrototype: Paper
+  contentFileName: party_maker_memo.txt
+
+- type: document
+  id: DocMemoSecurityClown
+  name: doc-memo-security-clown-name
+  description: doc-memo-security-clown-desc
+  category: DocCatUnregulatedForms
+  paperPrototype: Paper
+  contentFileName: security_clown_memo.txt
+  access:
+  - Security
+
+- type: document
+  id: DocMemoUnknown
+  name: doc-memo-unknown-name
+  description: doc-memo-unknown-desc
+  category: DocCatUnregulatedForms
+  paperPrototype: Paper
+  contentFileName: unknown_memo.txt
+
+- type: document
   id: DocXOMurder
   name: doc-xo-murder-name
   description: doc-xo-murder-desc

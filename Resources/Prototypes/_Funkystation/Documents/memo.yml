@@ -1,0 +1,437 @@
+- type: document
+  id: DocMemoBartender
+  name: doc-memo-bartender-name
+  description: doc-memo-bartender-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: bartender_memo.txt
+
+- type: document
+  id: DocMemoBotanist
+  name: doc-memo-botanist-name
+  description: doc-memo-botanist-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: botanist_memo.txt
+
+- type: document
+  id: DocMemoCaptain
+  name: doc-memo-captain-name
+  description: doc-memo-captain-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: captain_memo.txt
+  access:
+  - Captain
+
+- type: document
+  id: DocMemoCargoTechnician
+  name: doc-memo-cargo-technician-name
+  description: doc-memo-cargo-technician-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: cargo_technician_memo.txt
+
+- type: document
+  id: DocMemoCCI
+  name: doc-memo-cci-name
+  description: doc-memo-cci-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: cci_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoCCO
+  name: doc-memo-cco-name
+  description: doc-memo-cco-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: cco_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoCCQO
+  name: doc-memo-ccqo-name
+  description: doc-memo-ccqo-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: ccqo_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoCE
+  name: doc-memo-ce-name
+  description: doc-memo-ce-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: ce_memo.txt
+  access:
+  - ChiefEngineer
+
+- type: document
+  id: DocMemoChaplain
+  name: doc-memo-chaplain-name
+  description: doc-memo-chaplain-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: chaplain_memo.txt
+
+- type: document
+  id: DocMemoChef
+  name: doc-memo-chef-name
+  description: doc-memo-chef-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: chef_memo.txt
+
+- type: document
+  id: DocMemoChemist
+  name: doc-memo-chemist-name
+  description: doc-memo-chemist-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: chemist_memo.txt
+
+- type: document
+  id: DocMemoClown
+  name: doc-memo-clown-name
+  description: doc-memo-clown-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: clown_memo.txt
+
+- type: document
+  id: DocMemoCommandant
+  name: doc-memo-commandant-name
+  description: doc-memo-commandant-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: commandant_memo.txt
+  access:
+  - HeadOfSecurity # TODO: Replace this with Commandant when that gets added
+
+- type: document
+  id: DocMemoCL
+  name: doc-memo-cl-name
+  description: doc-memo-cl-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: cl_memo.txt
+  access:
+  - Corporate
+
+- type: document
+  id: DocMemoCMO
+  name: doc-memo-cmo-name
+  description: doc-memo-cmo-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: cmo_memo.txt
+  access:
+  - ChiefMedicalOfficer
+
+- type: document
+  id: DocMemoCourier
+  name: doc-memo-courier-name
+  description: doc-memo-courier-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: courier_memo.txt
+
+- type: document
+  id: DocMemoDeathSquad
+  name: doc-memo-death-squad-name
+  description: doc-memo-death-squad-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: death_squad_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoDetective
+  name: doc-memo-detective-name
+  description: doc-memo-detective-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: detective_memo.txt
+  access:
+  - Detective
+
+- type: document
+  id: DocMemoERTChaplain
+  name: doc-memo-ert-chaplain-name
+  description: doc-memo-ert-chaplain-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: ert_chaplain_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoERTEngineer
+  name: doc-memo-ert-engineer-name
+  description: doc-memo-ert-engineer-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: ert_engineer_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoERTJanitor
+  name: doc-memo-ert-janitor-name
+  description: doc-memo-ert-janitor-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: ert_janitor_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoERTLeader
+  name: doc-memo-ert-leader-name
+  description: doc-memo-ert-leader-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: ert_leader_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoERTMedic
+  name: doc-memo-ert-medic-name
+  description: doc-memo-ert-medic-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: ert_medic_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoERTSecurityOfficer
+  name: doc-memo-ert-security-officer-name
+  description: doc-memo-ert-security-officer-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: ert_security_officer_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoFitnessInstructor
+  name: doc-memo-fitness-instructor-name
+  description: doc-memo-fitness-instructor-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: fitness_instructor_memo.txt
+
+- type: document
+  id: DocMemoHD
+  name: doc-memo-hd-name
+  description: doc-memo-hd-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: hd_memo.txt
+  access:
+  - HospitalityDirector
+
+- type: document
+  id: DocMemoIAA
+  name: doc-memo-iaa-name
+  description: doc-memo-iaa-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: iaa_memo.txt
+  access:
+  - InternalAffairs
+
+- type: document
+  id: DocMemoJanitor
+  name: doc-memo-janitor-name
+  description: doc-memo-janitor-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: janitor_memo.txt
+
+- type: document
+  id: DocMemoLibrarian
+  name: doc-memo-librarian-name
+  description: doc-memo-librarian-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: librarian_memo.txt
+
+- type: document
+  id: DocMemoLieutenant
+  name: doc-memo-lieutenant-name
+  description: doc-memo-lieutenant-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: lieutenant_memo.txt
+  access:
+  - Security
+
+- type: document
+  id: DocMemoMagistrate
+  name: doc-memo-magistrate-name
+  description: doc-memo-magistrate-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: magistrate_memo.txt
+  access:
+  - Magistrate
+
+- type: document
+  id: DocMemoMedicalDoctor
+  name: doc-memo-medical-doctor-name
+  description: doc-memo-medical-doctor-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: medical_doctor_memo.txt
+
+- type: document
+  id: DocMemoMedicalIntern
+  name: doc-memo-medical-intern-name
+  description: doc-memo-medical-intern-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: medical_intern_memo.txt
+
+- type: document
+  id: DocMemoMusician
+  name: doc-memo-musician-name
+  description: doc-memo-musician-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: musician_memo.txt
+
+- type: document
+  id: DocMemoNCT
+  name: doc-memo-nct-name
+  description: doc-memo-nct-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: nct_memo.txt
+  access:
+  - CentralCommand
+
+- type: document
+  id: DocMemoParamedic
+  name: doc-memo-paramedic-name
+  description: doc-memo-paramedic-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: paramedic_memo.txt
+
+- type: document
+  id: DocMemoPsychologist
+  name: doc-memo-psychologist-name
+  description: doc-memo-psychologist-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: psychologist_memo.txt
+
+- type: document
+  id: DocMemoQM
+  name: doc-memo-qm-name
+  description: doc-memo-qm-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: qm_memo.txt
+  access:
+  - Quartermaster
+
+- type: document
+  id: DocMemoRD
+  name: doc-memo-rd-name
+  description: doc-memo-rd-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: rd_memo.txt
+  access:
+  - ResearchDirector
+
+- type: document
+  id: DocMemoResearchAssistant
+  name: doc-memo-research-assistant-name
+  description: doc-memo-research-assistant-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: research_assistant_memo.txt
+
+- type: document
+  id: DocMemoScientist
+  name: doc-memo-scientist-name
+  description: doc-memo-scientist-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: scientist_memo.txt
+
+- type: document
+  id: DocMemoSecurityCadet
+  name: doc-memo-security-cadet-name
+  description: doc-memo-security-cadet-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: security_cadet_memo.txt
+  access:
+  - Security
+
+- type: document
+  id: DocMemoSecurityOfficer
+  name: doc-memo-security-officer-name
+  description: doc-memo-security-officer-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: security_officer_memo.txt
+  access:
+  - Security
+
+- type: document
+  id: DocMemoServiceWorker
+  name: doc-memo-service-worker-name
+  description: doc-memo-service-worker-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: service_worker_memo.txt
+
+- type: document
+  id: DocMemoStationEngineer
+  name: doc-memo-station-engineer-name
+  description: doc-memo-station-engineer-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: station_engineer_memo.txt
+
+- type: document
+  id: DocMemoTechnicalAssistant
+  name: doc-memo-technical-assistant-name
+  description: doc-memo-technical-assistant-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: technical_assistant_memo.txt
+
+- type: document
+  id: DocMemoWarden
+  name: doc-memo-warden-name
+  description: doc-memo-warden-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: warden_memo.txt
+  access:
+  - Armory
+
+- type: document
+  id: DocMemoXO
+  name: doc-memo-xo-name
+  description: doc-memo-xo-desc
+  category: DocCatMemo
+  paperPrototype: Paper
+  contentFileName: xo_memo.txt
+  access:
+  - ExecutiveOfficer

@@ -144,13 +144,59 @@
     - DocAutopsy
     - DocMaterialRequest
     - DocBuildingPermit
+    # Memoranda - Sorted alphabetically by category
+    # ENG memos
+    - DocMemoStationEngineer
+    - DocMemoTechnicalAssistant
+    # LOG memos
+    - DocMemoBotanist
+    - DocMemoCargoTechnician
+    - DocMemoCourier
+    # MED memos
+    - DocMemoChemist
+    - DocMemoMedicalDoctor
+    - DocMemoMedicalIntern
+    - DocMemoParamedic
+    - DocMemoPsychologist
+    # RND memos
+    - DocMemoResearchAssistant
+    - DocMemoScientist
+    # SRV memos
+    - DocMemoBartender
+    - DocMemoChaplain
+    - DocMemoChef
+    - DocMemoClown
+    - DocMemoFitnessInstructor
+    - DocMemoJanitor
+    - DocMemoLibrarian
+    - DocMemoMusician
+    - DocMemoServiceWorker
+    # Putting these at the bottom since they should probably be moved anyway
+    # INT memos - TODO: Add a separate IA printer and move these there
+    - DocMemoIAA
+    - DocMemoMagistrate
+    # ASC memos - TODO: Add a separate ASC printer and move these there
+    - DocMemoCommandant
+    - DocMemoDetective
+    - DocMemoLieutenant
+    - DocMemoSecurityCadet
+    - DocMemoSecurityOfficer
+    - DocMemoWarden
     emagDocuments:
+    - DocMemoSyndicate
     - DocSyndicateRecruitment
     managerDocuments:
+    - DocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
+    - DocMemoAssistant # Starts with CIV alphabetically
+    - DocMemoCommandMaid # Starts with CMD alphabetically
+    - DocMemoSecurityClown # Starts with DOC alphabetically
+    - DocMemoAutoma # Starts with SIL alphabetically
+    - DocMemoMime # Starts with SRV alphabetically
+    - DocMemoPartyMaker # Starts with SRV alphabetically
     - DocClownAAForm
     - DocXOMurder
 
-# For Command (should have all documents except CC specific ones)
+# For Command (should have all documents except CC/ASC specific ones)
 - type: entity
   parent: BaseDocumentPrinter
   id: DocumentPrinterBridge
@@ -170,9 +216,57 @@
     - DocMaterialRequest
     - DocDepartmentAudit
     - DocBuildingPermit
+    # Memoranda - Sorted alphabetically by category
+    # CMD memos
+    - DocMemoCaptain
+    - DocMemoCE
+    - DocMemoCL
+    - DocMemoCMO
+    - DocMemoHD
+    - DocMemoQM
+    - DocMemoRD
+    - DocMemoXO
+    # ENG memos
+    - DocMemoStationEngineer
+    - DocMemoTechnicalAssistant
+    # INT memos
+    - DocMemoIAA
+    - DocMemoMagistrate
+    # LOG memos
+    - DocMemoBotanist
+    - DocMemoCargoTechnician
+    - DocMemoCourier
+    # MED memos
+    - DocMemoChemist
+    - DocMemoMedicalDoctor
+    - DocMemoMedicalIntern
+    - DocMemoParamedic
+    - DocMemoPsychologist
+    # NCC memos
+    - DocMemoNCT # This one can go in the bridge printer because the NCT is a job actually expected to be on the station
+    # RND memos
+    - DocMemoResearchAssistant
+    - DocMemoScientist
+    # SRV memos
+    - DocMemoBartender
+    - DocMemoChaplain
+    - DocMemoChef
+    - DocMemoClown
+    - DocMemoFitnessInstructor
+    - DocMemoJanitor
+    - DocMemoLibrarian
+    - DocMemoMusician
+    - DocMemoServiceWorker
     emagDocuments:
+    - DocMemoSyndicate
     - DocSyndicateRecruitment
     managerDocuments:
+    - DocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
+    - DocMemoAssistant # Starts with CIV alphabetically
+    - DocMemoCommandMaid # Starts with CMD alphabetically
+    - DocMemoAutoma # Starts with SIL alphabetically
+    - DocMemoMime # Starts with SRV alphabetically
+    - DocMemoPartyMaker # Starts with SRV alphabetically
     - DocClownAAForm
     - DocXOMurder
 
@@ -184,4 +278,15 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
+    # Memoranda
+    - DocMemoCCI
+    - DocMemoCCO
+    - DocMemoCCQO
+    - DocMemoDeathSquad
+    - DocMemoERTChaplain
+    - DocMemoERTEnginer
+    - DocMemoERTJanitor
+    - DocMemoERTLeader
+    - DocMemoERTMedic
+    - DocMemoERTSecurityOfficer
+    - DocMemoNCT
