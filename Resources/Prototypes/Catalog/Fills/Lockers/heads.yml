@@ -161,7 +161,7 @@
       prob: 0.15
     - id: ClothingBeltChiefEngineerFilled
     - id: ClothingEyesGlassesMeson
-    - id: FuClothingHandsGlovesInsuls #Funky
+    - id: FuClothingHandsGlovesChiefEngineerInsuls #Funky
     - id: ClothingHeadsetAltEngineering
     - id: DoorRemoteEngineering
     - id: BoxCECircuitboards

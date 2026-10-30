@@ -42,6 +42,24 @@
   - type: Clothing
     sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/NoHood/sec.rsi
 
+# engineering non-toggleable
+
+- type: entity
+  parent: [ClothingOuterWinterCoat, BaseCommandContraband]
+  id: FuClothingOuterInsulatedCe
+  name: chief engineer's insulated coat
+  description: Was your hardsuit stolen again?
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/NoHood/ce.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/NoHood/ce.rsi
+  - type: Storage
+    grid:
+    - 0,0,1,2
+    - 3,0,4,2
+    maxItemSize: Small
+
 # medical non-toggleable labcoats
 - type: entity
   parent: ClothingOuterWinterCoat

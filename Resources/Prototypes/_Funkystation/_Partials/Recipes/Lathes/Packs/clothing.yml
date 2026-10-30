@@ -1,0 +1,17 @@
+- type: latheRecipePack
+  id: ClothingEngineering
+  recipes:
+    - !Remove ClothingUniformJumpsuitChiefEngineer
+    - !Remove ClothingUniformJumpskirtChiefEngineer
+    - !Remove ClothingUniformJumpsuitChiefEngineerTurtle
+    - !Remove ClothingUniformJumpskirtChiefEngineerTurtle
+    - FuClothingHeadHatCe
+    - FuClothingUniformJumpsuitCe
+    - FuClothingUniformOverallsCe
+    - FuClothingUniformShirtPantsCe
+
+- type: latheRecipePack
+  id: WinterCoats
+  recipes:
+    - !Remove ClothingOuterWinterCE
+    - FuClothingOuterInsulatedCe

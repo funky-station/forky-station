@@ -1,0 +1,7 @@
+- type: entity
+  id: ClothingUniformJumpsuitChiefEngineer
+  suffix: Deprecated #  Use FuClothingUniformJumpsuitCe instead
+
+- type: entity
+  id: ClothingUniformJumpsuitChiefEngineerTurtle
+  suffix: Deprecated #  Use FuClothingUniformShirtPantsCe instead

@@ -1,0 +1,13 @@
+- type: roleLoadout
+  id: JobChiefEngineer
+  groups:
+    - !Remove ChiefEngineerHead
+    - !Remove ChiefEngineerJumpsuit
+    - !Remove ChiefEngineerNeck
+    - !Remove ChiefEngineerOuterClothing
+    - !Remove ChiefEngineerShoes
+    # After GroupTankHarness
+    - !Index:1 FuChiefEngineerHead
+    - !Index:2 FuChiefEngineerUniform
+    - !Index:3 FuChiefEngineerOuterClothing
+    - !Index:4 FuChiefEngineerShoes

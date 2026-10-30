@@ -1,5 +1,22 @@
 # Uniforms
 
+## CE
+
+- type: latheRecipe
+  parent: BaseCommandJumpsuitRecipe
+  id: FuClothingUniformJumpsuitCe
+  result: FuClothingUniformJumpsuitCe
+
+- type: latheRecipe
+  parent: BaseCommandJumpsuitRecipe
+  id: FuClothingUniformOverallsCe
+  result: FuClothingUniformOverallsCe
+
+- type: latheRecipe
+  parent: BaseCommandJumpsuitRecipe
+  id: FuClothingUniformShirtPantsCe
+  result: FuClothingUniformShirtPantsCe
+
 ## HD
 
 - type: latheRecipe
@@ -25,6 +42,11 @@
 
 - type: latheRecipe
   parent: BaseCommandCoatRecipe
+  id: FuClothingOuterInsulatedCe
+  result: FuClothingOuterInsulatedCe
+
+- type: latheRecipe
+  parent: BaseCommandCoatRecipe
   id: FuClothingOuterWinterHd
   result: FuClothingOuterWinterHd
 
@@ -36,6 +58,13 @@
   result: FuClothingOuterVestHd
 
 # Hats
+
+## CE
+
+- type: latheRecipe
+  parent: BaseCommandHatRecipe
+  id: FuClothingHeadHatCe
+  result: FuClothingHeadHatCe
 
 ## HD
 

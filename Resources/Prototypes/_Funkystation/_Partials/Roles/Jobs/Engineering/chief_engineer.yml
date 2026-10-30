@@ -1,0 +1,13 @@
+# TODO: Move other modifications we made to the protos here
+
+- type: startingGear
+  id: ChiefEngineerGear
+  equipment:
+    belt: !Remove # They have a better belt in their locker
+
+- type: chameleonOutfit
+  id: ChiefEngineerChameleonOutfit
+  equipment:
+    neck: ClothingNeckScarfStripedOrange # To replace the cloak
+    outerClothing: FuClothingOuterInsulatedCe
+    gloves: FuClothingHandsGlovesChiefEngineerInsuls
