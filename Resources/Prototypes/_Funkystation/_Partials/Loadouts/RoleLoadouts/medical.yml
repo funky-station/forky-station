@@ -39,7 +39,6 @@
   id: JobMedicalIntern
   groups: !Clear
   - GroupTankHarness
-  - FunkyMedicalInternHead # TODO: Make this a part of the base job YAML
   - MedicalInternJumpsuit
   - FunkyPager
   - Glasses

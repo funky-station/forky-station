@@ -4,9 +4,6 @@ funky-loadout-group-xo-backpack = Executive Officer backpack
 # Engineering
 funky-loadout-group-station-engineer-uniform = Station Engineer uniform
 
-funky-loadout-group-technical-assistant-head = Technical Assistant head
-funky-loadout-group-technical-assistant-uniform = Technical Assistant uniform
-
 #Logistics
 funky-loadout-group-cargo-neck = Cargo neck
 
@@ -27,7 +24,6 @@ funky-loadout-group-chemist-boots = Chemist boots
 
 funky-loadout-group-cmo-uniform = Chief Medical Officer's uniform
 
-funky-loadout-group-medical-intern-head = Medical Intern head
 funky-loadout-group-medical-intern-uniform = Medical Intern uniform
 
 # Security

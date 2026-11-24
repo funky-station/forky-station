@@ -10,10 +10,3 @@
   name: funky-loadout-group-chemist-boots
   loadouts:
   - FunkyChemistRubberBoots
-
-- type: loadoutGroup
-  id: FunkyMedicalInternHead
-  name: funky-loadout-group-medical-intern-head
-  minLimit: 1
-  loadouts:
-  - FunkyMedicalInternHat

@@ -119,12 +119,6 @@
   loadouts:
   - !Remove StationEngineerBackpack
 
-- type: loadoutGroup
-  id: TechnicalAssistantJumpsuit
-  name: funky-loadout-group-technical-assistant-uniform
-  loadouts: !Clear
-  - FunkyTechnicalAssistantCoveralls
-
 # Science
 - type: loadoutGroup
   id: ResearchDirectorJobTrinkets
