@@ -437,4 +437,18 @@
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
-# TODO: Give tram driver a pager
+- type: roleLoadout
+  id: JobTramDriver
+  groups: !Clear # TODO: Update the order here along with everything else
+  - GroupTankHarness
+  - CommonBackpack
+  - TramDriverJumpsuit
+  - TramDriverOuterClothing
+  - TramDriverHat
+  - TramDriverGloves
+  - FunkyPager
+  - Glasses
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
