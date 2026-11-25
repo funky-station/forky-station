@@ -3,11 +3,11 @@
   groups:
   - GroupTankHarness
   - FunkyHDHead
-  - FunkyHDUniform
-  - FunkyHDGloves
-  - FunkyHDOuterClothing
-  - FunkyHDShoes
   - Glasses
+  - FunkyHDUniform
+  - FunkyHDOuterClothing
+  - FunkyHDGloves
+  - FunkyHDShoes
   - Survival
   - Trinkets
   #- HDJobTrinkets # TODO: Actually, why doesn't HD have the whistle? Should add later

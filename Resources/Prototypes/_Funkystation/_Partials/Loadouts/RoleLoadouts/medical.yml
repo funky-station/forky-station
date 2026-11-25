@@ -5,11 +5,11 @@
   groups: !Clear
   - GroupTankHarness
   - ChiefMedicalOfficerHead
+  - Glasses
   - MedicalMask
   - ChiefMedicalOfficerJumpsuit
   - ChiefMedicalOfficerOuterClothing
   - ChiefMedicalOfficerShoes
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets
@@ -22,12 +22,12 @@
   groups: !Clear
   - GroupTankHarness
   - MedicalDoctorHead
+  - Glasses
   - MedicalMask
   - MedicalDoctorJumpsuit
   - MedicalDoctorOuterClothing
   - MedicalShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets
@@ -38,9 +38,9 @@
   id: JobMedicalIntern
   groups: !Clear
   - GroupTankHarness
+  - Glasses
   - MedicalInternJumpsuit
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets
@@ -51,13 +51,13 @@
   id: JobChemist
   groups: !Clear
   - GroupTankHarness
+  - Glasses
   - MedicalMask
   - ChemistJumpsuit
-  - FunkyChemistGloves
   - ChemistOuterClothing
+  - FunkyChemistGloves
   - FunkyChemistBoots
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets
@@ -69,12 +69,12 @@
   groups: !Clear
   - GroupTankHarness
   - ParamedicHead
+  - Glasses
   - MedicalMask
   - ParamedicJumpsuit
   - ParamedicOuterClothing
   - ParamedicShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets

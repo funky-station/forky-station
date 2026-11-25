@@ -7,7 +7,9 @@
 - type: roleLoadout
   id: JobCaptain
   groups: !Clear
+  # No GroupTankHarness because they get a back slot with CaptainOuterClothing
   - CaptainHead
+  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
   - CaptainNeck
   - CaptainJumpsuit
   - CaptainOuterClothing
@@ -23,14 +25,14 @@
   id: JobPassenger
   groups: !Clear
   - GroupTankHarness
-  - PassengerJumpsuit
-  - PassengerNeck
+  - Glasses
   - PassengerFace
-  - PassengerGloves
+  - PassengerNeck
+  - PassengerJumpsuit
   - PassengerOuterClothing
+  - PassengerGloves
   - PassengerShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -42,10 +44,10 @@
   groups: !Clear
   - GroupTankHarness
   - BartenderHead
+  - Glasses
   - BartenderJumpsuit
   - BartenderOuterClothing
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -57,9 +59,9 @@
   id: JobServiceWorker
   groups: !Clear
   - GroupTankHarness
+  - Glasses
   - BartenderJumpsuit
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -71,11 +73,11 @@
   groups: !Clear
   - GroupTankHarness
   - ChefHead
+  - Glasses
   - ChefMask
   - ChefJumpsuit
   - ChefOuterClothing
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -86,9 +88,9 @@
   id: JobLibrarian
   groups: !Clear
   - GroupTankHarness
+  - Glasses
   - LibrarianJumpsuit
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -99,10 +101,10 @@
   id: JobLawyer
   groups: !Clear
   - GroupTankHarness
+  - Glasses
   - LawyerNeck
   - LawyerJumpsuit
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -114,13 +116,13 @@
   groups: !Clear
   - GroupTankHarness
   - ChaplainHead
+  - Glasses
   - ChaplainMask
   - ChaplainNeck
   - ChaplainJumpsuit
   - ChaplainOuterClothing
-  - ChaplainBible
   - FunkyPager
-  - Glasses
+  - ChaplainBible
   - AssistiveItems
   - Survival
   - Trinkets
@@ -132,11 +134,11 @@
   groups: !Clear
   - GroupTankHarness
   - JanitorHead
-  - JanitorJumpsuit
-  - JanitorGloves
-  - JanitorOuterClothing
-  - FunkyPager
   - Glasses
+  - JanitorJumpsuit
+  - JanitorOuterClothing
+  - JanitorGloves
+  - FunkyPager
   - AssistiveItems
   - Survival
   - Trinkets
@@ -149,11 +151,11 @@
   groups: !Clear
   - GroupTankHarness
   - BotanistHead
+  - Glasses
   - BotanistJumpsuit
   - BotanistBackpack
   - BotanistOuterClothing
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -166,12 +168,12 @@
   groups: !Clear
   - GroupTankHarness
   - ClownHead
+  - Glasses
   - ClownJumpsuit
   - ClownBackpack
   - ClownOuterClothing
   - ClownShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalClown
   - Trinkets
@@ -183,12 +185,12 @@
   groups: !Clear
   - GroupTankHarness
   - MimeHead
+  - Glasses
   - MimeMask
   - MimeJumpsuit
   - MimeOuterClothing
   - MimeBelt
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -199,11 +201,11 @@
   canCustomizeName: true
   groups: !Clear
   - GroupTankHarness
+  - Glasses
   - MusicianJumpsuit
   - MusicianOuterClothing
-  - Instruments
   - FunkyPager
-  - Glasses
+  - Instruments
   - AssistiveItems
   - Survival
   - Trinkets
@@ -216,11 +218,11 @@
   groups: !Clear
   - GroupTankHarness
   - QuartermasterHead
-  - QuartermasterNeck # TODO: Kill this with hammers
-  - QuartermasterOuterClothing
-  - QuartermasterJumpsuit
-  - QuartermasterShoes
   - Glasses
+  - QuartermasterNeck # TODO: Kill this with hammers
+  - QuartermasterJumpsuit
+  - QuartermasterOuterClothing
+  - QuartermasterShoes
   - AssistiveItems
   - Survival
   - Trinkets
@@ -233,13 +235,13 @@
   groups: !Clear
   - GroupTankHarness
   - CargoTechnicianHead
-  - FunkyLogisticsNeck
-  - CargoTechnicianOuterClothing
-  - CargoTechnicianJumpsuit
-  - CargoTechnicianBackpack
-  - CargoTechnicianShoes
-  - FunkyPager
   - Glasses
+  - FunkyLogisticsNeck
+  - CargoTechnicianJumpsuit
+  - CargoTechnicianOuterClothing
+  - CargoTechnicianShoes
+  - CargoTechnicianBackpack
+  - FunkyPager
   - AssistiveItems
   - Survival
   - Trinkets
@@ -281,9 +283,9 @@
   - GroupTankHarness
   - StationEngineerHead
   - StationEngineerJumpsuit
-  - StationEngineerBackpack
   - StationEngineerOuterClothing
   - StationEngineerShoes
+  - StationEngineerBackpack
   - FunkyPager
   - AssistiveItems
   - SurvivalExtended
@@ -297,12 +299,12 @@
   groups: !Clear
   - GroupTankHarness
   - ResearchDirectorHead
+  - Glasses
   - ResearchDirectorNeck # TODO: Kill this with hammers
   - ResearchDirectorJumpsuit
   - ResearchDirectorOuterClothing
   - ScientistGloves
   - ResearchDirectorShoes
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -315,13 +317,13 @@
   groups: !Clear
   - GroupTankHarness
   - ScientistHead
+  - Glasses
   - ScientistNeck
   - ScientistJumpsuit
   - ScientistOuterClothing
   - ScientistGloves
   - ScientistShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -332,9 +334,9 @@
   id: JobResearchAssistant
   groups: !Clear
   - GroupTankHarness
+  - Glasses
   - ResearchAssistantJumpsuit
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -345,13 +347,15 @@
 - type: roleLoadout
   id: JobWarden
   groups: !Clear
+  # No GroupTankHarness because they get a back slot with WardenOuterClothing
   - WardenHead
+  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
   - FunkyWardenNeck # TODO: Replace with FunkySecurityNeck
   - WardenJumpsuit # TODO: Replace with SecurityJumpsuit
-  - SecurityBackpack
-  - SecurityBelt
   - WardenOuterClothing
   - SecurityShoes
+  - SecurityBelt
+  - SecurityBackpack
   - FunkyPager
   - AssistiveItems
   - SurvivalSecurity
@@ -363,16 +367,18 @@
 - type: roleLoadout
   id: JobSecurityOfficer
   groups: !Clear
+  # No GroupTankHarness because they get a back slot with SecurityOuterClothing
   - SecurityHead
+  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
   - FunkySecurityNeck
   - SecurityJumpsuit
-  - FunkySecurityGloves
-  - SecurityBackpack
   - SecurityOuterClothing
+  - FunkySecurityGloves
   - SecurityShoes
   - SecurityBelt
-  - AssistiveItems
+  - SecurityBackpack
   - FunkyPager
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - SecurityJobTrinkets
@@ -382,7 +388,9 @@
 - type: roleLoadout
   id: JobDetective
   groups: !Clear
+  # No GroupTankHarness because they get a back slot with DetectiveOuterClothing
   - DetectiveHead
+  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
   - DetectiveNeck
   - DetectiveJumpsuit
   - DetectiveOuterClothing
@@ -398,10 +406,12 @@
 - type: roleLoadout
   id: JobSecurityCadet
   groups: !Clear
+  # No GroupTankHarness because they get a back slot with SecurityCadetGear
+  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
   - SecurityCadetJumpsuit
   - SecurityBackpack
-  - AssistiveItems
   - FunkyPager
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - GroupSpeciesBreathToolSecurity
@@ -411,12 +421,12 @@
 - type: roleLoadout
   id: JobReporter
   groups: !Clear
-  - FunkyPager
   - GroupTankHarness
-  - ReporterJumpsuit
   - ReporterHead
-  - ReporterOuterClothing
   - Glasses
+  - ReporterJumpsuit
+  - ReporterOuterClothing
+  - FunkyPager
   - AssistiveItems
   - Survival
   - Trinkets
@@ -427,9 +437,9 @@
   id: JobPsychologist
   groups: !Clear
   - GroupTankHarness
+  - Glasses
   - PsychologistJumpsuit
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -438,15 +448,15 @@
 
 - type: roleLoadout
   id: JobTramDriver
-  groups: !Clear # TODO: Update the order here along with everything else
+  groups: !Clear
   - GroupTankHarness
-  - CommonBackpack
+  - TramDriverHat
+  - Glasses
   - TramDriverJumpsuit
   - TramDriverOuterClothing
-  - TramDriverHat
   - TramDriverGloves
+  - CommonBackpack # TODO: Remove this and just give them a pouch
   - FunkyPager
-  - Glasses
   - Survival
   - Trinkets
   - GroupSpeciesBreathTool
