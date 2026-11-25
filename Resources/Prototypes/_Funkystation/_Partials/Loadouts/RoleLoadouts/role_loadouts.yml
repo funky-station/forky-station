@@ -216,7 +216,7 @@
   groups: !Clear
   - GroupTankHarness
   - QuartermasterHead
-  - QuartermasterNeck
+  - QuartermasterNeck # TODO: Kill this with hammers
   - QuartermasterOuterClothing
   - QuartermasterJumpsuit
   - QuartermasterShoes
@@ -253,7 +253,7 @@
   - GroupTankHarness
   - ChiefEngineerHead
   - ChiefEngineerJumpsuit
-  - ChiefEngineerNeck
+  - ChiefEngineerNeck # TODO: Kill this with hammers
   - ChiefEngineerOuterClothing
   - ChiefEngineerShoes
   - AssistiveItems
@@ -297,7 +297,7 @@
   groups: !Clear
   - GroupTankHarness
   - ResearchDirectorHead
-  - ResearchDirectorNeck
+  - ResearchDirectorNeck # TODO: Kill this with hammers
   - ResearchDirectorJumpsuit
   - ResearchDirectorOuterClothing
   - ScientistGloves
@@ -346,8 +346,8 @@
   id: JobWarden
   groups: !Clear
   - WardenHead
-  - FunkyWardenNeck
-  - WardenJumpsuit
+  - FunkyWardenNeck # TODO: Replace with FunkySecurityNeck
+  - WardenJumpsuit # TODO: Replace with SecurityJumpsuit
   - SecurityBackpack
   - SecurityBelt
   - WardenOuterClothing
@@ -398,7 +398,6 @@
 - type: roleLoadout
   id: JobSecurityCadet
   groups: !Clear
-  - FunkySecurityCadetHat
   - SecurityCadetJumpsuit
   - SecurityBackpack
   - AssistiveItems

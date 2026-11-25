@@ -1,15 +1,28 @@
+# Generic
+
+- type: loadoutGroup
+  id: MedicalMask
+  name: funky-loadout-group-face
+
+- type: loadoutGroup
+  id: MedicalShoes
+  name: funky-loadout-group-shoes
+  loadouts:
+  - WhiteShoes
+  - MedicalWinterBoots
+
 # Chief Medical Officer
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerHead
-  minLimit: 0
+  name: funky-loadout-group-head
   loadouts: !Clear
   - FunkyMedicalScrubcapTeal
   - FunkyMedicalFaceshield
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerJumpsuit
-  name: funky-loadout-group-cmo-uniform
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkyMedicalScrubsTeal
   - FunkyMedicalScrubsTealSleeveless
@@ -19,10 +32,14 @@
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerOuterClothing
-  minLimit: 0
+  name: funky-loadout-group-outer-clothing
   loadouts: !Clear
   - FunkyCMOLabcoat
   - FunkyCMOWinterLabcoat
+
+- type: loadoutGroup
+  id: ChiefMedicalOfficerShoes
+  name: funky-loadout-group-shoes
 
 # Unused job trinket loadoutGroups go here on the off chance that upstream uncomments and uses them
 # If that happens, partial prototypes will automagically combine them!
@@ -38,7 +55,7 @@
 
 - type: loadoutGroup
   id: MedicalDoctorHead
-  minLimit: 0
+  name: funky-loadout-group-head
   loadouts: !Clear
   - FunkyMedicalScrubcapBlack
   - FunkyMedicalScrubcapBlue
@@ -47,6 +64,7 @@
 
 - type: loadoutGroup
   id: MedicalDoctorJumpsuit
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkyMedicalScrubsBlue
   - FunkyMedicalScrubsBlueSleeveless
@@ -60,8 +78,7 @@
 
 - type: loadoutGroup
   id: MedicalDoctorOuterClothing
-  name: funky-loadout-group-medical-doctor-outerclothing
-  minLimit: 0
+  name: funky-loadout-group-outer-clothing
   loadouts: !Clear
   - FunkyMedicalDoctorLabcoat
   - FunkyMedicalDoctorWinterLabcoat
@@ -70,7 +87,7 @@
 
 - type: loadoutGroup
   id: MedicalInternJumpsuit
-  name: funky-loadout-group-medical-intern-uniform
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkyMedicalInternDress
   - FunkyMedicalInternJumpsuit
@@ -79,7 +96,7 @@
 
 - type: loadoutGroup
   id: ChemistJumpsuit
-  name: funky-loadout-group-chemist-uniform
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkyChemistDress
   - FunkyChemistDressStockings
@@ -87,7 +104,25 @@
 
 - type: loadoutGroup
   id: ChemistOuterClothing
-  minLimit: 0
+  name: funky-loadout-group-outer-clothing
   loadouts: !Clear
   - FunkyChemistLabcoat
   - FunkyChemistWinterLabcoat
+
+# Paramedic
+
+- type: loadoutGroup
+  id: ParamedicHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: ParamedicJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: ParamedicOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: ParamedicShoes
+  name: funky-loadout-group-shoes

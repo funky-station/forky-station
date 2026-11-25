@@ -2,15 +2,15 @@
   id: JobFunkyExecutiveOfficer # Should be FunkyJobExecutiveOfficer but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
   - GroupTankHarness
-  - HoPHead
-  - HoPNeck
-  - HoPJumpsuit
+  - FunkyXOHead
+  - FunkyXONeck # TODO: Kill this with hammers
+  - FunkyXOJumpsuit
   - FunkyXOBackpack
-  - HoPOuterClothing
+  - FunkyXOOuterClothing
   - Glasses
   - Survival
   - Trinkets
-  #- HoPJobTrinkets
+  #- FunkyXOJobTrinkets
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 

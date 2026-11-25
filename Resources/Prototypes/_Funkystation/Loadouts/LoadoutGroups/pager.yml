@@ -1,6 +1,6 @@
 ﻿- type: loadoutGroup
   id: FunkyPager
-  name: loadout-group-pager
+  name: funky-loadout-group-pager
   minLimit: 1
   maxLimit: 1
   loadouts:

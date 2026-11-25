@@ -1,27 +1,27 @@
 - type: loadoutGroup
   id: FunkyCourierHead
-  name: funky-loadout-group-courier-head
+  name: funky-loadout-group-head
   minLimit: 0
   loadouts:
   - FunkyCourierHat
 
 - type: loadoutGroup
   id: FunkyLogisticsNeck
-  name: funky-loadout-group-cargo-neck
+  name: funky-loadout-group-neckwear
   minLimit: 0
   loadouts:
   - FunkyLogisticsLiftBelt
 
 - type: loadoutGroup
   id: FunkyCourierOuterClothing
-  name: funky-loadout-group-courier-outer-clothing
+  name: funky-loadout-group-outer-clothing
   minLimit: 0
   loadouts:
   - FunkyCourierWindbreaker
 
 - type: loadoutGroup
   id: FunkyCourierUniform
-  name: funky-loadout-group-courier-uniform
+  name: funky-loadout-group-uniform
   loadouts:
   - FunkyCourierJumpsuit
   - FunkyCourierTwoPiecePants
@@ -29,7 +29,7 @@
 
 - type: loadoutGroup
   id: FunkyCourierShoes
-  name: funky-loadout-group-courier-shoes
+  name: funky-loadout-group-shoes
   loadouts:
   - BlackShoes
   - FunkyCourierRollerskates

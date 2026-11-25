@@ -4,6 +4,22 @@
   - FunkyCigPackMixed
 
 # Command
+- type: loadoutGroup
+  id: CaptainHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: CaptainJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: CaptainNeck
+  name: funky-loadout-group-neckwear
+
+- type: loadoutGroup
+  id: CaptainOuterClothing
+  name: funky-loadout-group-outer-clothing
+
 # Unused job trinket loadoutGroups go here on the off chance that upstream uncomments and uses them
 # If that happens, partial prototypes will automagically combine them!
 # Otherwise, since they aren't !partialOnly, they will be read as normal prototypes, hence them still having names
@@ -16,7 +32,108 @@
 
 # Civilian
 - type: loadoutGroup
+  id: PassengerJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: PassengerFace
+  name: funky-loadout-group-face
+
+- type: loadoutGroup
+  id: PassengerGloves
+  name: funky-loadout-group-gloves
+
+- type: loadoutGroup
+  id: PassengerNeck
+  name: funky-loadout-group-neckwear
+
+- type: loadoutGroup
+  id: PassengerOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: PassengerShoes
+  name: funky-loadout-group-shoes
+
+- type: loadoutGroup
+  id: BartenderHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: BartenderJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: BartenderOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: ChefHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: ChefMask
+  name: funky-loadout-group-face
+
+- type: loadoutGroup
+  id: ChefJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: ChefOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: LibrarianJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: LawyerJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: LawyerNeck
+  name: funky-loadout-group-neckwear
+
+- type: loadoutGroup
+  id: ChaplainHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: ChaplainMask
+  name: funky-loadout-group-face
+
+- type: loadoutGroup
+  id: ChaplainJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: ChaplainOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: ChaplainNeck
+  name: funky-loadout-group-neckwear
+
+- type: loadoutGroup
+  id: JanitorHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: JanitorJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: JanitorGloves
+  name: funky-loadout-group-gloves
+
+- type: loadoutGroup
+  id: JanitorOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
   id: BotanistHead
+  name: funky-loadout-group-head
   loadouts: !Clear
   - BotanistHead
   - FunkyBandanaBlack
@@ -29,6 +146,7 @@
 
 - type: loadoutGroup
   id: BotanistJumpsuit
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkyBotanistShirtPants
   - FunkyBotanistShirtPantsOveralls
@@ -40,20 +158,87 @@
 
 - type: loadoutGroup
   id: BotanistBackpack
+  name: funky-loadout-group-bag
   loadouts:
   - !Remove BotanistDuffel
 
 - type: loadoutGroup
+  id: BotanistOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: ClownHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: ClownJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
   id: ClownBackpack
+  name: funky-loadout-group-bag
   loadouts:
   - !Remove ClownDuffel
 
+- type: loadoutGroup
+  id: ClownOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: ClownShoes
+  name: funky-loadout-group-shoes
+
+- type: loadoutGroup
+  id: MimeHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: MimeMask
+  name: funky-loadout-group-face
+
+- type: loadoutGroup
+  id: MimeJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: MimeOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: MimeBelt
+  name: funky-loadout-group-belt
+
+- type: loadoutGroup
+  id: MusicianJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: MusicianOuterClothing
+  name: funky-loadout-group-outer-clothing
+
 # Cargo
 - type: loadoutGroup
+  id: QuartermasterHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: QuartermasterJumpsuit
+  name: funky-loadout-group-uniform
+
+# TODO: Delete this when the QM gets re-uniformed. No way in hell the QM will get a cloak.
+- type: loadoutGroup
+  id: QuartermasterNeck
+  name: funky-loadout-group-neckwear
+
+- type: loadoutGroup
   id: QuartermasterOuterClothing
-  minLimit: 0
+  name: funky-loadout-group-outer-clothing
   loadouts: !Clear
   - FunkyQMWindbreaker
+
+- type: loadoutGroup
+  id: QuartermasterShoes
+  name: funky-loadout-group-shoes
 
 - type: loadoutGroup
   id: QuartermasterJobTrinkets
@@ -63,7 +248,12 @@
   - FunkyCommandWhistle
 
 - type: loadoutGroup
+  id: CargoTechnicianHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
   id: CargoTechnicianJumpsuit
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkyCargoTechnicianJumpsuit
   - FunkyCargoTechnicianTwoPiecePants
@@ -71,16 +261,43 @@
 
 - type: loadoutGroup
   id: CargoTechnicianBackpack
+  name: funky-loadout-group-bag
   loadouts:
   - !Remove CargoTechnicianBackpack
 
 - type: loadoutGroup
   id: CargoTechnicianOuterClothing
+  name: funky-loadout-group-outer-clothing
   minLimit: 0
   loadouts: !Clear
   - FunkyCargoTechnicianWindbreaker
 
+- type: loadoutGroup
+  id: CargoTechnicianShoes
+  name: funky-loadout-group-shoes
+
 # Engineering
+- type: loadoutGroup
+  id: ChiefEngineerHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: ChiefEngineerJumpsuit
+  name: funky-loadout-group-uniform
+
+# TODO: Delete this when the CE gets re-uniformed. No way in hell the CE will get a cloak.
+- type: loadoutGroup
+  id: ChiefEngineerNeck
+  name: funky-loadout-group-neckwear
+
+- type: loadoutGroup
+  id: ChiefEngineerOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: ChiefEngineerShoes
+  name: funky-loadout-group-shoes
+
 - type: loadoutGroup
   id: ChiefEngineerJobTrinkets
   name: loadout-group-jobtrinkets
@@ -90,7 +307,7 @@
 
 - type: loadoutGroup
   id: StationEngineerHead
-  name: loadout-group-station-engineer-head
+  name: funky-loadout-group-head
   minLimit: 0
   loadouts: !Clear
   - FunkyBandanaBlack
@@ -105,7 +322,7 @@
 
 - type: loadoutGroup
   id: StationEngineerJumpsuit
-  name: funky-loadout-group-station-engineer-uniform
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkyStationEngineerCoveralls
   - FunkyStationEngineerCoverallsRipley
@@ -116,10 +333,44 @@
 
 - type: loadoutGroup
   id: StationEngineerBackpack
+  name: funky-loadout-group-bag
   loadouts:
   - !Remove StationEngineerBackpack
 
+- type: loadoutGroup
+  id: StationEngineerOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: StationEngineerShoes
+  name: funky-loadout-group-shoes
+
 # Science
+
+- type: loadoutGroup
+  id: ResearchDirectorHead
+  name: funky-loadout-group-head
+  minLimit: 0
+  loadouts:
+  - ResearchDirectorBeret
+
+# TODO: Delete this when science gets re-uniformed. No way in hell the RD will get a cloak.
+- type: loadoutGroup
+  id: ResearchDirectorNeck
+  name: funky-loadout-group-neckwear
+
+- type: loadoutGroup
+  id: ResearchDirectorJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: ResearchDirectorOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: ResearchDirectorShoes
+  name: funky-loadout-group-shoes
+
 - type: loadoutGroup
   id: ResearchDirectorJobTrinkets
   name: loadout-group-jobtrinkets
@@ -129,12 +380,42 @@
 
 - type: loadoutGroup
   id: ScientistHead
-  loadouts: !Clear
+  name: funky-loadout-group-head
+  loadouts:
   - FunkyHardhatWhite
+
+- type: loadoutGroup
+  id: ScientistNeck
+  name: funky-loadout-group-neckwear
+
+- type: loadoutGroup
+  id: ScientistJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: ScientistOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: ScientistShoes
+  name: funky-loadout-group-shoes
+
+- type: loadoutGroup
+  id: ScientistGloves
+  name: funky-loadout-group-gloves
+
+- type: loadoutGroup
+  id: ResearchAssistantJumpsuit
+  name: funky-loadout-group-uniform
 
 # Security
 - type: loadoutGroup
+  id: WardenHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
   id: WardenJumpsuit
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkySecurityService
   - FunkySecurityDressPants
@@ -145,7 +426,16 @@
   - FunkySecurityMessSkirtStockings
 
 - type: loadoutGroup
+  id: WardenOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: SecurityHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
   id: SecurityJumpsuit
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkySecurityService
   - FunkySecurityDressPants
@@ -157,16 +447,75 @@
 
 - type: loadoutGroup
   id: SecurityBackpack
+  name: funky-loadout-group-bag
   loadouts:
   - !Remove SecurityDuffel
 
 - type: loadoutGroup
+  id: SecurityBelt
+  name: funky-loadout-group-belt
+
+- type: loadoutGroup
   id: SecurityOuterClothing
+  name: funky-loadout-group-outer-clothing
   loadouts:
   - !Remove ArmorVestSlim
 
 - type: loadoutGroup
+  id: SecurityShoes
+  name: funky-loadout-group-shoes
+
+- type: loadoutGroup
+  id: DetectiveHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: DetectiveNeck
+  name: funky-loadout-group-neckwear
+
+- type: loadoutGroup
+  id: DetectiveJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: DetectiveOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
   id: SecurityCadetJumpsuit
+  name: funky-loadout-group-uniform
   loadouts: !Clear
   - FunkySecurityCadetPants
   - FunkySecurityCadetSkirt
+
+- type: loadoutGroup
+  id: ReporterJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: ReporterHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: ReporterOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: PsychologistJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: TramDriverJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: TramDriverOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: TramDriverHat
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: TramDriverGloves
+  name: funky-loadout-group-gloves
