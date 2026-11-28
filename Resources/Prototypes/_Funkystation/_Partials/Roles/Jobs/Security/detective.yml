@@ -7,5 +7,6 @@
 - type: startingGear
   id: DetectiveGear
   equipment:
+    eyes: !Remove
     id: DetectiveWallet
     back: ClothingBackpackSatchelLeather

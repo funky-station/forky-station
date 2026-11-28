@@ -9,7 +9,7 @@
   groups: !Clear
   # No GroupTankHarness because they get a back slot with CaptainOuterClothing
   - CaptainHead
-  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
+  - FunkyEyewearDefaultRich
   - CaptainNeck
   - CaptainJumpsuit
   - CaptainOuterClothing
@@ -25,7 +25,7 @@
   id: JobPassenger
   groups: !Clear
   - GroupTankHarness
-  - Glasses
+  - FunkyEyewearDefault
   - PassengerFace
   - PassengerNeck
   - PassengerJumpsuit
@@ -44,7 +44,7 @@
   groups: !Clear
   - GroupTankHarness
   - BartenderHead
-  - Glasses
+  - FunkyEyewearDefault
   - BartenderJumpsuit
   - BartenderOuterClothing
   - FunkyPager
@@ -59,7 +59,7 @@
   id: JobServiceWorker
   groups: !Clear
   - GroupTankHarness
-  - Glasses
+  - FunkyEyewearDefault
   - BartenderJumpsuit
   - FunkyPager
   - AssistiveItems
@@ -73,7 +73,7 @@
   groups: !Clear
   - GroupTankHarness
   - ChefHead
-  - Glasses
+  - FunkyEyewearDefault
   - ChefMask
   - ChefJumpsuit
   - ChefOuterClothing
@@ -88,7 +88,7 @@
   id: JobLibrarian
   groups: !Clear
   - GroupTankHarness
-  - Glasses
+  - FunkyEyewearDefault
   - LibrarianJumpsuit
   - FunkyPager
   - AssistiveItems
@@ -101,7 +101,7 @@
   id: JobLawyer
   groups: !Clear
   - GroupTankHarness
-  - Glasses
+  - FunkyEyewearDefault
   - LawyerNeck
   - LawyerJumpsuit
   - FunkyPager
@@ -116,7 +116,7 @@
   groups: !Clear
   - GroupTankHarness
   - ChaplainHead
-  - Glasses
+  - FunkyEyewearDefault
   - ChaplainMask
   - ChaplainNeck
   - ChaplainJumpsuit
@@ -134,7 +134,7 @@
   groups: !Clear
   - GroupTankHarness
   - JanitorHead
-  - Glasses
+  - FunkyEyewearDefault
   - JanitorJumpsuit
   - JanitorOuterClothing
   - JanitorGloves
@@ -151,7 +151,7 @@
   groups: !Clear
   - GroupTankHarness
   - BotanistHead
-  - Glasses
+  - FunkyEyewearDefault
   - BotanistJumpsuit
   - BotanistBackpack
   - BotanistOuterClothing
@@ -168,7 +168,7 @@
   groups: !Clear
   - GroupTankHarness
   - ClownHead
-  - Glasses
+  - FunkyEyewearDefault
   - ClownJumpsuit
   - ClownBackpack
   - ClownOuterClothing
@@ -185,7 +185,7 @@
   groups: !Clear
   - GroupTankHarness
   - MimeHead
-  - Glasses
+  - FunkyEyewearDefault
   - MimeMask
   - MimeJumpsuit
   - MimeOuterClothing
@@ -201,7 +201,7 @@
   canCustomizeName: true
   groups: !Clear
   - GroupTankHarness
-  - Glasses
+  - FunkyEyewearDefault
   - MusicianJumpsuit
   - MusicianOuterClothing
   - FunkyPager
@@ -218,7 +218,7 @@
   groups: !Clear
   - GroupTankHarness
   - QuartermasterHead
-  - Glasses
+  - FunkyEyewearDefaultRich
   - QuartermasterNeck # TODO: Kill this with hammers
   - QuartermasterJumpsuit
   - QuartermasterOuterClothing
@@ -235,7 +235,7 @@
   groups: !Clear
   - GroupTankHarness
   - CargoTechnicianHead
-  - Glasses
+  - FunkyEyewearDefault
   - FunkyLogisticsNeck
   - CargoTechnicianJumpsuit
   - CargoTechnicianOuterClothing
@@ -299,7 +299,7 @@
   groups: !Clear
   - GroupTankHarness
   - ResearchDirectorHead
-  - Glasses
+  - FunkyEyewearDefaultRich
   - ResearchDirectorNeck # TODO: Kill this with hammers
   - ResearchDirectorJumpsuit
   - ResearchDirectorOuterClothing
@@ -317,7 +317,7 @@
   groups: !Clear
   - GroupTankHarness
   - ScientistHead
-  - Glasses
+  - FunkyEyewearDefault
   - ScientistNeck
   - ScientistJumpsuit
   - ScientistOuterClothing
@@ -334,7 +334,7 @@
   id: JobResearchAssistant
   groups: !Clear
   - GroupTankHarness
-  - Glasses
+  - FunkyEyewearDefault
   - ResearchAssistantJumpsuit
   - FunkyPager
   - AssistiveItems
@@ -349,7 +349,7 @@
   groups: !Clear
   # No GroupTankHarness because they get a back slot with WardenOuterClothing
   - WardenHead
-  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
+  - FunkyEyewearDefaultRich
   - FunkyWardenNeck # TODO: Replace with FunkySecurityNeck
   - WardenJumpsuit # TODO: Replace with SecurityJumpsuit
   - WardenOuterClothing
@@ -369,7 +369,7 @@
   groups: !Clear
   # No GroupTankHarness because they get a back slot with SecurityOuterClothing
   - SecurityHead
-  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
+  - FunkyEyewearDefaultRich
   - FunkySecurityNeck
   - SecurityJumpsuit
   - SecurityOuterClothing
@@ -390,7 +390,7 @@
   groups: !Clear
   # No GroupTankHarness because they get a back slot with DetectiveOuterClothing
   - DetectiveHead
-  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
+  - FunkyEyewearDefaultRich
   - DetectiveNeck
   - DetectiveJumpsuit
   - DetectiveOuterClothing
@@ -407,7 +407,7 @@
   id: JobSecurityCadet
   groups: !Clear
   # No GroupTankHarness because they get a back slot with SecurityCadetGear
-  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
+  - FunkyEyewearDefaultRich
   - SecurityCadetJumpsuit
   - SecurityBackpack
   - FunkyPager
@@ -423,7 +423,7 @@
   groups: !Clear
   - GroupTankHarness
   - ReporterHead
-  - Glasses
+  - FunkyEyewearDefault
   - ReporterJumpsuit
   - ReporterOuterClothing
   - FunkyPager
@@ -437,7 +437,7 @@
   id: JobPsychologist
   groups: !Clear
   - GroupTankHarness
-  - Glasses
+  - FunkyEyewearDefault
   - PsychologistJumpsuit
   - FunkyPager
   - AssistiveItems
@@ -451,7 +451,7 @@
   groups: !Clear
   - GroupTankHarness
   - TramDriverHat
-  - Glasses
+  - FunkyEyewearDefault
   - TramDriverJumpsuit
   - TramDriverOuterClothing
   - TramDriverGloves

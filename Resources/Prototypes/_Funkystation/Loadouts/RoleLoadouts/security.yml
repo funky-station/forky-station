@@ -3,6 +3,7 @@
   groups:
   # No GroupTankHarness because they get a back slot with FunkyCommandantOuterClothing
   - FunkyCommandantHead
+  - FunkyEyewearDefaultRich
   - FunkyCommandantNeck
   - FunkyCommandantUniform
   - FunkyCommandantOuterClothing
@@ -20,7 +21,7 @@
   groups:
   # No GroupTankHarness because they get a back slot with SecurityOuterClothing
   - SecurityHead
-  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
+  - FunkyEyewearDefaultRich
   - FunkySecurityNeck
   - SecurityJumpsuit
   - SecurityOuterClothing
@@ -40,7 +41,7 @@
   groups:
   # No GroupTankHarness because they get a back slot with SecurityOuterClothing
   - SecurityHead
-  # - Glasses # I have plans that I cannot share with you right now because the haters will sabotage me
+  - FunkyEyewearDefaultRich
   - FunkySecurityNeck
   - SecurityJumpsuit
   - SecurityOuterClothing

@@ -1,0 +1,36 @@
+﻿# Eyewear
+
+- type: loadoutGroup
+  id: FunkyEyewearDefault
+  name: funky-loadout-group-eyewear
+  minLimit: 0
+  loadouts:
+  - Glasses
+  - GlassesJamjar
+  - FunkySunglassesCheap
+  - GlassesJensen
+
+- type: loadoutGroup
+  id: FunkyEyewearDefaultRich
+  name: funky-loadout-group-eyewear
+  minLimit: 0
+  loadouts:
+  - Glasses
+  - GlassesJamjar
+  - FunkySunglasses
+  - GlassesJensen
+
+# Pagers
+
+- type: loadoutGroup
+  id: FunkyPager
+  name: funky-loadout-group-pager
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - FunkyPagerGray
+  - FunkyPagerBeige
+  - FunkyPagerBlue
+  - FunkyPagerTransCyan
+  - FunkyPagerTransPink
+  - FunkyPagerTransYellow
