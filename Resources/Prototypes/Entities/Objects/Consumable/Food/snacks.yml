@@ -75,10 +75,10 @@
     - FoodPacketCheesieTrash
 
 - type: entity
-  name: chips
+  name: Mr. Chip classic tube
   parent: FoodSnackBase
-  id: FoodSnackChips
-  description: Commander Riker's What-The-Crisps.
+  id: FoodSnackChipsTubeGreen
+  description: Mr. Chip's name-brand chips. These look extremely tasty.
   components:
   - type: FlavorProfile
     flavors:
@@ -86,18 +86,37 @@
       - salty
       - potatoes
   - type: Sprite
-    state: chips
+    state: chipstube-green
   - type: Item
     heldPrefix: chips
   - type: Edible
     trash:
-    - FoodPacketChipsTrash
+    - FoodPacketChipsTubeGreenTrash
+
+- type: entity
+  name: Mr. Chip spicy tube
+  parent: FoodSnackBase
+  id: FoodSnackChipsTubeRed
+  description: The sector's renowned brand of chips, now in a new flavour!
+  components:
+  - type: FlavorProfile
+    flavors:
+    - oily
+    - spicy
+    - potatoes
+  - type: Sprite
+    state: chipstube-red
+  - type: Item
+    heldPrefix: chips
+  - type: Edible
+    trash:
+    - FoodPacketChipsTubeRedTrash
 
 - type: entity
   parent: BaseItem
   id: FoodSnackChocolate
-  name: chocolate bar
-  description: Tastes like cardboard.
+  name: Wonderchocolate bar
+  description: Getmore Chocolate Corp's new creation. It somehow contains more sugar than before!
   components:
   - type: Sprite
     sprite: _Funkystation/Objects/Consumable/Food/snacks.rsi # Funky
@@ -118,14 +137,63 @@
       path: /Audio/Effects/unwrap.ogg
 
 - type: entity
+  parent: BaseItem
+  id: FoodSnackChocolateBerry
+  name: Wonderchocolate berry bar
+  description: Made with the finest artificial berry flavours.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/snacks.rsi # Funky
+    state: chocolatebar-berry
+  - type: Item
+    heldPrefix: chocolatebar
+    size: Tiny
+    storedOffset: 1,-1
+  - type: Tag
+    tags:
+    - FoodSnack
+    - UnguFood # macro edit - allow ungu to eat
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketChocolateBerryTrash
+    - id: FoodSnackChocolateBarBerry
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: BaseItem
+  id: FoodSnackChocolateCaramel
+  name: Wonderchocolate caramel bar
+  description: Tastes disgustingly sweet.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/snacks.rsi # Funky
+    state: chocolatebar-caramel
+  - type: Item
+    heldPrefix: chocolatebar
+    size: Tiny
+    storedOffset: 1,-1
+  - type: Tag
+    tags:
+    - FoodSnack
+    - UnguFood # macro edit - allow ungu to eat
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketChocolateCaramelTrash
+    - id: FoodSnackChocolateBarCaramel
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
   parent: FoodSnackBase
   id: FoodSnackChocolateBar
   name: chocolate bar
-  description: Tastes like cardboard.
+  description: Looks chocolate-y
   components:
   - type: FlavorProfile
     flavors:
       - chocolate
+      - sweet
   - type: Sprite
     state: chocolatebar-open
   - type: Item
@@ -148,9 +216,71 @@
 
 - type: entity
   parent: FoodSnackBase
+  id: FoodSnackChocolateBarBerry
+  name: chocolate berry bar
+  description: It's pink!
+  components:
+  - type: FlavorProfile
+    flavors:
+    - chocolate
+    - sweet
+    - berry
+  - type: Sprite
+    state: chocolatebar-berry-open
+  - type: Item
+    heldPrefix: chocolatebar-open
+    storedOffset: 1,-2
+  - type: Tag
+    tags:
+    - FoodSnack
+    - ReptilianFood
+    - UnguFood # macro edit - allow ungu to eat
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 5
+      - ReagentId: Theobromine
+        Quantity: 3
+      - ReagentId: CocoaPowder
+        Quantity: 2
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackChocolateBarCaramel
+  name: chocolate caramel bar
+  description: It's visibly melting.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - chocolate
+    - sweet
+    - syrupy
+  - type: Sprite
+    state: chocolatebar-caramel-open
+  - type: Item
+    heldPrefix: chocolatebar-open
+    storedOffset: 1,-2
+  - type: Tag
+    tags:
+    - FoodSnack
+    - ReptilianFood
+    - UnguFood # macro edit - allow ungu to eat
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Nutriment
+        Quantity: 5
+      - ReagentId: Theobromine
+        Quantity: 3
+      - ReagentId: CocoaPowder
+        Quantity: 2
+
+- type: entity
+  parent: FoodSnackBase
   id: FoodSnackEnergy
-  name: energy bar
-  description: An energy bar with a lot of punch.
+  name: K-energy bar
+  description: It has relatively few contraindications.
   components:
   - type: Sprite
     state: energybar
@@ -161,6 +291,24 @@
     items:
       - id: FoodPacketEnergyTrash
       - id: FoodSnackEnergyBar
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackEnergyBlue
+  name: K-energy Ultimate
+  description: A desperate attempt at rebranding.
+  components:
+  - type: Sprite
+    state: energybar-blue
+  - type: Item
+    heldPrefix: energybar
+    storedOffset: 0,-1
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketEnergyTrashBlue
+    - id: FoodSnackEnergyBar
     sound:
       path: /Audio/Effects/unwrap.ogg
 
@@ -181,6 +329,164 @@
   - type: Item
     heldPrefix: energybar-open
     storedOffset: 0,-2
+
+# Shitty pizza packs
+- type: entity
+  parent: BaseItem
+  id: FoodSnackPizzaPack
+  name: margherita PocketSlice
+  description: We cannot legally claim this to be pizza!
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/snacks.rsi
+    state: pizza-pack
+  - type: Item
+    heldPrefix: chocolatebar #MUST CHANGE
+    size: Tiny
+    storedOffset: 1,-1
+  - type: Tag
+    tags:
+    - FoodSnack
+    - UnguFood # macro edit - allow ungu to eat
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketPizzaTrash
+    - id: FoodSnackPizza
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: BaseItem
+  id: FoodSnackPizzaDeluxePack
+  name: deluxe margherita PocketSlice
+  description: Upon a closer look, the fancy ingredients appear to be printed on the wrapping.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/snacks.rsi
+    state: pizza-deluxe-pack
+  - type: Item
+    heldPrefix: chocolatebar #MUST CHANGE
+    size: Tiny
+    storedOffset: 1,-1
+  - type: Tag
+    tags:
+    - FoodSnack
+    - UnguFood # macro edit - allow ungu to eat
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketPizzaDeluxeTrash
+    - id: FoodSnackPizza
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: BaseItem
+  id: FoodSnackPizzaVegPack
+  name: vegetarian PocketSlice
+  description: A healthy alternative to the classic. Or that's at least what you tell yourself.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/snacks.rsi
+    state: pizza-vegetable-pack
+  - type: Item
+    heldPrefix: chocolatebar #MUST CHANGE
+    size: Tiny
+    storedOffset: 1,-1
+  - type: Tag
+    tags:
+    - FoodSnack
+    - UnguFood # macro edit - allow ungu to eat
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketPizzaVegTrash
+    - id: FoodSnackPizzaVeg
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+# Shitty pizzas
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackPizza
+  name: ultra-processed pizza
+  description: It's very greasy. Very.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - donk
+    - oily
+  - type: Sprite
+    state: pizza
+  - type: Item
+    heldPrefix: energybar-open #MUST CHANGE
+    storedOffset: 0,-2
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackPizzaVeg
+  name: ultra-processed vegetarian pizza
+  description: Recommended by zero nutritionists out of ten.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - donk
+    - vegetables
+  - type: Sprite
+    state: pizza-vegetable
+  - type: Item
+    heldPrefix: energybar-open #MUST CHANGE
+    storedOffset: 0,-2
+
+# Shitty pizza trash
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketPizzaTrash
+  name: PocketPizza carton
+  components:
+  - type: Sprite
+    state: pizza-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#008000"
+      right:
+      - state: trash-inhand-right
+        color: "#008000"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketPizzaDeluxeTrash
+  name: PocketPizza deluxe carton
+  components:
+  - type: Sprite
+    state: pizza-deluxe-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#008000"
+      right:
+      - state: trash-inhand-right
+        color: "#008000"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketPizzaVegTrash
+  name: PocketPizza carton
+  components:
+  - type: Sprite
+    state: pizza-vegetable-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#008000"
+      right:
+      - state: trash-inhand-right
+        color: "#008000"
 
 - type: entity
   parent: FoodSnackBase
@@ -678,6 +984,40 @@
 - type: entity
   categories: [ HideSpawnMenu ]
   parent: FoodPacketTrash
+  id: FoodPacketChipsTubeGreenTrash
+  name: Mr. Chip classic tube
+  components:
+  - type: Sprite
+    state: chipstube-green-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#008000"
+      right:
+      - state: trash-inhand-right
+        color: "#008000"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketChipsTubeRedTrash
+  name: Mr. Chip spicy tube
+  components:
+  - type: Sprite
+    state: chipstube-red-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#008000"
+      right:
+      - state: trash-inhand-right
+        color: "#008000"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
   id: FoodPacketChocolateTrash
   name: chocolate wrapper
   components:
@@ -695,11 +1035,62 @@
 - type: entity
   categories: [ HideSpawnMenu ]
   parent: FoodPacketTrash
+  id: FoodPacketChocolateBerryTrash
+  name: chocolate wrapper
+  components:
+  - type: Sprite
+    state: chocolatebar-berry-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#A20000"
+      right:
+      - state: trash-inhand-right
+        color: "#A20000"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketChocolateCaramelTrash
+  name: chocolate wrapper
+  components:
+  - type: Sprite
+    state: chocolatebar-caramel-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#A20000"
+      right:
+      - state: trash-inhand-right
+        color: "#A20000"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
   id: FoodPacketEnergyTrash
-  name: energybar wrapper
+  name: K-energy wrapper
   components:
   - type: Sprite
     state: energybar-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#9AFF1F"
+      right:
+      - state: trash-inhand-right
+        color: "#9AFF1F"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketEnergyTrashBlue
+  name: K-energy wrapper
+  components:
+  - type: Sprite
+    state: energybar-blue-trash
   - type: Item
     inhandVisuals:
       left:
