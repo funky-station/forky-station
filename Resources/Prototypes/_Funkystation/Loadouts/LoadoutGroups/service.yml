@@ -1,37 +1,37 @@
 - type: loadoutGroup
-  id: FunkyHDHead
-  name: funky-loadout-group-hd-head
+  id: FuHdHead
+  name: fu-loadout-group-hd-head
   minLimit: 0
   loadouts:
-  - FunkyHDPillboxHat
-  - FunkyHDTopHat
+  - FuHdPillboxHat
+  - FuHdTopHat
 
 - type: loadoutGroup
-  id: FunkyHDOuterClothing
-  name: funky-loadout-group-hd-outerclothing
+  id: FuHdOuterclothing
+  name: fu-loadout-group-hd-outerclothing
   minLimit: 0
   loadouts:
-  - FunkyHDCoat
-  - FunkyHDVest
-  - FunkyHDWinterCoat
+  - FuHdCoat
+  - FuHdVest
+  - FuHdWinterCoat
 
 - type: loadoutGroup
-  id: FunkyHDUniform
-  name: funky-loadout-group-hd-uniform
+  id: FuHdUniform
+  name: fu-loadout-group-hd-uniform
   loadouts:
-  - FunkyHDShirtPants
-  - FunkyHDShirtSkirt
+  - FuHdShirtPants
+  - FuHdShirtSkirt
 
 - type: loadoutGroup
-  id: FunkyHDGloves
-  name: funky-loadout-group-hd-gloves
+  id: FuHdGloves
+  name: fu-loadout-group-hd-gloves
   minLimit: 0
   loadouts:
-  - FunkyWhiteGloves # They don't get any other color options because that would be a COMPLETE stylistic faux pas. Gotta Mickey Mousemaxx.
+  - WhiteGloves # They don't get any other color options because that would be a COMPLETE stylistic faux pas. Gotta Mickey Mousemaxx.
 
 - type: loadoutGroup
-  id: FunkyHDShoes
-  name: funky-loadout-group-hd-shoes
+  id: FuHdShoes
+  name: fu-loadout-group-hd-shoes
   loadouts:
-  - FunkyHDLaceupBoots # putting this first so it's the default
-  - FunkyHDHighHeelBoots
+  - FuHdLaceupBoots # putting this first so it's the default
+  - FuHdHighHeelBoots

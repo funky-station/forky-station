@@ -1,25 +1,41 @@
 - type: department
   id: Cargo
-  name: department-Cargo
-  description: department-Cargo-description
+  name: department-Logistics
+  description: department-Logistics-description
   color: "#A46106"
   roles:
+  - Botanist # Funky - Moved from Civilian
   - CargoTechnician
   - Quartermaster
-  - SalvageSpecialist
+  - FuCourier # Funky
+  # - SalvageSpecialist - funky
 
 - type: department
   id: Civilian
   name: department-Civilian
   description: department-Civilian-description
-  color: "#7F7F7F"
+  color: "#808080" # Funky - Changed color to gray, like the icons. Service is now green
   weight: -10
   ignoreForDepartmentFallback: true
   roles:
+  #- Bartender # Funky - All the commented out jobs are moving to Service
+  #- Botanist # Except Botanist which is moving to Logistics
+  #- Chaplain
+  #- Chef
+  #- Clown
+  #- HeadOfPersonnel
+  #- Janitor
+  - Lawyer
+  #- Librarian
+  #- Mime
+  #- Musician
   - Passenger
+  - Reporter
   - Visitor
+  - Prisoner # funky
+  #- ServiceWorker
+  - TramDriver
 
-# Please kill this
 - type: department
   id: CentralCommand
   name: department-CentralCommand
@@ -47,11 +63,13 @@
   - Captain
   - ChiefEngineer
   - ChiefMedicalOfficer
-  - HeadOfPersonnel
-  - HeadOfSecurity
+#  - HeadOfPersonnel - funky
+#  - HeadOfSecurity - funky
   - ResearchDirector
   - Quartermaster
-  # Please kill these
+  - HospitalityDirector # funky
+  - CorporateLiaison # funky
+  - ExecutiveOfficer # funky
   - CentralCommandOfficial
   - CBURN
   - ERTLeader
@@ -70,7 +88,7 @@
   description: department-Engineering-description
   color: "#EFB341"
   roles:
-  - AtmosphericTechnician
+  #- AtmosphericTechnician - funky
   - ChiefEngineer
   - StationEngineer
   - TechnicalAssistant
@@ -89,6 +107,22 @@
   - Paramedic
 
 - type: department
+  id: Security
+  name: department-Security
+  description: department-Security-description
+  color: "#DE3A3A"
+  weight: 20
+  roles:
+#  - HeadOfSecurity - funky
+  - Commandant # funky
+  - Lieutenant # funky
+  - SecurityCadet
+  - SecurityOfficer
+  - Detective
+  - Warden
+  - Dispatcher # funky
+
+- type: department
   id: Science
   name: department-Science
   description: department-Science-description
@@ -99,47 +133,13 @@
   - ResearchAssistant
 
 - type: department
-  id: Security
-  name: department-Security
-  description: department-Security-description
-  color: "#DE3A3A"
-  weight: 20
-  roles:
-  - HeadOfSecurity
-  - SecurityCadet
-  - SecurityOfficer
-  - Detective
-  - Warden
-
-- type: department
-  id: Service
-  name: department-Service
-  description: department-Service-description
-  color: "#9FED58"
-  roles:
-  - Bartender
-  - Botanist
-  - Chaplain
-  - Chef
-  - Clown
-  - HeadOfPersonnel
-  - Janitor
-  - Lawyer
-  - Librarian
-  - Mime
-  - Musician
-  - Reporter
-  - ServiceWorker
-  - TramDriver
-
-- type: department
   id: Silicon
   name: department-Silicon
   description: department-Silicon-description
   color: "#D381C9"
   roles:
   - Borg
-  - StationAi
+  #- StationAi - funky
 
 - type: department
   id: Specific
@@ -149,7 +149,8 @@
   weight: 10
   ignoreForDepartmentFallback: true
   roles:
-  - Reporter
-  - Psychologist
+#  - Reporter - funky
+#  - Psychologist - funky
+  - Dispatcher # funky
   - TramDriver
   primary: false

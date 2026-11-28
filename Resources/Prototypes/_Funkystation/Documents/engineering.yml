@@ -1,9 +1,7 @@
-# Engine status report
 - type: document
-  id: FunkyDocENG01
-  name: funky-doc-eng-01-name
-  description: funky-doc-eng-01-desc
+  id: DocBuildingPermit
+  name: doc-building-permit-name
+  description: doc-building-permit-desc
   category: DocCatEngineering
   paperPrototype: Paper
-  contentFileName: eng-01.txt
-  # This could be made CE access only, but honestly it doesn't really need to be.
+  contentFileName: test.txt # TODO: Change this

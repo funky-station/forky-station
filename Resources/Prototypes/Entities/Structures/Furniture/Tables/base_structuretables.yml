@@ -65,4 +65,3 @@
         - TableMask
         layer:
         - TableLayer
-        - LowImpassable

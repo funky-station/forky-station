@@ -1,35 +1,57 @@
 - type: loadoutGroup
-  id: FunkyCourierHead
-  name: funky-loadout-group-courier-head
+  id: FuCourierHead
+  name: fu-loadout-group-courier-head
   minLimit: 0
   loadouts:
-  - FunkyCourierHat
+  - FuCourierHat
 
 - type: loadoutGroup
-  id: FunkyLogisticsNeck
-  name: funky-loadout-group-cargo-neck
+  id: FuCargoNeck
+  name: fu-loadout-group-cargo-neck
   minLimit: 0
   loadouts:
-  - FunkyLogisticsLiftBelt
+  - FuCargoLiftBelt
 
 - type: loadoutGroup
-  id: FunkyCourierOuterClothing
-  name: funky-loadout-group-courier-outer-clothing
+  id: FuCargoTechnicianOuterClothing
+  name: fu-loadout-group-cargo-technician-outer-clothing
   minLimit: 0
   loadouts:
-  - FunkyCourierWindbreaker
+  - FuCtWindbreaker
 
 - type: loadoutGroup
-  id: FunkyCourierUniform
-  name: funky-loadout-group-courier-uniform
+  id: FuCourierOuterClothing
+  name: fu-loadout-group-courier-outer-clothing
+  minLimit: 0
   loadouts:
-  - FunkyCourierJumpsuit
-  - FunkyCourierTwoPiecePants
-  - FunkyCourierTwoPieceSkirt
+  - FuCourierWindbreaker
+    
+- type: loadoutGroup
+  id: FuQuartermasterOuterClothing
+  name: fu-loadout-group-quartermaster-outer-clothing
+  minLimit: 0
+  loadouts:
+  - FuQmWindbreaker
 
 - type: loadoutGroup
-  id: FunkyCourierShoes
-  name: funky-loadout-group-courier-shoes
+  id: FuCargoTechnicianUniform
+  name: fu-loadout-group-cargo-technician-uniform
+  loadouts:
+  - FuCtJumpsuit
+  - FuCtTwoPiecePants
+  - FuCtTwoPieceSkirt
+
+- type: loadoutGroup
+  id: FuCourierUniform
+  name: fu-loadout-group-courier-uniform
+  loadouts:
+  - FuCourierJumpsuit
+  - FuCourierTwoPiecePants
+  - FuCourierTwoPieceSkirt
+
+- type: loadoutGroup
+  id: FuCourierShoes
+  name: fu-loadout-group-courier-shoes
   loadouts:
   - BlackShoes
-  - FunkyCourierRollerskates
+  - FuCourierRollerskates

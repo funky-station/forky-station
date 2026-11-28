@@ -7,6 +7,7 @@ using Content.Server.DeviceNetwork.Systems;
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Events;
 using Content.Server.Parallax;
+using Content.Server.Screens.Components;
 using Content.Server.Shuttles.Components;
 using Content.Server.Shuttles.Events;
 using Content.Server.Spawners.Components;
@@ -16,12 +17,12 @@ using Content.Server.Station.Systems;
 using Content.Shared.Administration;
 using Content.Shared.CCVar;
 using Content.Shared.Damage.Components;
+using Content.Shared.DeviceNetwork;
 using Content.Shared.DeviceNetwork.Components;
 using Content.Shared.GameTicking;
 using Content.Shared.Mobs.Components;
 using Content.Shared.Movement.Components;
 using Content.Shared.Parallax.Biomes;
-using Content.Shared.RoundEnd;
 using Content.Shared.Salvage;
 using Content.Shared.Shuttles.Components;
 using Content.Shared.Tiles;
@@ -207,10 +208,10 @@ public sealed partial class ArrivalsSystem : EntitySystem
             TryComp<FTLComponent>(shuttleUid, out var ftlComp);
             var ftlTime = TimeSpan.FromSeconds(ftlComp?.TravelTime ?? _shuttles.DefaultTravelTime);
 
-            var payload = new ScreenShuttlePayload
+            var payload = new NetworkPayload
             {
-                Shuttle = shuttleUid,
-                ShuttleTime = ftlTime,
+                [ShuttleTimerMasks.ShuttleMap] = shuttleUid,
+                [ShuttleTimerMasks.ShuttleTime] = ftlTime
             };
 
             // unfortunate levels of spaghetti due to roundstart arrivals ftl behavior
@@ -223,16 +224,16 @@ public sealed partial class ArrivalsSystem : EntitySystem
                 sourceMap = station == null ? null : Transform(station.Value)?.MapUid;
                 arrivalsDelay += RoundStartFTLDuration;
                 component.FirstRun = false;
-                payload.DestinationMap = Transform(args.TargetCoordinates.EntityId).MapUid;
-                payload.DestinationTime = ftlTime;
+                payload.Add(ShuttleTimerMasks.DestMap, Transform(args.TargetCoordinates.EntityId).MapUid);
+                payload.Add(ShuttleTimerMasks.DestTime, ftlTime);
             }
             else
                 sourceMap = args.FromMapUid;
 
-            payload.SourceMap = sourceMap;
-            payload.SourceTime = ftlTime + TimeSpan.FromSeconds(arrivalsDelay);
+            payload.Add(ShuttleTimerMasks.SourceMap, sourceMap);
+            payload.Add(ShuttleTimerMasks.SourceTime, ftlTime + TimeSpan.FromSeconds(arrivalsDelay));
 
-            _deviceNetworkSystem.SendPacket(shuttleUid, null, ref payload, netComp.TransmitFrequency);
+            _deviceNetworkSystem.QueuePacket(shuttleUid, null, payload, netComp.TransmitFrequency);
         }
 
         // Don't do anything here when leaving arrivals.
@@ -281,15 +282,15 @@ public sealed partial class ArrivalsSystem : EntitySystem
 
         if (TryComp<DeviceNetworkComponent>(uid, out var netComp))
         {
-            var payload = new ScreenShuttlePayload
+            var payload = new NetworkPayload
             {
-                Shuttle = uid,
-                ShuttleTime = dockTime,
-                SourceMap = args.MapUid,
-                SourceTime = dockTime,
-                Docked = true,
+                [ShuttleTimerMasks.ShuttleMap] = uid,
+                [ShuttleTimerMasks.ShuttleTime] = dockTime,
+                [ShuttleTimerMasks.SourceMap] = args.MapUid,
+                [ShuttleTimerMasks.SourceTime] = dockTime,
+                [ShuttleTimerMasks.Docked] = true
             };
-            _deviceNetworkSystem.SendPacket(uid, null, ref payload, netComp.TransmitFrequency);
+            _deviceNetworkSystem.QueuePacket(uid, null, payload, netComp.TransmitFrequency);
         }
     }
 

@@ -1,16 +1,15 @@
-# Command
 - type: roleLoadout
   id: JobCaptain
   groups:
   - CaptainHead
   - CaptainNeck
   - CaptainJumpsuit
-  - CaptainBackpack
   - CaptainOuterClothing
+  - Pager
   - AssistiveItems
   - Survival
   - Trinkets
-  #- CaptainJobTrinkets
+  - CaptainJobTrinkets # Funky uncommented
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
@@ -23,11 +22,12 @@
   - HoPJumpsuit
   - HoPBackpack
   - HoPOuterClothing
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
-  #- HoPJobTrinkets
+  - HoPJobTrinkets # Funky uncommented
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
@@ -48,12 +48,12 @@
   groups:
   - GroupTankHarness
   - PassengerJumpsuit
-  - CommonBackpack
   - PassengerNeck
   - PassengerFace
   - PassengerGloves
   - PassengerOuterClothing
   - PassengerShoes
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -68,8 +68,8 @@
   - GroupTankHarness
   - BartenderHead
   - BartenderJumpsuit
-  - CommonBackpack
   - BartenderOuterClothing
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -83,7 +83,7 @@
   groups:
   - GroupTankHarness
   - BartenderJumpsuit
-  - CommonBackpack
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -99,8 +99,8 @@
   - ChefHead
   - ChefMask
   - ChefJumpsuit
-  - CommonBackpack
   - ChefOuterClothing
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -114,7 +114,7 @@
   groups:
   - GroupTankHarness
   - LibrarianJumpsuit
-  - CommonBackpack
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -129,7 +129,7 @@
   - GroupTankHarness
   - LawyerNeck
   - LawyerJumpsuit
-  - CommonBackpack
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -147,9 +147,9 @@
   - ChaplainMask
   - ChaplainNeck
   - ChaplainJumpsuit
-  - CommonBackpack
   - ChaplainOuterClothing
   - ChaplainBible
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -165,8 +165,8 @@
   - JanitorHead
   - JanitorJumpsuit
   - JanitorGloves
-  - CommonBackpack
   - JanitorOuterClothing
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -183,6 +183,7 @@
   - BotanistJumpsuit
   - BotanistBackpack
   - BotanistOuterClothing
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -201,6 +202,7 @@
   - ClownBackpack
   - ClownOuterClothing
   - ClownShoes
+  - Pager
   - Glasses
   - AssistiveItems
   - SurvivalClown
@@ -216,9 +218,10 @@
   - MimeHead
   - MimeMask
   - MimeJumpsuit
-  - MimeBackpack
+  # - MimeBackpack # funky. mime wrath
   - MimeOuterClothing
   - MimeBelt
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -232,9 +235,9 @@
   groups:
   - GroupTankHarness
   - MusicianJumpsuit
-  - CommonBackpack
   - MusicianOuterClothing
   - Instruments
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -250,15 +253,16 @@
   - GroupTankHarness
   - QuartermasterHead
   - QuartermasterNeck
+  - FuQuartermasterOuterClothing # Funky - see previous outerclothing
   - QuartermasterJumpsuit
-  - CargoTechnicianBackpack
-  - QuartermasterOuterClothing
+  # Funky - previously QuartermasterOuterClothing
   - QuartermasterShoes
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
-  #- QuartermasterJobTrinkets
+  - QuartermasterJobTrinkets # Funky uncommented
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
@@ -267,11 +271,14 @@
   groups:
   - GroupTankHarness
   - CargoTechnicianHead
-  - CargoTechnicianJumpsuit
+  - FuCargoNeck # Funky - new
+  - FuCargoTechnicianOuterClothing # Funky - see previous outerclothing
+  - FuCargoTechnicianUniform # Funky - previously CargoTechnicianJumpsuit
   - CargoTechnicianBackpack
-  - CargoTechnicianOuterClothing
+   # Funky - previously CargoTechnicianOuterClothing
   - CargoTechnicianShoes
-  - CargoTechnicianID
+  #- CargoTechnicianID # Funky: the wallet-ening, also removing the loadout choice for senior stuff
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -287,6 +294,7 @@
   - SalvageSpecialistBackpack
   - SalvageSpecialistOuterClothing
   - SalvageSpecialistShoes
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -302,14 +310,14 @@
   - GroupTankHarness
   - ChiefEngineerHead
   - ChiefEngineerJumpsuit
-  - StationEngineerBackpack
   - ChiefEngineerNeck
   - ChiefEngineerOuterClothing
   - ChiefEngineerShoes
+  - Pager
   - AssistiveItems
   - SurvivalExtended
   - Trinkets
-  #- ChiefEngineerJobTrinkets
+  - ChiefEngineerJobTrinkets
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
@@ -317,8 +325,10 @@
   id: JobTechnicalAssistant
   groups:
   - GroupTankHarness
-  - TechnicalAssistantJumpsuit
+  - FuTechnicalAssistantHead
+  - FuTechnicalAssistantUniform
   - StationEngineerBackpack
+  - Pager
   - AssistiveItems
   - SurvivalExtended
   - Trinkets
@@ -330,12 +340,13 @@
   id: JobStationEngineer
   groups:
   - GroupTankHarness
-  - StationEngineerHead
-  - StationEngineerJumpsuit
+  - FuStationEngineerHead # funky
+  - FuStationEngineerUniform # funky
   - StationEngineerBackpack
   - StationEngineerOuterClothing
   - StationEngineerShoes
-  - StationEngineerID
+  #- StationEngineerID # Funky: the wallet-ening, also removing the loadout choice for senior stuff
+  - Pager
   - AssistiveItems
   - SurvivalExtended
   - Trinkets
@@ -351,6 +362,7 @@
   - AtmosphericTechnicianBackpack
   - AtmosphericTechnicianOuterClothing
   - AtmosphericTechnicianShoes
+  - Pager
   - AssistiveItems
   - SurvivalExtended
   - Trinkets
@@ -366,15 +378,15 @@
   - ResearchDirectorHead
   - ResearchDirectorNeck
   - ResearchDirectorJumpsuit
-  - ScientistBackpack
   - ResearchDirectorOuterClothing
   - ScientistGloves
   - ResearchDirectorShoes
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
-  #- ResearchDirectorJobTrinkets
+  - ResearchDirectorJobTrinkets # Funky uncommented
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
@@ -385,11 +397,11 @@
   - ScientistHead
   - ScientistNeck
   - ScientistJumpsuit
-  - ScientistBackpack
   - ScientistOuterClothing
   - ScientistGloves
   - ScientistShoes
-  - ScientistPDA
+  #- ScientistPDA # Funky: the wallet-ening, also removing the loadout choice for senior stuff
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -403,7 +415,7 @@
   groups:
   - GroupTankHarness
   - ResearchAssistantJumpsuit
-  - ScientistBackpack
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -424,6 +436,7 @@
   - HeadofSecurityOuterClothing
   - SecurityShoes
   - AssistiveItems
+  - Pager
   - SurvivalSecurity
   - Trinkets
   - HeadofSecurityJobTrinkets
@@ -434,11 +447,13 @@
   id: JobWarden
   groups:
   - WardenHead
+  - WardenNeck
   - WardenJumpsuit
   - SecurityBackpack
   - SecurityBelt
   - WardenOuterClothing
   - SecurityShoes
+  - Pager
   - AssistiveItems
   - SurvivalSecurity
   - Trinkets
@@ -450,13 +465,16 @@
   id: JobSecurityOfficer
   groups:
   - SecurityHead
+  - SecurityNeck
   - SecurityJumpsuit
+  - SecurityGloves
   - SecurityBackpack
   - SecurityOuterClothing
   - SecurityShoes
-  - SecurityPDA
+  #- SecurityPDA # Funky: the wallet-ening, also removing the loadout choice for senior stuff
   - SecurityBelt
   - AssistiveItems
+  - Pager
   - SurvivalSecurity
   - Trinkets
   - SecurityJobTrinkets
@@ -469,9 +487,9 @@
   - DetectiveHead
   - DetectiveNeck
   - DetectiveJumpsuit
-  - SecurityBackpack
   - DetectiveOuterClothing
   - SecurityShoes
+  - Pager
   - AssistiveItems
   - SurvivalSecurity
   - Trinkets
@@ -482,9 +500,11 @@
 - type: roleLoadout
   id: JobSecurityCadet
   groups:
+  - SecurityCadetHat
   - SecurityCadetJumpsuit
   - SecurityBackpack
   - AssistiveItems
+  - Pager
   - SurvivalSecurity
   - Trinkets
   #- SecurityCadetJobTrinkets
@@ -495,11 +515,11 @@
 - type: roleLoadout
   id: JobReporter
   groups:
+  - Pager
   - GroupTankHarness
   - ReporterJumpsuit
   - ReporterHead
   - ReporterOuterClothing
-  - CommonBackpack
   - Glasses
   - AssistiveItems
   - Survival
@@ -513,7 +533,7 @@
   groups:
   - GroupTankHarness
   - PsychologistJumpsuit
-  - MedicalBackpack
+  - Pager
   - Glasses
   - AssistiveItems
   - Survival
@@ -526,7 +546,6 @@
   id: JobTramDriver
   groups:
   - GroupTankHarness
-  - CommonBackpack
   - TramDriverJumpsuit
   - TramDriverOuterClothing #Vest and such
   - TramDriverHat

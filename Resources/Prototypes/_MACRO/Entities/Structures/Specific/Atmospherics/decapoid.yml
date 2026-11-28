@@ -21,38 +21,12 @@
   id: AirSensorDecapoid
 
 - type: entity
-  parent: !type:CreateVariants
-    sequences:
-    - [AirSensorDecapoidBase, GasVentPump]
-    - [AirSensorDecapoidBase, GasVentPumpAlt1]
-    - [AirSensorDecapoidBase, GasVentPumpAlt2]
-  id: !type:CreateVariants
-    values:
-    - GasVentPumpDecapoid,
-    - GasVentPumpDecapoidAlt1,
-    - GasVentPumpDecapoidAlt2
-  categories: !type:CreateVariants
-    sequences:
-    - [ ]
-    - [ HideSpawnMenu ]
-    - [ HideSpawnMenu ]
+  parent: [AirSensorDecapoidBase, GasVentPump]
+  id: GasVentPumpDecapoid
 
 - type: entity
-  parent: !type:CreateVariants
-    sequences:
-    - [AirSensorDecapoidBase, GasVentScrubber]
-    - [AirSensorDecapoidBase, GasVentScrubberAlt1]
-    - [AirSensorDecapoidBase, GasVentScrubberAlt2]
-  id: !type:CreateVariants
-    values:
-    - GasVentScrubberDecapoid,
-    - GasVentScrubberDecapoidAlt1
-    - GasVentScrubberDecapoidAlt2
-  categories: !type:CreateVariants
-    sequences:
-    - [ ]
-    - [ HideSpawnMenu ]
-    - [ HideSpawnMenu ]
+  parent: [AirSensorDecapoidBase, GasVentScrubber]
+  id: GasVentScrubberDecapoid
   components:
   - type: GasVentScrubber
     wideNet: true # Air alarm with auto mode overrides filters with hardcoded defaults so default to widenet

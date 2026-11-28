@@ -1,18 +1,16 @@
 #Fluids
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerVodka
-  name: Reaction with potato based alcohol
+  tip: artifact-trigger-hint-vodka
   components:
   - type: XATReactive
     reagents:
     - Vodka
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerMilk
-  name: Reaction with dairy
+  tip: artifact-trigger-hint-milk
   components:
   - type: XATReactive
     reagents:
@@ -22,103 +20,92 @@
     - MilkStrawberry
     - MilkBanana
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerBleach
-  name: Reaction with disinfectant
+  tip: artifact-trigger-hint-bleach
   components:
   - type: XATReactive
     reagents:
     - Bleach
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerCleaner
-  name: Reaction with surfactant fluid
+  tip: artifact-trigger-hint-surfactant
   components:
   - type: XATReactive
     reagents:
     - SpaceCleaner
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerMutagen
-  name: Reaction with unstable biological liquids
+  tip: artifact-trigger-hint-unstable-mutagen
   components:
   - type: XATReactive
     reagents:
     - UnstableMutagen
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerCoffee
-  name: Reaction to liquid energy
+  tip: artifact-trigger-hint-coffee
   components:
   - type: XATReactive
     reagents:
     - Coffee
     - CafeLatte
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerLube
-  name: Reaction to lubricant
+  tip: artifact-trigger-hint-lube
   components:
   - type: XATReactive
     reagents:
     - SpaceLube
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerLSD
-  name: Reaction to psychedelics
+  tip: artifact-trigger-hint-lsd
   components:
   - type: XATReactive
     reagents:
     - MindbreakerToxin
     - SpaceDrugs
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerCopper
-  name: Reaction to cupric liquid
+  tip: artifact-trigger-copper
   components:
   - type: XATReactive
     reagents:
     - Copper
     - CopperBlood
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerEgg
-  name: Reaction to liquid, unborn life from a hard shell
+  tip: artifact-trigger-hint-egg
   components:
   - type: XATReactive
     reagents:
     - Egg
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerWine
-  name: Reaction to fermented grapes
+  tip: artifact-trigger-hint-wine
   components:
   - type: XATReactive
     reagents:
     - Wine
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerBeer
-  name: Reaction to fermented hops
+  tip: artifact-trigger-hint-beer
   components:
   - type: XATReactive
     reagents:
     - Beer
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerCitrus
-  name: Reaction to citrus
+  tip: artifact-trigger-hint-citrus
   components:
   - type: XATReactive
     reagents:
@@ -129,10 +116,9 @@
     - JuiceLime
     - OrangeLimeSoda
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerSilicon
-  name: Reaction with silicone
+  tip: artifact-trigger-hint-silicon
   components:
   - type: XATCompNearby
     requireComponentWithName: BorgChassis
@@ -141,10 +127,9 @@
     reagents:
     - Silicon
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerMatch
-  name: Reaction to phosphorus
+  tip: artifact-trigger-hint-match
   components:
   - type: XATCompNearby
     requireComponentWithName: Matchstick
@@ -155,91 +140,81 @@
 
 #Components
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerGeiger
-  name: Reaction to radiologically sensitive materials
+  tip: artifact-trigger-hint-geiger
   components:
   - type: XATCompNearby
     requireComponentWithName: Geiger
     radius: 2
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerRadio
-  name: Reaction to radio transmissions
+  tip: artifact-trigger-hint-radio
   components:
   - type: XATCompNearby
     requireComponentWithName: RadioSpeaker
     radius: 2
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerFlashImmunity
-  name: Reaction to reflective materials
+  tip: artifact-trigger-hint-flash-immunity
   components:
   - type: XATCompNearby
     requireComponentWithName: FlashImmunity
     radius: 2
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerTechnologyDisk
-  name: Reaction to magnetic storage
+  tip: artifact-trigger-hint-tech-disc
   components:
   - type: XATCompNearby
     requireComponentWithName: TechnologyDisk
     radius: 2
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerPaper
-  name: Reaction to pulped fibers
+  tip: artifact-trigger-hint-paper
   components:
   - type: XATCompNearby
     requireComponentWithName: Paper
     radius: 2
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerBattery
-  name: Reaction to power storage medium
+  tip: artifact-trigger-hint-battery
   components:
   - type: XATCompNearby
     requireComponentWithName: Battery
     radius: 2
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerAnomScanner
-  name: Reaction to anomalous research equipment
+  tip: artifact-trigger-hint-anom-scanner
   components:
   - type: XATCompNearby
     requireComponentWithName: AnomalyScanner
     radius: 2
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerLightbulb
-  name: Reaction to florescent materials
+  tip: artifact-trigger-hint-light-bulb
   components:
   - type: XATCompNearby
     requireComponentWithName: LightBulb
     radius: 2
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerPAI
-  name: Reaction to compact artificial life
+  tip: artifact-trigger-hint-pai
   components:
   - type: XATCompNearby
     requireComponentWithName: PAI
     radius: 2
 
-- type: entity
-  parent: BaseXenoArtifactTrigger
+- type: xenoArchTrigger
   id: TriggerDice
-  name: Reaction to random chance
+  tip: artifact-trigger-hint-dice
   components:
   - type: XATCompNearby
     requireComponentWithName: Dice

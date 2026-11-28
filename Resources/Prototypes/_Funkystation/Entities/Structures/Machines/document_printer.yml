@@ -121,16 +121,17 @@
     board: DocumentPrinterXOCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - FunkyDocCMD01
-    - FunkyDocCMD02
-    - FunkyDocCMD03
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder
+    - DocCommandPromotion
+    - DocJobTransfer
+    - DocDemotionNotice
+    - DocGeneralComplaint
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
 
-# For public use (no command, sec, or IA documents)
+# For public use (no command or otherwise "classified" documents)
 - type: entity
   parent: BaseDocumentPrinter
   id: DocumentPrinterPublic
@@ -138,14 +139,16 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - FunkyDocENG01
-    - FunkyDocRND01
-    - FunkyDocRND02
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder
+    - DocGeneralComplaint
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
 
 # For Command (should have all documents except CC specific ones)
 - type: entity
@@ -157,22 +160,21 @@
     board: DocumentPrinterBridgeCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - FunkyDocCMD01
-    - FunkyDocCMD02
-    - FunkyDocCMD03
-    - FunkyDocCMD04
-    - FunkyDocENG01
-    - FunkyDocIAB01
-    - FunkyDocIAB02
-    - FunkyDocSEC01
-    - FunkyDocSEC02
-    - FunkyDocRND01
-    - FunkyDocRND02
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder
+    - DocGeneralComplaint
+    - DocCommandPromotion
+    - DocJobTransfer
+    - DocDemotionNotice
+    - DocNda
+    - DocAnomalyLog
+    - DocAutopsy
+    - DocMaterialRequest
+    - DocDepartmentAudit
+    - DocBuildingPermit
+    emagDocuments:
+    - DocSyndicateRecruitment
+    managerDocuments:
+    - DocClownAAForm
+    - DocXOMurder
 
 # for CentComm, should only have CC documents (To be mapped in CC, used by admins and CCIs)
 - type: entity
@@ -183,41 +185,3 @@
   - type: DocumentPrinter
     availableDocuments:
     - DocGeneralComplaint
-
-# For Internal Affairs (sec and IA documents)
-- type: entity
-  parent: BaseDocumentPrinter
-  id: FunkyDocumentPrinterIA
-  suffix: Internal Affairs
-  components:
-  - type: Machine
-    board: FunkyDocumentPrinterIACircuitboard
-  - type: DocumentPrinter
-    availableDocuments:
-    - FunkyDocIAB01
-    - FunkyDocIAB02
-    - FunkyDocSEC01
-    - FunkyDocSEC02
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder
-
-# For Security (just sec documents)
-- type: entity
-  parent: BaseDocumentPrinter
-  id: FunkyDocumentPrinterSecurity
-  suffix: Security
-  components:
-  - type: Machine
-    board: FunkyDocumentPrinterSecurityCircuitboard
-  - type: DocumentPrinter
-    availableDocuments:
-    - FunkyDocSEC01
-    - FunkyDocSEC02
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder

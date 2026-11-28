@@ -1,28 +1,31 @@
 - type: job
-  id: FunkyLieutenant
-  name: funky-job-name-lieutenant
-  description: funky-job-description-lieutenant
-  playTimeTracker: FunkyJobLieutenant
-  requiresNda: Security
+  id: Lieutenant
+  name: job-name-lieutenant
+  description: job-description-lieutenant
+  playTimeTracker: JobLieutenant
+  requiresNda: Security # Funky
   requirements:
   - !type:RoleTimeRequirement
     role: JobSecurityOfficer
     time: 5h
-  startingGear: FunkyLieutenantGear
-  icon: "FunkyJobIconLieutenant"
-  supervisors: funky-job-supervisors-commandant
+  startingGear: LieutenantGear
+  icon: "JobIconDeputy"
+  supervisors: job-supervisors-commandant
   access:
   - Security
   - Brig
   - Maintenance
   - External
   - Cryogenics
+  #special:
+  #- !type:AddImplantSpecial
+  #  implants: [ MindShieldImplant ] # Removed mindshields
 
 - type: startingGear
-  id: FunkyLieutenantGear
+  id: LieutenantGear
   equipment:
     id: LieutenantWallet
-    eyes: ClothingEyesGlassesSunglasses
+    eyes: ClothingEyesGlassesSecurity
     ears: ClothingHeadsetSecurity
     pocket2: WeaponPistolMk58
   storage:
@@ -31,8 +34,8 @@
     - MagazinePistol
 
 - type: chameleonOutfit
-  id: FunkyLieutenantChameleonOutfit
-  job: FunkyLieutenant
+  id: LieutenantChameleonOutfit
+  job: Lieutenant
   hasMindShield: true
   equipment:
     head: ClothingHeadHatBeretSecurity

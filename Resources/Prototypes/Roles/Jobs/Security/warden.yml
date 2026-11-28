@@ -3,6 +3,7 @@
   name: job-name-warden
   description: job-description-warden
   playTimeTracker: JobWarden
+  requiresNda: Security # Funky
   requirements:
     - !type:RoleTimeRequirement
       role: JobSecurityOfficer
@@ -12,7 +13,7 @@
       time: 10h
   startingGear: WardenGear
   icon: "JobIconWarden"
-  supervisors: job-supervisors-hos
+  supervisors: job-supervisors-commandant #funky
   access:
   - Security
   - Brig
@@ -23,16 +24,16 @@
   - Cryogenics
   - GenpopEnter
   - GenpopLeave
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  #special:
+  #- !type:AddImplantSpecial
+  #  implants: [ MindShieldImplant ] # Funky - Removed mindshields
 
 - type: startingGear
   id: WardenGear
   equipment:
     eyes: ClothingEyesGlassesSecurity
-    id: WardenPDA
-    ears: ClothingHeadsetSecurity
+    id: WardenWallet # Funky: the wallet-ening
+    ears: ClothingHeadsetWarden # funkystation
     pocket1: WeaponPistolMk58
   storage:
     back:

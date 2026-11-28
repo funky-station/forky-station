@@ -1,9 +1,0 @@
-- type: job
-  id: Chaplain
-  supervisors: funky-job-supervisors-hd
-
-- type: startingGear
-  id: ChaplainGear
-  equipment:
-    id: ChaplainWallet
-    pocket2: PouchGeneric

@@ -7,12 +7,10 @@
   flavor: nutriment
   color: "#24591F"
   metabolisms:
-    Digestion:
-      metabolismRate: 1
+    Metabolites:
       effects:
       - !type:Satiate
         satiationType: Hunger
-        factor: 3
         conditions: # macro add
         - !type:MetabolizerTypeCondition
           type: [Kodepiia]
@@ -33,7 +31,7 @@
   flavor: vitamin
   color: "#D3D3D3"
   metabolisms:
-    Digestion: #This makes it not compete with medicines, a large bonus for something that can heal
+    Metabolites: #This makes it not compete with medicines, a large bonus for something that can heal
       effects:
       - !type:EvenHealthChange
         probability: 0.5
@@ -65,7 +63,7 @@
   flavor: protein
   color: "#FFFFE5"
   metabolisms:
-    Digestion:
+    Metabolites:
       effects:
       - !type:EvenHealthChange
         probability: 0.5
@@ -113,7 +111,7 @@
   color: white
   meltingPoint: 146.0
   metabolisms:
-    Digestion:
+    Metabolites:
       effects:
       - !type:Satiate
         satiationType: Hunger

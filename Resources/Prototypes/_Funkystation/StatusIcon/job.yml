@@ -2,141 +2,133 @@
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconCentralCommandIntern
+  id: JobIconCentralCommandIntern
   icon:
     sprite: &icon-rsi /Textures/_Funkystation/Interface/Misc/job_icons.rsi
     state: CentralCommandIntern
-  jobName: funky-job-name-cci
+  jobName: job-name-cci
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconCentralCommandOfficial
+  id: JobIconCentralCommandOfficial
   icon:
     sprite: *icon-rsi
     state: CentralCommandOfficial
-  jobName: funky-job-name-cco
+  jobName: job-name-cco
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconNanoTrasenCareerTrainer
+  id: JobIconNanotrasenCareerTrainer
   icon:
     sprite: *icon-rsi
     state: NanotrasenCareerTrainer
-  jobName: funky-job-name-nct
+  jobName: job-name-nct
 
 # Command
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconCorporateLiaison
+  id: JobIconCorporateLiaison
   icon:
     sprite: *icon-rsi
     state: CorporateLiaison
-  jobName: funky-job-name-cl
+  jobName: job-name-cl
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconExecutiveOfficer
+  id: JobIconExecutiveOfficer
   icon:
     sprite: *icon-rsi
     state: ExecutiveOfficer
-  jobName: funky-job-name-xo
+  jobName: job-name-xo
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconHospitalityDirector
+  id: JobIconHospitalityDirector
   icon:
     sprite: *icon-rsi
     state: HospitalityDirector
-  jobName: funky-job-name-hd
+  jobName: job-name-hd
 
 # Logistics
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconCourier
+  id: JobIconCourier
   icon:
     sprite: *icon-rsi
     state: Courier
-  jobName: funky-job-name-courier
+  jobName: job-name-courier
 
 # Internal Affairs
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconInternalAffairsAgent
+  id: JobIconInternalAffairsAgent
   icon:
     sprite: *icon-rsi
     state: InternalAffairsAgent
-  jobName: funky-job-name-iaa
+  jobName: job-name-iaa
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconMagistrate
+  id: JobIconMagistrate
   icon:
     sprite: *icon-rsi
     state: Magistrate
-  jobName: funky-job-name-magistrate
+  jobName: job-name-magistrate
 
 
 # Security
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconCommandant
+  id: JobIconDeputy
   icon:
     sprite: *icon-rsi
-    state: HeadOfSecurity # TODO: Rename this
-  jobName: funky-job-name-commandant
-
-- type: jobIcon
-  parent: JobIcon
-  id: FunkyJobIconLieutenant
-  icon:
-    sprite: *icon-rsi
-    state: Deputy # TODO: Rename this
-  jobName: funky-job-name-lieutenant
+    state: Deputy
+  jobName: job-name-deputy
 
 # Service
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconFitnessInstructor
+  id: JobIconFitnessInstructor
   icon:
     sprite: *icon-rsi
     state: FitnessInstructor
-  jobName: funky-job-name-fitness-instructor
+  jobName: job-name-fitness-instructor
 
 # Visitors etc.
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconCommandMaid
+  id: JobIconCommandMaid
   icon:
     sprite: *icon-rsi
     state: CommandMaid
-  jobName: funky-job-name-command-maid
+  jobName: job-name-command-maid
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconCowboy
+  id: JobIconCowboy
   icon:
     sprite: *icon-rsi
     state: Cowboy
-  jobName: funky-job-name-cowboy
+  jobName: job-name-cowboy
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconPartyMaker
+  id: JobIconPartyMaker
   icon:
     sprite: *icon-rsi
     state: PartyMaker
-  jobName: funky-job-name-party-maker
+  jobName: job-name-party-maker
 
 - type: jobIcon
   parent: JobIcon
-  id: FunkyJobIconSecurityClown
+  id: JobIconSecurityClown
   icon:
     sprite: *icon-rsi
     state: SecurityClown
-  jobName: funky-job-name-security-clown
+  jobName: job-name-security-clown

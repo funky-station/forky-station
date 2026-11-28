@@ -94,6 +94,7 @@ public sealed partial class NuclearReactorSystem : SharedNuclearReactorSystem
         SubscribeLocalEvent<NuclearReactorComponent, ReactorControlRodModifyMessage>(OnControlRodMessage);
 
         // Signal events
+        SubscribeLocalEvent<NuclearReactorComponent, SignalReceivedEvent>(OnSignalReceived);
         SubscribeLocalEvent<NuclearReactorComponent, PortDisconnectedEvent>(OnPortDisconnected);
 
         // Anchor events
@@ -838,10 +839,10 @@ public sealed partial class NuclearReactorSystem : SharedNuclearReactorSystem
     }
     #endregion
 
-    [SubscribeLocalEvent]
-    private void OnSignalReceived(EntityUid uid, NuclearReactorComponent comp,  ref SignalReceivedEvent<LogicStatePayload> args)
+    private void OnSignalReceived(EntityUid uid, NuclearReactorComponent comp, ref SignalReceivedEvent args)
     {
-        var state = args.Data.State;
+        var state = SignalState.Momentary;
+        args.Data?.TryGetValue(DeviceNetworkConstants.LogicState, out state);
 
         if (args.Port == comp.ControlRodInsertPort)
             comp.InsertPortState = state;

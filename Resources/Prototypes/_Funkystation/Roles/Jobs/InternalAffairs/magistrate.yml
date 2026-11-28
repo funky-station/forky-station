@@ -1,18 +1,19 @@
 - type: job
-  id: FunkyMagistrate
-  name: funky-job-name-magistrate
-  description: funky-job-description-magistrate
-  playTimeTracker: FunkyJobMagistrate
+  id: Magistrate
+  name: job-name-magistrate
+  description: job-description-magistrate
+  playTimeTracker: JobMagistrate
   requirements:
   - !type:RoleTimeRequirement
-    role: FunkyJobInternalAffairsAgent
+    role: JobIAA
     time: 5h
   - !type:DepartmentTimeRequirement
     department: Security
     time: 5h
-  startingGear: FunkyMagistrateGear
-  icon: "FunkyJobIconMagistrate"
-  supervisors: funky-job-supervisors-xo
+
+  startingGear: MagistrateGear
+  icon: "JobIconMagistrate"
+  supervisors: job-supervisors-xo
   access:
   - Magistrate
   - Brig
@@ -20,7 +21,7 @@
   - Maintenance
 
 - type: startingGear
-  id: FunkyMagistrateGear
+  id: MagistrateGear
   equipment:
     head: ClothingHeadHatPwig
     shoes: ClothingShoesBootsLaceup
@@ -33,8 +34,8 @@
     - BookSentencingGuidelines
 
 - type: chameleonOutfit
-  id: FunkyMagistrateChameleonOutfit
-  job: FunkyMagistrate
+  id: MagistrateChameleonOutfit
+  job: Magistrate
   equipment:
     mask: ClothingMaskNeckGaiter
     neck: ClothingNeckScarfStripedPurple

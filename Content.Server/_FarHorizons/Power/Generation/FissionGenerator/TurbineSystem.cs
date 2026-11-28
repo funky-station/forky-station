@@ -77,6 +77,7 @@ public sealed partial class TurbineSystem : SharedTurbineSystem
         SubscribeLocalEvent<TurbineComponent, TurbineChangeFlowRateMessage>(OnTurbineFlowRateChanged);
         SubscribeLocalEvent<TurbineComponent, TurbineChangeStatorLoadMessage>(OnTurbineStatorLoadChanged);
 
+        SubscribeLocalEvent<TurbineComponent, SignalReceivedEvent>(OnSignalReceived);
         SubscribeLocalEvent<TurbineComponent, PortDisconnectedEvent>(OnPortDisconnected);
 
         SubscribeLocalEvent<TurbineComponent, AnchorStateChangedEvent>(OnAnchorChanged);
@@ -399,10 +400,10 @@ public sealed partial class TurbineSystem : SharedTurbineSystem
     }
     #endregion
 
-    [SubscribeLocalEvent]
-    private void OnSignalReceived(EntityUid uid, TurbineComponent comp, ref SignalReceivedEvent<LogicStatePayload> args)
+    private void OnSignalReceived(EntityUid uid, TurbineComponent comp, ref SignalReceivedEvent args)
     {
-        var state = args.Data.State;
+        var state = SignalState.Momentary;
+        args.Data?.TryGetValue(DeviceNetworkConstants.LogicState, out state);
 
         if (args.Port == comp.StatorLoadIncreasePort)
             comp.IncreasePortState = state;

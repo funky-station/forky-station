@@ -1,10 +1,10 @@
 - type: job
-  id: FunkyCourier
-  name: funky-job-name-courier
-  description: funky-job-description-courier
-  playTimeTracker: FunkyJobCourier
-  startingGear: FunkyCourierGear
-  icon: "FunkyJobIconCourier"
+  id: FuCourier
+  name: job-name-courier
+  description: job-description-courier
+  playTimeTracker: JobFuCourier
+  startingGear: FuCourierGear
+  icon: "JobIconCourier"
   supervisors: job-supervisors-qm
   access:
   - Cargo
@@ -18,7 +18,7 @@
     prototype: BoxCardboard
 
 - type: startingGear
-  id: FunkyCourierGear
+  id: FuCourierGear
   equipment:
     id: CourierWallet
     ears: ClothingHeadsetCargo
@@ -28,8 +28,8 @@
     #- Stuff
 
 - type: chameleonOutfit
-  id: FunkyCourierChameleonOutfit
-  job: FunkyCourier
+  id: CourierChameleonOutfit
+  job: FuCourier
   equipment:
     head: FuClothingHeadHatCourier
     eyes: ClothingEyesGlassesCheapSunglasses

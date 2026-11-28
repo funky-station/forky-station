@@ -15,7 +15,7 @@
     - id: ClothingOuterArmorBasicSlim
     - id: WeaponShotgunDoubleBarreledRubber
     - id: DrinkShaker
-    #- id: ClothingEyesHudBeer # Funky - Removing HUDs. TODO: Move this change to a partial when that's possible
+    - id: ClothingEyesHudBeer
     - id: HandLabeler
     - id: DrinkBeerBottleFull
       amount: !type:BinomialNumberSelector

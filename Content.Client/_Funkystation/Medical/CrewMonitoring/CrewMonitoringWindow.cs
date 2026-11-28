@@ -1,8 +1,7 @@
 ﻿using System.Linq;
-using Content.Shared.Medical.SuitSensors;
+using Content.Shared.Medical.SuitSensor;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
-
 
 namespace Content.Client.Medical.CrewMonitoring;
 

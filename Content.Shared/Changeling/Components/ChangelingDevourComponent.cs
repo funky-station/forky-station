@@ -91,8 +91,9 @@ public sealed partial class ChangelingDevourComponent : Component
     {
         DamageDict = new()
         {
-            { "Slash", 15},
-            { "Piercing", 15 },
+            { "Slash", 10},
+            { "Piercing", 10 },
+            { "Blunt", 5 },
         },
     };
 
@@ -104,9 +105,9 @@ public sealed partial class ChangelingDevourComponent : Component
     {
         DamageDict = new()
         {
-            { "Slash", 60},
-            { "Piercing", 60 },
-            { "Caustic", 100 },
+            { "Slash", 20},
+            { "Piercing", 20 },
+            { "Blunt", 10 },
         },
     };
 

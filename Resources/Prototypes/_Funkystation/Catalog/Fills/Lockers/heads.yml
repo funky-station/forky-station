@@ -11,6 +11,7 @@
     - id: ClothingHeadsetCommand
     - id: ClothingNeckGoldmedal
     - id: XOIDCard
+    - id: ClothingEyesHudCommand
 
 - type: entity
   id: LockerExecutiveOfficerFilled

@@ -1,6 +1,0 @@
-- type: loadout
-  id: FunkyCigPackMixed
-  storage:
-    jumpsuit:
-    - CigPackMixed
-  groupBy: "smokeables"

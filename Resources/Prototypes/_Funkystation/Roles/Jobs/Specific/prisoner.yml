@@ -1,11 +1,22 @@
 ﻿- type: job
-  id: FunkyPrisoner
+  id: Prisoner
   name: job-name-prisoner
-  description: funky-job-description-prisoner
-  playTimeTracker: FunkyJobPrisoner
+  description: job-description-prisoner
+  playTimeTracker: JobPrisoner
   startingGear: PrisonerGear
   icon: "JobIconPrisoner"
   supervisors: job-supervisors-nobody
 
-# Prisoner outfits are already defined in Prototypes/Roles/Jobs/Fun/prisoner.yml so we can just use those
-# If you want to make edits further down the line, do so in the appropriate partial prototypes file
+- type: startingGear
+  id: PrisonerGear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitPrisoner
+    shoes: ClothingShoesColorBlack
+    id: PrisonerIDCard
+
+- type: chameleonOutfit
+  id: PrisonerChameleonOutfit
+  job: Prisoner
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitPrisoner
+    shoes: ClothingShoesColorBlack

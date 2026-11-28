@@ -1,9 +1,9 @@
 - type: job
-  id: FunkyCommandant
-  name: funky-job-name-commandant
-  description: funky-job-description-commandant
-  playTimeTracker: FunkyJobCommandant
-  requiresNda: Command
+  id: Commandant
+  name: job-name-commandant
+  description: job-description-commandant
+  playTimeTracker: JobCommandant
+  requiresNda: Command # Funky
   requirements:
   - !type:RoleTimeRequirement
     role: JobWarden
@@ -12,15 +12,16 @@
     role: JobDetective
     time: 5h
   - !type:RoleTimeRequirement
-    role: FunkyJobLieutenant
+    role: JobLieutenant
     time: 5h
   - !type:DepartmentTimeRequirement
     department: Security
     time: 30h
-  startingGear: FunkyCommandantGear
-  icon: "FunkyJobIconCommandant"
-  joinNotifyCrew: true
-  supervisors: funky-job-supervisors-captain-contractor
+  #weight: 10 # Funky - Weighting all jobs equally now
+  startingGear: CommandantGear
+  icon: "JobIconHeadOfSecurity"
+  joinNotifyCrew: true # Funky
+  supervisors: job-supervisors-cap-commandant
   access:
   - HeadOfSecurity
   - Brig
@@ -33,17 +34,16 @@
   - GenpopEnter
   - GenpopLeave
   special:
+  #- !type:AddImplantSpecial
+  #  implants: [ MindShieldImplant ] # Funky - Removed mindshields
   - !type:AddComponentSpecial
     components:
     - type: CommandStaff
-  - !type:AddComponentSpecial
-    components:
-    - type: DepartmentHead
 
 - type: startingGear
-  id: FunkyCommandantGear
+  id: CommandantGear
   equipment:
-    eyes: ClothingEyesGlassesSunglasses
+    eyes: ClothingEyesGlassesSecurity
     id: CommandantPDA
     gloves: ClothingHandsGlovesCombat
     ears: ClothingHeadsetAltSecurity
@@ -54,8 +54,8 @@
     - MagazinePistol
 
 - type: chameleonOutfit
-  id: FunkyCommandantChameleonOutfit
-  job: FunkyCommandant
+  id: CommandantChameleonOutfit
+  job: Commandant
   hasMindShield: true
   equipment:
     head: ClothingHeadHatBeretHoS

@@ -1,9 +1,9 @@
 - type: job
-  id: FunkyHospitalityDirector
-  name: funky-job-name-hd
-  description: funky-job-description-hd
-  playTimeTracker: FunkyJobHospitalityDirector
-  requiresNda: Command
+  id: HospitalityDirector
+  name: job-name-hd
+  description: job-description-hd
+  playTimeTracker: JobHospitalityDirector
+  requiresNda: Command # Funky
   requirements:
   - !type:DepartmentTimeRequirement
     department: Service
@@ -14,8 +14,9 @@
   - !type:RoleTimeRequirement
     role: JobChef
     time: 5h
-  startingGear: FunkyHDGear
-  icon: "FunkyJobIconHospitalityDirector"
+  #weight: 20 # Funky - Weighting all jobs equally now
+  startingGear: HDGear
+  icon: "JobIconHospitalityDirector"
   joinNotifyCrew: true
   supervisors: job-supervisors-captain
   access:
@@ -30,15 +31,14 @@
   - Chapel
   - Library
   special:
+  #- !type:AddImplantSpecial
+  #  implants: [ MindShieldImplant ] # Removed mindshields
   - !type:AddComponentSpecial
     components:
     - type: CommandStaff
-  - !type:AddComponentSpecial
-    components:
-    - type: DepartmentHead
 
 - type: startingGear
-  id: FunkyHDGear
+  id: HDGear
   equipment:
     id: HDPDA
     ears: ClothingHeadsetHD
@@ -48,8 +48,9 @@
     - Flash
 
 - type: chameleonOutfit
-  id: FunkyHospitalityDirectorChameleonOutfit
-  job: FunkyHospitalityDirector
+  id: HDChameleonOutfit
+  job: HospitalityDirector
+  #hasMindShield: true # Removed mindshields
   equipment:
     head: FuClothingHeadHatHd
     eyes: ClothingEyesGlasses

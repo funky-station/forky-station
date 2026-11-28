@@ -1,11 +1,11 @@
 ﻿- type: loadout
-  id: FunkyCommandWhistle
+  id: CommandWhistle
   storage:
     back:
     - Whistle
 
 - type: loadout
-  id: FunkySecurityWhistle
+  id: SecurityWhistle
   storage:
     back:
     - SecurityWhistle

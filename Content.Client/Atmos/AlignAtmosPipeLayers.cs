@@ -1,6 +1,7 @@
 using Content.Client.Construction;
 using Content.Client._Funkystation.Placement;
 using Content.Shared.Atmos.Components;
+using Content.Shared.Atmos.EntitySystems;
 using Content.Shared.Construction.Prototypes;
 using Content.Shared.Interaction;
 using Robust.Client.GameObjects;
@@ -33,6 +34,7 @@ public sealed partial class AlignAtmosPipeLayers : SnapgridCenter
 
     private readonly SharedMapSystem _mapSystem;
     private readonly SharedTransformSystem _transformSystem;
+    private readonly SharedAtmosPipeLayersSystem _pipeLayersSystem;
     private readonly SpriteSystem _spriteSystem;
     private readonly ConstructionSystem _constructionSystem;
 
@@ -50,6 +52,7 @@ public sealed partial class AlignAtmosPipeLayers : SnapgridCenter
 
         _mapSystem = _entityManager.System<SharedMapSystem>();
         _transformSystem = _entityManager.System<SharedTransformSystem>();
+        _pipeLayersSystem = _entityManager.System<SharedAtmosPipeLayersSystem>();
         _spriteSystem = _entityManager.System<SpriteSystem>();
         _constructionSystem = _entityManager.System<ConstructionSystem>();
     }
@@ -151,31 +154,26 @@ public sealed partial class AlignAtmosPipeLayers : SnapgridCenter
     private void UpdateHijackedPlacer(AtmosPipeLayer layer, ScreenCoordinates mouseScreen)
     {
         // funky. generalized from a hardcoded ConstructionPlacementHijack cast so other hijacks can also get mouse position for layers
-        if (pManager.Hijack is not IAtmosPipeLayerHijack hijack)
+        if (pManager.Hijack is not IAtmosPipeLayerHijack layerHijack)
             return;
 
-        // Determine the current entity prototype to be constructed
-        if (string.IsNullOrEmpty(hijack?.CurrentPrototype?.ID)
-            || !_protoManager.Resolve(hijack.CurrentPrototype.ID, out var currentPrototype))
+        var altPrototypes = layerHijack.CurrentPrototype?.AlternativePrototypes;
+
+        if (altPrototypes == null || (int)layer >= altPrototypes.Length)
             return;
 
-        // The prototype must be part of a variant collection
-        if (!_protoManager.TryGetVariantCollection<EntityPrototype>(currentPrototype, out var altPrototypes))
-            return;
-
-        // The target layer must be a valid index in the variant collection
-        if ((int)layer >= altPrototypes.Count)
-            return;
-
-        // Get the entity prototype ID for the target layer
         var newProtoId = altPrototypes[(int)layer];
 
-        // Find a construction prototype with a matching name
-        if (!_protoManager.Resolve<ConstructionPrototype>(newProtoId.Id, out var newConstructionPrototype))
+        if (!_protoManager.Resolve(newProtoId, out var newProto))
             return;
 
-        // The new construction prototype must differ from the last
-        if (newConstructionPrototype.Equals(hijack.CurrentPrototype)) // funky (simplified this)
+        if (newProto.Type != ConstructionType.Structure)
+        {
+            pManager.Clear();
+            return;
+        }
+
+        if (newProto.ID == layerHijack.CurrentPrototype?.ID) // funky
             return;
 
         var current = pManager.CurrentPermission; // funky
@@ -184,40 +182,35 @@ public sealed partial class AlignAtmosPipeLayers : SnapgridCenter
         pManager.BeginPlacing(new PlacementInformation()
         {
             IsTile = false,
-            PlacementOption = newConstructionPrototype.PlacementMode,
+            PlacementOption = newProto.PlacementMode,
             Range = current?.Range ?? 0, // funky
             UseEditorContext = current?.UseEditorContext ?? true, // funky
         },
-        hijack.WithPrototype(newConstructionPrototype));
+        layerHijack.WithPrototype(newProto)); // funky
 
         if (pManager.CurrentMode is AlignAtmosPipeLayers { } newMode)
             newMode.RefreshGrid(mouseScreen);
 
         // Update construction guide
-        _constructionSystem.GetGuide(newConstructionPrototype);
+        _constructionSystem.GetGuide(newProto);
     }
 
     private void UpdatePlacer(AtmosPipeLayer layer)
     {
+        // Try to get alternative prototypes from the entity atmos pipe layer component
         if (pManager.CurrentPermission?.EntityType == null)
             return;
 
-        // Determine the current entity prototype to be placed
-        if (!_protoManager.Resolve<EntityPrototype>(pManager.CurrentPermission.EntityType, out var currentPrototype))
+        if (!_protoManager.TryIndex<EntityPrototype>(pManager.CurrentPermission.EntityType, out var currentProto))
             return;
 
-        // The prototype must be part of a variant collection
-        if (!_protoManager.TryGetVariantCollection<EntityPrototype>(currentPrototype, out var altPrototypes))
+        if (!currentProto.TryComp<AtmosPipeLayersComponent>(out var atmosPipeLayers, _entityManager.ComponentFactory))
             return;
 
-        // The target layer must be a valid index in the variant collection
-        if ((int)layer >= altPrototypes.Count)
+        if (!_pipeLayersSystem.TryGetAlternativePrototype(atmosPipeLayers, layer, out var newProtoId))
             return;
 
-        // Get the entity prototype ID for the target layer
-        var newProtoId = altPrototypes[(int)layer];
-
-        if (_protoManager.Resolve(newProtoId, out var newProto))
+        if (_protoManager.TryIndex<EntityPrototype>(newProtoId, out var newProto))
         {
             // Update the placed prototype
             pManager.CurrentPermission.EntityType = newProtoId;

@@ -1,12 +1,12 @@
 # outer clothing
 
 - type: loadout
-  id: FunkyMedicalDoctorLabcoat
+  id: FuMedicalDoctorLabcoat
   equipment:
     outerClothing: FuClothingOuterCoatLabMed
 
 - type: loadout
-  id: FunkyMedicalDoctorWinterLabcoat
+  id: FuMedicalDoctorWinterLabcoat
   equipment:
     outerClothing: FuClothingOuterWinterMed
 
@@ -14,20 +14,20 @@
 
 ## dresses
 - type: loadout
-  id: FunkyMedicalDoctorDress
+  id: FuDoctorDress
   equipment:
     jumpsuit: FuClothingUniformMedDress
   groupBy: "dress"
 
 - type: loadout
-  id: FunkyMedicalDoctorDressStockings
+  id: FuDoctorDressStockings
   equipment:
     jumpsuit: FuClothingUniformMedDressStockings
   groupBy: "dress"
 
 ## jumpsuits
 - type: loadout
-  id: FunkyMedicalDoctorJumpsuit
+  id: FuDoctorJumpsuit
   equipment:
     jumpsuit: FuClothingUniformMedJumpsuit
   groupBy: "jumpsuit"

@@ -29,7 +29,7 @@
     - id: FlashlightSeclite
     - id: ClothingBeltSecurityFilled
     - id: Flash
-    #- id: ClothingEyesGlassesSecurity # Funky - Removing HUDs. TODO: Move this change to a partial when that's possible
+    - id: ClothingEyesGlassesSecurity
     - id: ClothingHandsGlovesCombat
     - id: ClothingShoesBootsJack
     - id: ClothingOuterCoatWarden
@@ -47,7 +47,6 @@
     - id: PlushieLizardJobWarden
       prob: 0.02
     - id: ClothingHeadsetWarden #funkystation
-    - id: WeaponEnergyShotgun #funkystation
 
 - type: entityTable
   id: FillLockerWardenHarduit
@@ -83,7 +82,7 @@
     - id: ClothingBeltSecurityFilled
     - id: Flash
       prob: 0.5
-    #- id: ClothingEyesGlassesSecurity # Funky - Removing HUDs. TODO: Move this change to a partial when that's possible
+    - id: ClothingEyesGlassesSecurity
     - id: ClothingHeadsetSecurity
     - id: ClothingHandsGlovesColorBlack
     - id: ClothingShoesBootsJack

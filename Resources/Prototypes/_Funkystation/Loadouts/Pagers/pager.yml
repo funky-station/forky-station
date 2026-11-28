@@ -1,35 +1,35 @@
 ﻿- type: loadout
-  id: FunkyPagerGray
+  id: PagerGray
   storage:
     id:
     - PagerGray
 
 - type: loadout
-  id: FunkyPagerBeige
+  id: PagerBeige
   storage:
     id:
     - PagerBeige
 
 - type: loadout
-  id: FunkyPagerBlue
+  id: PagerBlue
   storage:
     id:
     - PagerBlue
 
 - type: loadout
-  id: FunkyPagerTransCyan
+  id: PagerTransCyan
   storage:
     id:
     - PagerTransCyan
 
 - type: loadout
-  id: FunkyPagerTransPink
+  id: PagerTransPink
   storage:
     id:
     - PagerTransPink
 
 - type: loadout
-  id: FunkyPagerTransYellow
+  id: PagerTransYellow
   storage:
     id:
     - PagerTransYellow

@@ -1,4 +1,3 @@
-# Miscellaneous
 - type: loadoutGroup
   id: Glasses
   name: loadout-group-glasses
@@ -150,11 +149,13 @@
   - CaptainOuterClothing
   - CaptainWintercoat
 
-#- type: loadoutGroup
-#  id: CaptainJobTrinkets
-#  name: loadout-group-jobtrinkets
-#  minLimit: 0
-#  loadouts: []
+# Funky uncommented, added whistle
+- type: loadoutGroup
+  id: CaptainJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - CommandWhistle
 
 - type: loadoutGroup
   id: HoPHead
@@ -182,10 +183,10 @@
   id: HoPBackpack
   name: loadout-group-hop-backpack
   loadouts:
-  - CommonBackpack
-  - CommonSatchel
-  - CommonDuffel
-  - HoPBackpackIan
+  # - CommonBackpack #funky. no backpack or duffel
+  - LeatherSatchel # funky, leather satchel for command
+  # - CommonDuffel # funky. no backpack or duffel
+  - HoPBackpackIan # ok you can stay.
 
 - type: loadoutGroup
   id: HoPOuterClothing
@@ -194,11 +195,13 @@
   loadouts:
   - HoPWintercoat
 
-#- type: loadoutGroup
-#  id: HoPJobTrinkets
-#  name: loadout-group-jobtrinkets
-#  minLimit: 0
-#  loadouts: []
+# Funky uncommented, added whistle
+- type: loadoutGroup
+  id: HoPJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - CommandWhistle
 
 # Civilian
 - type: loadoutGroup
@@ -482,15 +485,29 @@
   minLimit: 0
   loadouts:
   - BotanistHead
-  - BotanistBandana
+  - BotanistBandanaBlack
+  - BotanistBandanaBlue
+  - BotanistBandanaGold
+  - BotanistBandanaGreen
+  - BotanistBandanaRed
+  - BotanistBandanaSkull
+  - BotanistBandanaBrown
+#  - BotanistBandana
 
 - type: loadoutGroup
   id: BotanistJumpsuit
   name: loadout-group-botanist-jumpsuit
   loadouts:
-  - BotanistJumpsuit
-  - BotanistJumpskirt
-  - BotanistOveralls
+  - FuBotanistShirtPants
+  - FuBotanistShirtPantsOveralls
+  - FuBotanistShirtPantsOverallsTurtle
+  - FuBotanistJumpsuit
+  - FuBotanistJumpsuitDirty
+  - FuBotanistJumperSkirt
+  - FuBotanistJumperSkirtTurtle
+#  - BotanistJumpsuit
+#  - BotanistJumpskirt
+#  - BotanistOveralls
 
 - type: loadoutGroup
   id: BotanistBackpack
@@ -498,7 +515,7 @@
   loadouts:
   - BotanistBackpack
   - BotanistSatchel
-  - BotanistDuffel
+  # - BotanistDuffel # funky
 
 - type: loadoutGroup
   id: BotanistOuterClothing
@@ -538,7 +555,7 @@
   loadouts:
   - ClownBackpack
   - ClownSatchel
-  - ClownDuffel
+  # - ClownDuffel # funky
 
 - type: loadoutGroup
   id: ClownOuterClothing
@@ -722,11 +739,13 @@
   - BrownShoes
   - CargoWinterBoots
 
-#- type: loadoutGroup
-#  id: QuartermasterJobTrinkets
-#  name: loadout-group-jobtrinkets
-#  minLimit: 0
-#  loadouts:
+# Funky uncommented, added whistle
+- type: loadoutGroup
+  id: QuartermasterJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - CommandWhistle
 
 - type: loadoutGroup
   id: CargoTechnicianHead
@@ -746,7 +765,7 @@
   id: CargoTechnicianBackpack
   name: loadout-group-cargo-technician-backpack
   loadouts:
-  - CargoTechnicianBackpack
+  # - CargoTechnicianBackpack # funky
   - CargoTechnicianSatchel
   - CargoTechnicianDuffel
 
@@ -845,11 +864,13 @@
   - BrownShoes
   - EngineeringWinterBoots
 
-#- type: loadoutGroup
-#  id: ChiefEngineerJobTrinkets
-#  name: loadout-group-jobtrinkets
-#  minLimit: 0
-#  loadouts:
+# Funky uncommented, added whistle
+- type: loadoutGroup
+  id: ChiefEngineerJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - CommandWhistle
 
 - type: loadoutGroup
   id: TechnicalAssistantJumpsuit
@@ -888,7 +909,7 @@
   id: StationEngineerBackpack
   name: loadout-group-station-engineer-backpack
   loadouts:
-  - StationEngineerBackpack
+  # - StationEngineerBackpack # funky
   - StationEngineerSatchel
   - StationEngineerDuffel
 
@@ -1006,11 +1027,13 @@
   - BrownShoes
   - ScienceWinterBoots
 
-#- type: loadoutGroup
-#  id: ResearchDirectorJobTrinkets
-#  name: loadout-group-jobtrinkets
-#  minLimit: 0
-#  loadouts:
+# Funky uncommented, added whistle
+- type: loadoutGroup
+  id: ResearchDirectorJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - CommandWhistle
 
 - type: loadoutGroup
   id: ScientistHead
@@ -1019,6 +1042,7 @@
   loadouts:
   - RoboticistCap
   - SkullBandana
+  - ScientistHardhatWhite # Funky
   - ScientificBeret
 
 - type: loadoutGroup
@@ -1115,12 +1139,18 @@
   id: HeadofSecurityJumpsuit
   name: loadout-group-head-of-security-jumpsuit
   loadouts:
-  - HeadofSecurityJumpsuit
-  - HeadofSecurityJumpskirt
-  - HeadofSecurityTurtleneck
-  - HeadofSecurityTurtleneckSkirt
-  - HeadofSecurityFormalSuit
-  - HeadofSecurityFormalSkirt
+  - FuHosService
+  - FuHosDressPants
+  - FuHosDressSkirt
+  - FuHosDressSkirtStockings
+  - FuHosMessSkirt
+  - FuHosMessSkirtStockings
+#  - HeadofSecurityJumpsuit
+#  - HeadofSecurityJumpskirt
+#  - HeadofSecurityTurtleneck
+#  - HeadofSecurityTurtleneckSkirt
+#  - HeadofSecurityFormalSuit
+#  - HeadofSecurityFormalSkirt
 
 - type: loadoutGroup
   id: HeadofSecurityNeck
@@ -1136,6 +1166,7 @@
   loadouts:
   - HeadofSecurityCoat
   - HeadofSecurityWinterCoat
+  - ArmorVest
 
 - type: loadoutGroup
   id: HeadofSecurityJobTrinkets
@@ -1143,6 +1174,7 @@
   minLimit: 0
   loadouts:
   - SecStar
+  - SecurityWhistle # Funky
 
 - type: loadoutGroup
   id: WardenHead
@@ -1156,8 +1188,25 @@
   id: WardenJumpsuit
   name: loadout-group-warden-jumpsuit
   loadouts:
-  - WardenJumpsuit
-  - WardenJumpskirt
+  - FuSecurityService
+  - FuSecurityDressPants
+ # - FuSecurityDressPantsSenior No senior gear
+  - FuSecurityDressSkirt
+  - FuSecurityDressSkirtStockings
+ # - FuSecurityDressSkirtSenior No senior gear
+ # - FuSecurityDressSkirtSeniorStockings No senior gear
+  - FuSecurityMessPants
+  - FuSecurityMessSkirt
+  - FuSecurityMessSkirtStockings
+#  - WardenJumpsuit
+#  - WardenJumpskirt
+
+- type: loadoutGroup
+  id: WardenNeck
+  name: loadout-group-warden-neck
+  minLimit: 0
+  loadouts:
+  - MessTie
 
 - type: loadoutGroup
   id: WardenOuterClothing
@@ -1187,13 +1236,23 @@
   id: SecurityJumpsuit
   name: loadout-group-security-jumpsuit
   loadouts:
-  - SecurityJumpsuit
-  - SecurityJumpskirt
-  - SecurityJumpsuitGrey
-  - SecurityJumpskirtGrey
-  - SeniorOfficerJumpsuit
-  - SeniorOfficerJumpskirt
-  - TrooperUniform
+  - FuSecurityService
+  - FuSecurityDressPants
+ # - FuSecurityDressPantsSenior
+  - FuSecurityDressSkirt
+  - FuSecurityDressSkirtStockings
+ # - FuSecurityDressSkirtSenior
+ # - FuSecurityDressSkirtSeniorStockings
+  - FuSecurityMessPants
+  - FuSecurityMessSkirt
+  - FuSecurityMessSkirtStockings
+#  - SecurityJumpsuit
+#  - SecurityJumpskirt
+#  - SecurityJumpsuitGrey
+#  - SecurityJumpskirtGrey
+#  - SeniorOfficerJumpsuit
+#  - SeniorOfficerJumpskirt
+#  - TrooperUniform
 
 - type: loadoutGroup
   id: SecurityBackpack
@@ -1201,7 +1260,7 @@
   loadouts:
   - SecurityBackpack
   - SecuritySatchel
-  - SecurityDuffel
+  # - SecurityDuffel # funky. no duffel bags for security
 
 - type: loadoutGroup
   id: SecurityBelt
@@ -1211,11 +1270,25 @@
   - SecurityWebbing
 
 - type: loadoutGroup
+  id: SecurityGloves
+  name: loadout-group-security-gloves
+  loadouts:
+  - BlackGloves
+  - WhiteGloves
+
+- type: loadoutGroup
+  id: SecurityNeck
+  name: loadout-group-security-neck
+  minLimit: 0
+  loadouts:
+  - MessTie
+
+- type: loadoutGroup
   id: SecurityOuterClothing
   name: loadout-group-security-outerclothing
   loadouts:
   - ArmorVest
-  - ArmorVestSlim
+#  - ArmorVestSlim
   - SecurityOfficerWintercoat
 
 - type: loadoutGroup
@@ -1280,11 +1353,19 @@
   - SecStar
 
 - type: loadoutGroup
+  id: SecurityCadetHat
+  name: loadout-group-security-cadet-hat
+  loadouts:
+  - CadetHat
+
+- type: loadoutGroup
   id: SecurityCadetJumpsuit
   name: loadout-group-security-cadet-jumpsuit
   loadouts:
-  - RedJumpsuit
-  - RedJumpskirt
+  - FuSecurityCadetPants
+  - FuSecurityCadetSkirt
+#  - RedJumpsuit
+#  - RedJumpskirt
 
 #- type: loadoutGroup
 #  id: SecurityCadetJobTrinkets
