@@ -4,25 +4,25 @@
   description: funky-department-Logistics-description
   roles:
   - !Remove SalvageSpecialist
-  - Botanist
+  - !Index:1 Botanist # Between Quartermaster and Cargo Technician
   - FunkyCourier
 
 - type: department
   id: Civilian
   roles:
-  - Lawyer
-  - FunkyPrisoner
-  - Reporter
-  - TramDriver
+  - !Index:2 Lawyer # After Assistant
+  - !Index:3 FunkyPrisoner
+  - !Index:4 Reporter
+  - !Index:5 TramDriver
 
 - type: department
   id: Command
   roles:
   - !Remove HeadOfPersonnel
   - !Remove HeadOfSecurity
-  - FunkyCorporateLiaison
-  - FunkyHospitalityDirector
-  - FunkyExecutiveOfficer
+  - !Index:1 FunkyCorporateLiaison # Between Captain and Chief Engineer
+  - !Index:3 FunkyExecutiveOfficer # After Chief Medical Officer
+  - !Index:4 FunkyHospitalityDirector # Before Quartermaster
   primary: false
   weight: 100
 
@@ -35,7 +35,7 @@
   id: Security
   roles:
   - !Remove HeadOfSecurity
-  - FunkyCommandant
+  - !Index:0 FunkyCommandant # Before Warden
   - FunkyDispatcher
   - FunkyLieutenant
 
@@ -48,7 +48,7 @@
   - !Remove Lawyer
   - !Remove Reporter
   - !Remove TramDriver
-  - FunkyHospitalityDirector
+  - !Index:0 FunkyHospitalityDirector # Before Bartender
 
 - type: department
   id: Silicon
@@ -65,5 +65,5 @@
   roles:
   - !Remove Reporter
   - !Remove Psychologist
-  - FunkyDispatcher
+  - !Index:0 FunkyDispatcher # Before Tram Driver
   primary: false
