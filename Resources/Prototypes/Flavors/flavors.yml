@@ -344,7 +344,7 @@
   description: flavor-complex-lemoon
 
 - type: flavor
-  id: ppineapple
+  id: pineapple
   flavorType: Complex
   description: flavor-complex-pineapple
 
