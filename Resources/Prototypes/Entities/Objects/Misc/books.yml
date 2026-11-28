@@ -352,12 +352,15 @@
   id: BookSpaceLaw
   parent: BaseGuidebook
   name: corporate law # Funky change: Rebranding Space law into Corporate law
-  description: A heavy grey book that contains information on corporate law, security procedures, and contraband classifications. It's been beaten up, and the cover is close to falling apart. # Funky description change
+  description: A set of Nanotrasen guidelines for keeping law and order on their space stations.
   components:
-  - type: Sprite # Funky change: Book.rsi to NCLP.rsi
-    sprite: _Funkystation/Objects/Misc/Books/NCLP.rsi
+  - type: Sprite
     layers:
-    - state: article2
+    - state: paper
+    - state: cover_strong
+      color: "#87011c"
+    - state: icon_law
+      color: "#f7d61a"
   - type: GuideHelp
     guides:
     - Article_2 # Funky change: SpaceLaw -> Article_2
