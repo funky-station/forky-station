@@ -1,6 +1,6 @@
 job-name-atmostech = Atmospheric Technician
 job-name-bartender = Bartender
-job-name-borg = Cyborg
+job-name-borg = Automa
 job-name-botanist = Botanist
 job-name-brigmedic = Brigmedic
 job-name-cadet = Security Cadet
@@ -81,7 +81,8 @@ job-title-visitor = Visitor
 # Role timers - Make these alphabetical or I cut you
 JobAtmosphericTechnician = Atmospheric Technician
 JobBartender = Bartender
-JobBorg = Borg
+# Not sure how to namespace this one. I'll come back to it later.
+JobBorg = Automa
 JobBotanist = Botanist
 JobCaptain = Captain
 JobCargoTechnician = Cargo Technician

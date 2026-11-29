@@ -1,0 +1,59 @@
+- type: job
+  id: FunkyHospitalityDirector
+  name: funky-job-name-hd
+  description: funky-job-description-hd
+  playTimeTracker: FunkyJobHospitalityDirector
+  requiresNda: Command
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: Service
+    time: 20h
+  - !type:RoleTimeRequirement
+    role: JobBartender
+    time: 5h
+  - !type:RoleTimeRequirement
+    role: JobChef
+    time: 5h
+  startingGear: FunkyHDGear
+  icon: "FunkyJobIconHospitalityDirector"
+  joinNotifyCrew: true
+  supervisors: job-supervisors-captain
+  access:
+  - Command
+  - HospitalityDirector
+  - Bar
+  - Service
+  - Maintenance
+  - Janitor
+  - Theatre
+  - Kitchen
+  - Chapel
+  - Library
+  special:
+  - !type:AddComponentSpecial
+    components:
+    - type: CommandStaff
+  - !type:AddComponentSpecial
+    components:
+    - type: DepartmentHead
+
+- type: startingGear
+  id: FunkyHDGear
+  equipment:
+    id: HDPDA
+    ears: ClothingHeadsetHD
+    back: ClothingBackpackSatchelLeather
+  storage:
+    back:
+    - Flash
+
+- type: chameleonOutfit
+  id: FunkyHospitalityDirectorChameleonOutfit
+  job: FunkyHospitalityDirector
+  equipment:
+    head: FuClothingHeadHatHd
+    eyes: ClothingEyesGlasses
+    mask: ClothingMaskNeckGaiter
+    neck: ClothingNeckScarfStripedGreen
+    outerClothing: FuClothingOuterVestHd
+    gloves: ClothingHandsGlovesColorWhite
