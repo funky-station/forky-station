@@ -1288,4 +1288,11 @@
   id: 151
   time: '2026-11-27T23:48:39Z'
   url: https://github.com/funky-station/forky-station/pull/620
+- author: stinkiestdog
+  changes:
+  - message: CPR can be performed on buckled patients again.
+    type: Fix
+  id: 152
+  time: '2026-11-30T08:00:29Z'
+  url: https://github.com/funky-station/forky-station/pull/598
 Order: -1
