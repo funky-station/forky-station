@@ -1,40 +1,17 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 289.0.0
+  engineVersion: 296.0.0
   forkId: ""
   forkVersion: ""
-  time: 10/20/2026 17:38:15
-  entityCount: 39265
+  time: 11/30/2026 11:11:44
+  entityCount: 39288
 maps:
 - 25700
 grids:
 - 1
 orphans: []
 nullspace:
-- 39219
-- 39220
-- 39221
-- 39222
-- 39223
-- 39224
-- 39225
-- 39226
-- 39227
-- 39228
-- 39229
-- 39230
-- 39231
-- 39232
-- 39233
-- 39234
-- 39235
-- 39236
-- 39237
-- 39238
-- 39239
-- 39240
-- 39241
 - 39242
 - 39243
 - 39244
@@ -59,6 +36,29 @@ nullspace:
 - 39263
 - 39264
 - 39265
+- 39266
+- 39267
+- 39268
+- 39269
+- 39270
+- 39271
+- 39272
+- 39273
+- 39274
+- 39275
+- 39276
+- 39277
+- 39278
+- 39279
+- 39280
+- 39281
+- 39282
+- 39283
+- 39284
+- 39285
+- 39286
+- 39287
+- 39288
 tilemap:
   5: Space
   1: FloorAsteroidSand
@@ -690,7 +690,7 @@ entities:
           version: 7
         8,6:
           ind: 8,6
-          tiles: AQAAAAAAAAEAAAAABAABAAAAAAMAAQAAAAAGAAEAAAAABgABAAAAAAIAAQAAAAAFABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAANAAAAAAEADQAAAAABABEAAAAAAAARAAAAAAAAEQAAAAAAAAEAAAAABQABAAAAAAAAAQAAAAAAAAEAAAAABgABAAAAAAYAAQAAAAAAAAEAAAAAAgARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAADQAAAAAAAAwAAAAAAQARAAAAAAAAEQAAAAAAABEAAAAAAAABAAAAAAUAAQAAAAAFAAEAAAAAAgABAAAAAAIAAQAAAAAAAAEAAAAAAAABAAAAAAQAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAAA0AAAAAAQANAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAAQAAAAABAAEAAAAABAABAAAAAAMAAQAAAAACAAEAAAAAAwABAAAAAAAAAQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAANAAAAAAEADQAAAAABABEAAAAAAAARAAAAAAAAEQAAAAAAAAEAAAAAAgABAAAAAAYAAQAAAAABAAEAAAAAAAABAAAAAAUAAQAAAAADAAEAAAAABQABAAAAAAQAAQAAAAAAAAEAAAAABAABAAAAAAEAAAAAAAABAAAAAAAAAAABAAAAAAQAAQAAAAADAAEAAAAAAwABAAAAAAEAAQAAAAAAAAEAAAAAAwABAAAAAAMAAQAAAAAFAAEAAAAAAAABAAAAAAUAAQAAAAAGAAEAAAAABAABAAAAAAMAAQAAAAACAAAAAAAAAwAAAAAAAAIAAQAAAAAEAAEAAAAAAwABAAAAAAMAAQAAAAABAAEAAAAABAABAAAAAAMAAQAAAAADAAEAAAAAAQABAAAAAAMAAQAAAAAFAAEAAAAABAABAAAAAAEAAQAAAAAGAAEAAAAAAgAAAAAAAAQAAAAAAAABAAEAAAAAAgABAAAAAAIAAQAAAAACAAEAAAAAAQABAAAAAAAAAQAAAAAAAAEAAAAABAABAAAAAAYAAQAAAAAGAAEAAAAAAAABAAAAAAIAAQAAAAAAAAEAAAAAAAABAAAAAAMAAAAAAAAEAAAAAAAAAwABAAAAAAMAAQAAAAAAAAEAAAAAAQABAAAAAAMAAQAAAAAAAAEAAAAAAwABAAAAAAMAAQAAAAACAAEAAAAABQABAAAAAAIAAQAAAAACAAEAAAAABAABAAAAAAMAAQAAAAAEAAAAAAAAAAAAAAAAAAMAAAAAAAAEAAAAAAAAAAAAAAAAAAEAAQAAAAAAAAEAAAAAAQABAAAAAAMAAQAAAAADAAEAAAAAAAABAAAAAAAAAQAAAAAGAAEAAAAAAQABAAAAAAYAAQAAAAADAAEAAAAABAAAAAAAAAEAAAAAAAAEAAAAAAAABAAAAAAAAAMAAAAAAAACAAEAAAAAAwABAAAAAAYAAQAAAAABAAEAAAAABAABAAAAAAUAAQAAAAAEAAEAAAAAAgABAAAAAAQAAQAAAAAFAAEAAAAABAABAAAAAAUAAAAAAAABAAAAAAAAAQABAAAAAAUAAQAAAAAEAAEAAAAABAABAAAAAAIAAQAAAAAAAAEAAAAABQABAAAAAAYAAQAAAAACAAEAAAAAAwABAAAAAAIAAQAAAAAGAAEAAAAAAwABAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAQAAQAAAAAGAAEAAAAAAgABAAAAAAIAAQAAAAAEAAEAAAAABAABAAAAAAAAAQAAAAACAAEAAAAABQABAAAAAAYAAQAAAAABAAEAAAAABgABAAAAAAMAAQAAAAAFAAEAAAAAAgAAAAAAAAIAAAAAAAAAAAEAAAAABgABAAAAAAMAAQAAAAABAAEAAAAAAwABAAAAAAUAAQAAAAADAAEAAAAAAgABAAAAAAIAAQAAAAADAAEAAAAABQABAAAAAAAAAQAAAAAGAAEAAAAABQABAAAAAAQAAAAAAAACAAAAAAAABAABAAAAAAMAAQAAAAAFAAEAAAAABAABAAAAAAIAAQAAAAAAAAEAAAAABQABAAAAAAIAAQAAAAAAAAEAAAAAAgABAAAAAAAAAQAAAAAFAAEAAAAAAwABAAAAAAIAAQAAAAAAAAAAAAAABAAAAAAAAAAAAQAAAAACAAEAAAAAAgABAAAAAAUAAQAAAAAFAAEAAAAAAgABAAAAAAYAAQAAAAAAAAEAAAAAAAAAAAAAAAIAAAAAAAABAAAAAAAAAwAAAAAAAAEAAAAAAAAEAAAAAAAAAgAAAAAAAAMAAAAAAAABAAAAAAAAAAAAAAAAAAMAAAAAAAADAA==
+          tiles: AQAAAAAAAAEAAAAABAABAAAAAAMAAQAAAAAGAAEAAAAABgABAAAAAAIAAQAAAAAFABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAANAAAAAAEADQAAAAABABEAAAAAAAARAAAAAAAAEQAAAAAAAAEAAAAABQABAAAAAAAAAQAAAAAAAAEAAAAABgABAAAAAAYAAQAAAAAAAAEAAAAAAgARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAADQAAAAAAAAwAAAAAAQARAAAAAAAAEQAAAAAAABEAAAAAAAABAAAAAAUAAQAAAAAFAAEAAAAAAgABAAAAAAIAAQAAAAAAAAEAAAAAAAABAAAAAAQAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAAA0AAAAAAQANAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAAQAAAAABAAEAAAAABAABAAAAAAMAAQAAAAACAAEAAAAAAwABAAAAAAAAAQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAANAAAAAAEADQAAAAABABEAAAAAAAARAAAAAAAAEQAAAAAAAAEAAAAAAgABAAAAAAYAAQAAAAABAAEAAAAAAAABAAAAAAUAAQAAAAADAAEAAAAABQABAAAAAAQAAQAAAAAAAAEAAAAABAABAAAAAAEAAAAAAAABAAAAAAAAAAANAAAAAAAADQAAAAAAAA0AAAAAAAABAAAAAAEAAQAAAAAAAAEAAAAAAwABAAAAAAMAAQAAAAAFAAEAAAAAAAABAAAAAAUAAQAAAAAGAAEAAAAABAABAAAAAAMAAQAAAAACAAAAAAAAAwAAAAAAAAIADQAAAAAAABEAAAAAAAARAAAAAAAAAQAAAAABAAEAAAAABAABAAAAAAMAAQAAAAADAAEAAAAAAQABAAAAAAMAAQAAAAAFAAEAAAAABAABAAAAAAEAAQAAAAAGAAEAAAAAAgAAAAAAAAQAAAAAAAABAA0AAAAAAAARAAAAAAAAEQAAAAAAAAEAAAAAAQABAAAAAAAAAQAAAAAAAAEAAAAABAABAAAAAAYAAQAAAAAGAAEAAAAAAAABAAAAAAIAAQAAAAAAAAEAAAAAAAABAAAAAAMAAAAAAAAEAAAAAAAAAwANAAAAAAAADQAAAAAAAA0AAAAAAAABAAAAAAMAAQAAAAAAAAEAAAAAAwABAAAAAAMAAQAAAAACAAEAAAAABQABAAAAAAIAAQAAAAACAAEAAAAABAABAAAAAAMAAQAAAAAEAAAAAAAAAAAAAAAAAAMAAAAAAAAEAAAAAAAAAAAAAAAAAAEAAQAAAAAAAAEAAAAAAQABAAAAAAMAAQAAAAADAAEAAAAAAAABAAAAAAAAAQAAAAAGAAEAAAAAAQABAAAAAAYAAQAAAAADAAEAAAAABAAAAAAAAAEAAAAAAAAEAAAAAAAABAAAAAAAAAMAAAAAAAACAAEAAAAAAwABAAAAAAYAAQAAAAABAAEAAAAABAABAAAAAAUAAQAAAAAEAAEAAAAAAgABAAAAAAQAAQAAAAAFAAEAAAAABAABAAAAAAUAAAAAAAABAAAAAAAAAQABAAAAAAUAAQAAAAAEAAEAAAAABAABAAAAAAIAAQAAAAAAAAEAAAAABQABAAAAAAYAAQAAAAACAAEAAAAAAwABAAAAAAIAAQAAAAAGAAEAAAAAAwABAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAQAAQAAAAAGAAEAAAAAAgABAAAAAAIAAQAAAAAEAAEAAAAABAABAAAAAAAAAQAAAAACAAEAAAAABQABAAAAAAYAAQAAAAABAAEAAAAABgABAAAAAAMAAQAAAAAFAAEAAAAAAgAAAAAAAAIAAAAAAAAAAAEAAAAABgABAAAAAAMAAQAAAAABAAEAAAAAAwABAAAAAAUAAQAAAAADAAEAAAAAAgABAAAAAAIAAQAAAAADAAEAAAAABQABAAAAAAAAAQAAAAAGAAEAAAAABQABAAAAAAQAAAAAAAACAAAAAAAABAABAAAAAAMAAQAAAAAFAAEAAAAABAABAAAAAAIAAQAAAAAAAAEAAAAABQABAAAAAAIAAQAAAAAAAAEAAAAAAgABAAAAAAAAAQAAAAAFAAEAAAAAAwABAAAAAAIAAQAAAAAAAAAAAAAABAAAAAAAAAAAAQAAAAACAAEAAAAAAgABAAAAAAUAAQAAAAAFAAEAAAAAAgABAAAAAAYAAQAAAAAAAAEAAAAAAAAAAAAAAAIAAAAAAAABAAAAAAAAAwAAAAAAAAEAAAAAAAAEAAAAAAAAAgAAAAAAAAMAAAAAAAABAAAAAAAAAAAAAAAAAAMAAAAAAAADAA==
           version: 7
         8,5:
           ind: 8,5
@@ -702,7 +702,7 @@ entities:
           version: 7
         9,6:
           ind: 9,6
-          tiles: EQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAAAEAAAAABQABAAAAAAEAAQAAAAADAAEAAAAABgABAAAAAAYAAQAAAAAAAAEAAAAAAwABAAAAAAUAAQAAAAADAAEAAAAAAQABAAAAAAUAAQAAAAAAAAEAAAAAAgABAAAAAAIAAQAAAAADAAEAAAAAAgABAAAAAAMAAQAAAAAFAAEAAAAAAQABAAAAAAEAAQAAAAAGAAEAAAAAAgABAAAAAAUAAQAAAAAFAAEAAAAAAQABAAAAAAYAAQAAAAABAAEAAAAAAgABAAAAAAIAAQAAAAADAAEAAAAABgABAAAAAAUAAQAAAAAAAAEAAAAAAwABAAAAAAAAAQAAAAADAAEAAAAAAQABAAAAAAIAAQAAAAACAAEAAAAAAwABAAAAAAEAAQAAAAAAAAEAAAAABAABAAAAAAYAAQAAAAAFAAEAAAAAAwABAAAAAAAAAQAAAAABAAEAAAAABgABAAAAAAYAAQAAAAACAAEAAAAAAQABAAAAAAYAAQAAAAACAAEAAAAAAgABAAAAAAIAAQAAAAAEAAEAAAAAAgABAAAAAAMAAQAAAAACAAEAAAAABQABAAAAAAAAAQAAAAAEAAEAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAMAAAAAAAADAAAAAAAAAQAAAAAAAAAAAAAAAAABAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAwAAAAAAAAEAAAAAAAAAAAAAAAAAAgAAAAAAAAIAAAAAAAABAAAAAAAAAwAAAAAAAAQAAAAAAAAAAAAAAAAAAwAAAAAAAAQAAAAAAAAEAAAAAAAAAwAAAAAAAAAAAAAAAAADAAAAAAAAAgAAAAAAAAEAAAAAAAACAAAAAAAAAgAAAAAAAAEAAAAAAAAAAAEAAAAABAABAAAAAAYAAQAAAAAGAAEAAAAAAAABAAAAAAEAAQAAAAAGAAEAAAAABgABAAAAAAEAAQAAAAAFAAEAAAAAAwABAAAAAAYAAQAAAAAFAAEAAAAABQABAAAAAAQAAQAAAAAFAAEAAAAABgABAAAAAAQAAQAAAAAEAAEAAAAAAgABAAAAAAYAAQAAAAADAAEAAAAAAwABAAAAAAEAAQAAAAADAAEAAAAAAQABAAAAAAUAAQAAAAAFAAEAAAAABgABAAAAAAEAAQAAAAAAAAEAAAAABQABAAAAAAQAAQAAAAADAAEAAAAAAwABAAAAAAUAAQAAAAAGAAEAAAAAAgABAAAAAAUAAQAAAAADAAEAAAAABQABAAAAAAQAAQAAAAAEAAEAAAAABQABAAAAAAMAAQAAAAACAAEAAAAAAAABAAAAAAYAAQAAAAAEAAEAAAAAAgABAAAAAAUAAQAAAAACAAEAAAAAAQABAAAAAAMAAQAAAAACAAEAAAAAAAABAAAAAAUAAQAAAAAEAAEAAAAAAQABAAAAAAMAAQAAAAAFAAEAAAAAAAABAAAAAAAAAQAAAAACAAEAAAAAAgABAAAAAAUAAQAAAAAGAAEAAAAAAAABAAAAAAAAAQAAAAAFAAEAAAAABgABAAAAAAYAAQAAAAAGAAEAAAAAAgABAAAAAAIAAQAAAAAFAAEAAAAAAwABAAAAAAYAAQAAAAADAAEAAAAAAwABAAAAAAAAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAADAAAAAAAAAAAAAAAAAAIAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAACAAAAAAAAAQAAAAAAAAQAAAAAAAACAAAAAAAAAQAAAAAAAAEAAAAAAAADAA==
+          tiles: EQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAAA0AAAAAAAANAAAAAAAADQAAAAAAAAEAAAAABgABAAAAAAYAAQAAAAAAAAEAAAAAAwABAAAAAAUAAQAAAAADAAEAAAAAAQABAAAAAAUAAQAAAAAAAAEAAAAAAgABAAAAAAIAAQAAAAADAAEAAAAAAgARAAAAAAAAEQAAAAAAABEAAAAAAAABAAAAAAEAAQAAAAAGAAEAAAAAAgABAAAAAAUAAQAAAAAFAAEAAAAAAQABAAAAAAYAAQAAAAABAAEAAAAAAgABAAAAAAIAAQAAAAADAAEAAAAABgABAAAAAAUAEQAAAAAAABEAAAAAAAARAAAAAAAAEQAAAAAAAAEAAAAAAQABAAAAAAIAAQAAAAACAAEAAAAAAwABAAAAAAEAAQAAAAAAAAEAAAAABAABAAAAAAYAAQAAAAAFAAEAAAAAAwABAAAAAAAAAQAAAAABAA0AAAAAAAANAAAAAAAAAQAAAAACAAEAAAAAAQABAAAAAAYAAQAAAAACAAEAAAAAAgABAAAAAAIAAQAAAAAEAAEAAAAAAgABAAAAAAMAAQAAAAACAAEAAAAABQABAAAAAAAAAQAAAAAEAAEAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAMAAAAAAAADAAAAAAAAAQAAAAAAAAAAAAAAAAABAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAwAAAAAAAAEAAAAAAAAAAAAAAAAAAgAAAAAAAAIAAAAAAAABAAAAAAAAAwAAAAAAAAQAAAAAAAAAAAAAAAAAAwAAAAAAAAQAAAAAAAAEAAAAAAAAAwAAAAAAAAAAAAAAAAADAAAAAAAAAgAAAAAAAAEAAAAAAAACAAAAAAAAAgAAAAAAAAEAAAAAAAAAAAEAAAAABAABAAAAAAYAAQAAAAAGAAEAAAAAAAABAAAAAAEAAQAAAAAGAAEAAAAABgABAAAAAAEAAQAAAAAFAAEAAAAAAwABAAAAAAYAAQAAAAAFAAEAAAAABQABAAAAAAQAAQAAAAAFAAEAAAAABgABAAAAAAQAAQAAAAAEAAEAAAAAAgABAAAAAAYAAQAAAAADAAEAAAAAAwABAAAAAAEAAQAAAAADAAEAAAAAAQABAAAAAAUAAQAAAAAFAAEAAAAABgABAAAAAAEAAQAAAAAAAAEAAAAABQABAAAAAAQAAQAAAAADAAEAAAAAAwABAAAAAAUAAQAAAAAGAAEAAAAAAgABAAAAAAUAAQAAAAADAAEAAAAABQABAAAAAAQAAQAAAAAEAAEAAAAABQABAAAAAAMAAQAAAAACAAEAAAAAAAABAAAAAAYAAQAAAAAEAAEAAAAAAgABAAAAAAUAAQAAAAACAAEAAAAAAQABAAAAAAMAAQAAAAACAAEAAAAAAAABAAAAAAUAAQAAAAAEAAEAAAAAAQABAAAAAAMAAQAAAAAFAAEAAAAAAAABAAAAAAAAAQAAAAACAAEAAAAAAgABAAAAAAUAAQAAAAAGAAEAAAAAAAABAAAAAAAAAQAAAAAFAAEAAAAABgABAAAAAAYAAQAAAAAGAAEAAAAAAgABAAAAAAIAAQAAAAAFAAEAAAAAAwABAAAAAAYAAQAAAAADAAEAAAAAAwABAAAAAAAAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAADAAAAAAAAAAAAAAAAAAIAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAACAAAAAAAAAQAAAAAAAAQAAAAAAAACAAAAAAAAAQAAAAAAAAEAAAAAAAADAA==
           version: 7
         9,5:
           ind: 9,5
@@ -1329,29 +1329,6 @@ entities:
       fixtures: {}
     - type: ChunkContainer
       chunkEntities:
-      - 39219
-      - 39220
-      - 39221
-      - 39222
-      - 39223
-      - 39224
-      - 39225
-      - 39226
-      - 39227
-      - 39228
-      - 39229
-      - 39230
-      - 39231
-      - 39232
-      - 39233
-      - 39234
-      - 39235
-      - 39236
-      - 39237
-      - 39238
-      - 39239
-      - 39240
-      - 39241
       - 39242
       - 39243
       - 39244
@@ -1376,6 +1353,29 @@ entities:
       - 39263
       - 39264
       - 39265
+      - 39266
+      - 39267
+      - 39268
+      - 39269
+      - 39270
+      - 39271
+      - 39272
+      - 39273
+      - 39274
+      - 39275
+      - 39276
+      - 39277
+      - 39278
+      - 39279
+      - 39280
+      - 39281
+      - 39282
+      - 39283
+      - 39284
+      - 39285
+      - 39286
+      - 39287
+      - 39288
     - type: OccluderTree
     - type: Roof
       data:
@@ -14426,6 +14426,36 @@ entities:
     - type: Transform
       parent: 1
       pos: 177.5,46.5
+  - uid: 39232
+    components:
+    - type: Transform
+      parent: 1
+      pos: 143.5,99.5
+  - uid: 39233
+    components:
+    - type: Transform
+      parent: 1
+      pos: 143.5,100.5
+  - uid: 39234
+    components:
+    - type: Transform
+      parent: 1
+      pos: 143.5,101.5
+  - uid: 39235
+    components:
+    - type: Transform
+      parent: 1
+      pos: 143.5,102.5
+  - uid: 39236
+    components:
+    - type: Transform
+      parent: 1
+      pos: 144.5,102.5
+  - uid: 39237
+    components:
+    - type: Transform
+      parent: 1
+      pos: 145.5,102.5
 - proto: CableApcStack
   entities:
   - uid: 39174
@@ -16108,7 +16138,7 @@ entities:
       isPlaceable: False
 - proto: ChunkEntity
   entities:
-  - uid: 39219
+  - uid: 39242
     components:
     - type: ChunkEntity
       root: 1
@@ -16180,7 +16210,7 @@ entities:
             color: '#FFB14CFF'
           decals:
             10: 21.14371,-6.656564
-  - uid: 39220
+  - uid: 39243
     components:
     - type: ChunkEntity
       root: 1
@@ -16207,7 +16237,7 @@ entities:
             color: '#FFB14CFF'
           decals:
             3: 24.11246,7.4723244
-  - uid: 39221
+  - uid: 39244
     components:
     - type: ChunkEntity
       root: 1
@@ -16276,7 +16306,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             16: 10.628441,74.361565
-  - uid: 39222
+  - uid: 39245
     components:
     - type: ChunkEntity
       root: 1
@@ -16324,7 +16354,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             9: 4.539153,81.05904
-  - uid: 39223
+  - uid: 39246
     components:
     - type: ChunkEntity
       root: 1
@@ -16354,7 +16384,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             3: -4.585847,82.46529
-  - uid: 39224
+  - uid: 39247
     components:
     - type: ChunkEntity
       root: 1
@@ -16450,7 +16480,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             26: -2.0918782,67.93334
-  - uid: 39225
+  - uid: 39248
     components:
     - type: ChunkEntity
       root: 1
@@ -16480,7 +16510,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             3: -12.534511,57.355434
-  - uid: 39226
+  - uid: 39249
     components:
     - type: ChunkEntity
       root: 1
@@ -16513,7 +16543,7 @@ entities:
             8: 157.62509,50.981647
             9: 159.71483,51.040752
             10: 158.44829,51.040752
-  - uid: 39227
+  - uid: 39250
     components:
     - type: ChunkEntity
       root: 1
@@ -16895,7 +16925,7 @@ entities:
             223: 175.13223,51.442436
             224: 175.39786,51.83306
             225: 174.06973,57.21564
-  - uid: 39228
+  - uid: 39251
     components:
     - type: ChunkEntity
       root: 1
@@ -16924,7 +16954,7 @@ entities:
             12: 160,96
             13: 160,97
             14: 160,98
-  - uid: 39229
+  - uid: 39252
     components:
     - type: ChunkEntity
       root: 1
@@ -16977,7 +17007,7 @@ entities:
             36: 145,97
             37: 145,98
             38: 144,98
-  - uid: 39230
+  - uid: 39253
     components:
     - type: ChunkEntity
       root: 1
@@ -17008,7 +17038,7 @@ entities:
             9: 139,96
             10: 139,96
             11: 139,96
-  - uid: 39231
+  - uid: 39254
     components:
     - type: ChunkEntity
       root: 1
@@ -17259,7 +17289,7 @@ entities:
             51: 171.12143,68.74542
             52: 169.15268,68.13605
             53: 169.1058,66.69855
-  - uid: 39232
+  - uid: 39255
     components:
     - type: ChunkEntity
       root: 1
@@ -17391,13 +17421,13 @@ entities:
             1: 154,75
             2: 153,75
             3: 152,75
-  - uid: 39233
+  - uid: 39256
     components:
     - type: ChunkEntity
       root: 1
       chunk: 11,3
     - type: DecalChunk
-      maxDecalId: 92
+      maxDecalId: 95
       decals:
         version: 1
         nodes:
@@ -17506,13 +17536,21 @@ entities:
             65: 180.23337,50.644547
             66: 179.40524,50.94142
             67: 180.5615,50.800797
-  - uid: 39234
+        - node:
+            id: splatter
+            color: '#571212FF'
+            cleanable: True
+          decals:
+            93: 177.62173,48.341377
+            94: 178.09048,48.200752
+            95: 176.73111,49.591377
+  - uid: 39257
     components:
     - type: ChunkEntity
       root: 1
       chunk: 11,2
     - type: DecalChunk
-      maxDecalId: 112
+      maxDecalId: 113
       decals:
         version: 1
         nodes:
@@ -17637,7 +17675,13 @@ entities:
             61: 178.72263,47.87892
             62: 177.84763,47.738297
             63: 178.44138,46.84767
-  - uid: 39235
+        - node:
+            id: splatter
+            color: '#571212FF'
+            cleanable: True
+          decals:
+            113: 177.87173,47.622627
+  - uid: 39258
     components:
     - type: ChunkEntity
       root: 1
@@ -17868,7 +17912,7 @@ entities:
             210: 173.38844,45.948193
             211: 173.4197,45.854443
             212: 173.57594,45.713818
-  - uid: 39236
+  - uid: 39259
     components:
     - type: ChunkEntity
       root: 1
@@ -17885,7 +17929,7 @@ entities:
             0: 158.81342,44.9504
             1: 158.36826,44.9504
             2: 159.69109,44.9504
-  - uid: 39237
+  - uid: 39260
     components:
     - type: ChunkEntity
       root: 1
@@ -17936,7 +17980,7 @@ entities:
             29: 166,92
             30: 165,93
             31: 163,93
-  - uid: 39238
+  - uid: 39261
     components:
     - type: ChunkEntity
       root: 1
@@ -17983,7 +18027,7 @@ entities:
             25: 145,93
             26: 146,93
             27: 146,93
-  - uid: 39239
+  - uid: 39262
     components:
     - type: ChunkEntity
       root: 1
@@ -18018,7 +18062,7 @@ entities:
             17: 141,81
             18: 140,80
             19: 137,80
-  - uid: 39240
+  - uid: 39263
     components:
     - type: ChunkEntity
       root: 1
@@ -18072,7 +18116,7 @@ entities:
             36: 134,65
             37: 134,64
             38: 135,64
-  - uid: 39241
+  - uid: 39264
     components:
     - type: ChunkEntity
       root: 1
@@ -18096,7 +18140,7 @@ entities:
             6: 176,75
             7: 176,75
             8: 176,75
-  - uid: 39242
+  - uid: 39265
     components:
     - type: ChunkEntity
       root: 1
@@ -18212,7 +18256,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             29: 118.54445,-14.652302
-  - uid: 39243
+  - uid: 39266
     components:
     - type: ChunkEntity
       root: 1
@@ -18232,7 +18276,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             1: 118.09661,-16.562408
-  - uid: 39244
+  - uid: 39267
     components:
     - type: ChunkEntity
       root: 1
@@ -18323,7 +18367,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             0: 111.68227,-13.944544
-  - uid: 39245
+  - uid: 39268
     components:
     - type: ChunkEntity
       root: 1
@@ -18396,7 +18440,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             30: 43.778065,131.43866
-  - uid: 39246
+  - uid: 39269
     components:
     - type: ChunkEntity
       root: 1
@@ -18455,7 +18499,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             20: 48.465565,137.51678
-  - uid: 39247
+  - uid: 39270
     components:
     - type: ChunkEntity
       root: 1
@@ -18622,7 +18666,7 @@ entities:
           decals:
             59: 58.264072,124.833496
             66: 63.051132,114.97481
-  - uid: 39248
+  - uid: 39271
     components:
     - type: ChunkEntity
       root: 1
@@ -18725,7 +18769,7 @@ entities:
           decals:
             41: 57.189243,101.304474
             42: 58.14237,99.054474
-  - uid: 39249
+  - uid: 39272
     components:
     - type: ChunkEntity
       root: 1
@@ -18751,7 +18795,7 @@ entities:
           decals:
             2: 64.20737,110.074234
             3: 64.72299,110.011734
-  - uid: 39250
+  - uid: 39273
     components:
     - type: ChunkEntity
       root: 1
@@ -18801,7 +18845,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             15: 63.876373,72.340805
-  - uid: 39251
+  - uid: 39274
     components:
     - type: ChunkEntity
       root: 1
@@ -18855,7 +18899,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             9: 65.85248,74.38421
-  - uid: 39252
+  - uid: 39275
     components:
     - type: ChunkEntity
       root: 1
@@ -18917,7 +18961,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             15: 61.3284,59.306747
-  - uid: 39253
+  - uid: 39276
     components:
     - type: ChunkEntity
       root: 1
@@ -19047,7 +19091,7 @@ entities:
             26: 71.29673,51.844402
             33: 74.89048,48.50135
             38: 78.31653,52.10827
-  - uid: 39254
+  - uid: 39277
     components:
     - type: ChunkEntity
       root: 1
@@ -19218,7 +19262,7 @@ entities:
             65: 71.437355,47.68129
             71: 77.62312,44.78699
             79: 65.16604,42.792717
-  - uid: 39255
+  - uid: 39278
     components:
     - type: ChunkEntity
       root: 1
@@ -19232,7 +19276,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             0: 63.993256,44.33209
-  - uid: 39256
+  - uid: 39279
     components:
     - type: ChunkEntity
       root: 1
@@ -19382,7 +19426,7 @@ entities:
           decals:
             52: 82.64693,45.9843
             55: 81.70943,47.062424
-  - uid: 39257
+  - uid: 39280
     components:
     - type: ChunkEntity
       root: 1
@@ -19415,7 +19459,7 @@ entities:
           decals:
             4: 96.855286,37.680935
             5: 99.15716,36.38406
-  - uid: 39258
+  - uid: 39281
     components:
     - type: ChunkEntity
       root: 1
@@ -19462,7 +19506,7 @@ entities:
           decals:
             8: 46.840878,149.28728
             9: 43.090878,148.3029
-  - uid: 39259
+  - uid: 39282
     components:
     - type: ChunkEntity
       root: 1
@@ -19482,7 +19526,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             1: 59.99702,93.96535
-  - uid: 39260
+  - uid: 39283
     components:
     - type: ChunkEntity
       root: 1
@@ -19540,7 +19584,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             10: 104.48481,17.025078
-  - uid: 39261
+  - uid: 39284
     components:
     - type: ChunkEntity
       root: 1
@@ -19615,7 +19659,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             28: 104.84394,3.6722617
-  - uid: 39262
+  - uid: 39285
     components:
     - type: ChunkEntity
       root: 1
@@ -19629,7 +19673,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             0: 31.928352,156.99112
-  - uid: 39263
+  - uid: 39286
     components:
     - type: ChunkEntity
       root: 1
@@ -19649,7 +19693,7 @@ entities:
             color: '#FFFFFFFF'
           decals:
             0: 82.70943,48.3593
-  - uid: 39264
+  - uid: 39287
     components:
     - type: ChunkEntity
       root: 1
@@ -19689,7 +19733,7 @@ entities:
           decals:
             2: -24.55441,117.87855
             8: -23.029816,118.74238
-  - uid: 39265
+  - uid: 39288
     components:
     - type: ChunkEntity
       root: 1
@@ -20064,11 +20108,11 @@ entities:
       pos: 161.86209,71.25296
 - proto: ClothingMaskWeldingGas
   entities:
-  - uid: 39022
+  - uid: 39238
     components:
     - type: Transform
       parent: 1
-      pos: -17.645351,125.42436
+      pos: -17.186745,128.68036
 - proto: ClothingNeckCloakPirateCap
   entities:
   - uid: 12451
@@ -20437,6 +20481,43 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: -13.5,-32.5
+  - uid: 39225
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 143.5,102.5
+  - uid: 39226
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 144.5,102.5
+  - uid: 39227
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 143.5,101.5
+  - uid: 39228
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 144.5,101.5
+  - uid: 39229
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 145.5,101.5
+- proto: ConveyorBeltAssembly
+  entities:
+  - uid: 39230
+    components:
+    - type: Transform
+      parent: 1
+      pos: 146.52794,101.46142
 - proto: CrateAirlockKit
   entities:
   - uid: 37290
@@ -26790,6 +26871,13 @@ entities:
     - type: Transform
       parent: 1
       pos: -57.608353,151.74005
+- proto: KitchenElectricGrill
+  entities:
+  - uid: 39022
+    components:
+    - type: Transform
+      parent: 1
+      pos: -3.5,10.5
 - proto: KitchenMicrowave
   entities:
   - uid: 31408
@@ -29612,6 +29700,20 @@ entities:
     - type: Transform
       parent: 1
       pos: -50.5,155.5
+- proto: Recycler
+  entities:
+  - uid: 39223
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 142.5,102.5
+  - uid: 39224
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 142.5,101.5
 - proto: ReinforcedPlasmaWindow
   entities:
   - uid: 8295
@@ -30212,6 +30314,51 @@ entities:
     - type: Transform
       parent: 1
       pos: -54.42255,152.46733
+- proto: SheetPlastic
+  entities:
+  - uid: 39221
+    components:
+    - type: Transform
+      parent: 1
+      pos: 159.44786,58.49532
+  - uid: 39240
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: -42.41435,150.62027
+- proto: SheetPlastic1
+  entities:
+  - uid: 39239
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: -31.450928,131.37099
+  - uid: 39241
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: -57.501892,151.91714
+- proto: SheetPlastic10
+  entities:
+  - uid: 3115
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: -17.499245,125.30536
+  - uid: 39220
+    components:
+    - type: Transform
+      parent: 1
+      pos: 173.68423,53.841377
+  - uid: 39222
+    components:
+    - type: Transform
+      parent: 1
+      pos: 171.38098,84.36034
 - proto: Shovel
   entities:
   - uid: 37135
@@ -30805,13 +30952,6 @@ entities:
     - type: Transform
       parent: 1
       pos: -3.5,74.5
-- proto: SpawnMobDuckMallard
-  entities:
-  - uid: 3115
-    components:
-    - type: Transform
-      parent: 1
-      pos: 0.5,76.5
 - proto: SpawnMobDuckWhite
   entities:
   - uid: 3117
@@ -32601,6 +32741,11 @@ entities:
     - type: Transform
       parent: 1
       pos: 154.5,75.5
+  - uid: 39219
+    components:
+    - type: Transform
+      parent: 1
+      pos: -3.5,10.5
 - proto: ToiletDirtyWater
   entities:
   - uid: 36288
@@ -32951,6 +33096,62 @@ entities:
         - - Middle
           - Off
         31502:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+  - uid: 39231
+    components:
+    - type: Transform
+      parent: 1
+      pos: 142.5,100.5
+    - type: DeviceLinkSource
+      linkedPorts:
+        39224:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        39223:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        39225:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        39226:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        39227:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        39228:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        39229:
         - - Left
           - Reverse
         - - Right
