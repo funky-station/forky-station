@@ -28,6 +28,7 @@
   - type: DeviceLinkSink
     ports:
     - Timer
+    - Trigger
   - type: Explosive # As few tiles as possible but still able to take down a high sec door
     explosionType: DemolitionCharge
     totalIntensity: 100
