@@ -1,6 +1,6 @@
 - type: job
   id: Chef
-  requirements: !Clear
+  requirements: !Remove
   supervisors: funky-job-supervisors-hd
   extendedAccess:
   - !Remove Hydroponics

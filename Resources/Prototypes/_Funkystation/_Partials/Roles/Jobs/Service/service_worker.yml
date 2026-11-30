@@ -1,8 +1,8 @@
 - type: job
   id: ServiceWorker
-  requirements: !Clear
+  requirements: !Remove
   supervisors: funky-job-supervisors-hd
-  extendedAccess: !Clear
+  extendedAccess: !Remove
 
 - type: startingGear
   id: ServiceWorkerGear

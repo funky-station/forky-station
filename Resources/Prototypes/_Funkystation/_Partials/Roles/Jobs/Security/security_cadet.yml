@@ -9,7 +9,7 @@
     time: 40h
     inverted: true
   supervisors: funky-job-supervisors-lieutenant
-  special: !Clear
+  special: !Remove
 
 - type: startingGear
   id: SecurityCadetGear

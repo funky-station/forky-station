@@ -2,7 +2,7 @@
   id: Detective
   requiresNda: Security
   supervisors: funky-job-supervisors-commandant
-  special: !Clear
+  special: !Remove
 
 - type: startingGear
   id: DetectiveGear
