@@ -11,7 +11,8 @@ namespace Content.Shared._Funkystation.SM.Components;
 
 [RegisterComponent]
 [NetworkedComponent]
-[Access( typeof(SharedSupermatterSystem), typeof(SharedSupermatterLightningSystem), typeof(SharedSupermatterAnomalySystem))]
+[AutoGenerateComponentState]
+[Access( typeof(SharedSupermatterSystem), typeof(SharedSupermatterLightningSystem), typeof(SharedSupermatterAnomalySystem), typeof(SupermatterConsoleSystem))]
 public sealed partial class SharedSupermatterComponent : Component
 {
     // --- Core State ---
@@ -19,18 +20,18 @@ public sealed partial class SharedSupermatterComponent : Component
     /// <summary>
     /// TG wiki: the crystal is inert until struck or fed matter. Until activated, internal energy does not accumulate from gas processing and vacuum/charge hazards treat power as zero.
     /// </summary>
-    [DataField("activated")]
+    [DataField("activated"), AutoNetworkedField]
     public bool Activated;
     /// <summary>
     /// Internal energy drive for lightning, tesla delam branch (wiki-style MeV thresholds from server CVars), radiation, and console telemetry. Runtime still uses the gas characteristic pipeline; this field is the authoritative scalar for wiki energy predicates.
     /// </summary>
-    [ViewVariables(VVAccess.ReadWrite)]
+    [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
     public float Power;
     [DataField("minPower")]
     public float MinPower;
     [DataField("maxPower")]
     public float MaxPower;
-    [DataField("integrity")]
+    [DataField("integrity"),AutoNetworkedField]
     public float Integrity = 1000f;
     [DataField("integrityStabilityScalar")]
     public float IntegrityStabilityScalar = 50f;
@@ -38,7 +39,7 @@ public sealed partial class SharedSupermatterComponent : Component
     public float PowerStabilityScalar = 3000f;
     [DataField("VulnerableDamageTypes")]
     public List<string> VulnerableDamageTypes= [];
-    [DataField("maxIntegrity")]
+    [DataField("maxIntegrity"),AutoNetworkedField]
     public float MaxIntegrity = 1000f;
     [DataField("maxCharacteristic")]
     public float MaxCharacteristic = 45f;
@@ -55,9 +56,9 @@ public sealed partial class SharedSupermatterComponent : Component
     public float RatioPerTile = 0.05f;
     [DataField("vacuumThreshold")]
     public float VacuumThreshold = 10f;
-    [DataField("currentRadiation")]
+    [DataField("currentRadiation"), AutoNetworkedField]
     public float CurrentRadiation;
-    [ViewVariables(VVAccess.ReadOnly)]
+    [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public bool Delaminated = false;
 
     [DataField("tieTolerance")]
@@ -66,19 +67,19 @@ public sealed partial class SharedSupermatterComponent : Component
     [DataField("delamLockTime")]
     public float DelamLockTime = 5f;
 
-    [ViewVariables(VVAccess.ReadOnly)]
+    [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public bool DelamLocked;
 
     /// <summary>
     /// Crystal is counting down to final delamination outcome.
     /// </summary>
-    [ViewVariables(VVAccess.ReadOnly)]
+    [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public bool Delamming;
 
     /// <summary>
     /// Outcome chosen when <see cref="Delamming"/> began (before timer elapses).
     /// </summary>
-    [ViewVariables(VVAccess.ReadOnly)]
+    [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public DelamType PreferredDelamType;
 
     /// <summary>
@@ -89,7 +90,7 @@ public sealed partial class SharedSupermatterComponent : Component
     /// <summary>
     /// Seconds remaining until <see cref="SupermatterDelaminationEvent"/> fires.
     /// </summary>
-    [ViewVariables(VVAccess.ReadOnly)]
+    [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public float DelamCountdown;
 
     /// <summary>
@@ -160,35 +161,35 @@ public sealed partial class SharedSupermatterComponent : Component
     public float MinimumRadsOutputPercentage = 0.5f;
 
     // --- Gas Characteristics (calculated each tick) ---
-    [DataField("stability")]
+    [DataField("stability"), AutoNetworkedField]
     public float Stability = 10f;
-    [DataField("conductivity")]
+    [DataField("conductivity"), AutoNetworkedField]
     public float Conductivity;
-    [DataField("currentConductivity")]
+    [DataField("currentConductivity"), AutoNetworkedField]
     public float CurrentConductivity;
-    [DataField("enthalpy")]
+    [DataField("enthalpy"), AutoNetworkedField]
     public float Enthalpy;
-    [DataField("growth")]
+    [DataField("growth"), AutoNetworkedField]
     public float Growth;
 
     // --- Internal Buffers ---
     [DataField("absorbedGas")]
     public GasMixture AbsorbedGas = new();
-    [ViewVariables(VVAccess.ReadOnly)]
+    [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public GasMixture LastAbsorbedGas = new();
     [DataField("absorptionHealingPool")]
     public float AbsorptionHealingPool;
-    [ViewVariables(VVAccess.ReadWrite)]
+    [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
     public float PowerPool;
-    [ViewVariables(VVAccess.ReadWrite)]
+    [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
     public float Reproduction;
-    [ViewVariables(VVAccess.ReadWrite)]
+    [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
     public float ReproductionProgress;
     [DataField("countVacuumTiles")]
     public int CountVacuumTiles;
 
     // --- Lightning ---
-    [DataField("lightningTiers")]
+    [DataField("lightningTiers"), AutoNetworkedField]
     public List<LightningTier> LightningTiers = new();
     [DataField("lightningTimer")]
     public float LightningTimer = 0.5f;
@@ -207,24 +208,24 @@ public sealed partial class SharedSupermatterComponent : Component
 
 
     // --- Cached Values for Visuals ---
-    [DataField("lastTemperature")]
+    [DataField("lastTemperature"), AutoNetworkedField]
     public float LastTemperature = 293.15f;
     [DataField("lastMaxCharacteristic")]
     public float LastMaxCharacteristic;
-    [DataField("visualState")]
+    [DataField("visualState"), AutoNetworkedField]
     public SupermatterState VisualState = SupermatterState.Inactive;
     /// <summary>
     /// Whether the entity this supermatter is attached to is being absorbed by another supermatter.
     /// </summary>
-    [ViewVariables(VVAccess.ReadOnly)]
+    [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public bool BeingAbsorbedByAnotherSupermatter = false;
 
     public Dictionary<Gas, GasCharacteristics> GasTable = new();
 
     // --- Sound effects ---
-    [ViewVariables]
+    [ViewVariables, AutoNetworkedField]
     public EntityUid? AudioProcess;
-    [ViewVariables]
+    [ViewVariables, AutoNetworkedField]
     public EntityUid? MobAudioProcess;
     /// <summary>
     /// Ashing sound
@@ -297,13 +298,20 @@ public sealed partial class SharedSupermatterComponent : Component
 
     [ViewVariables(VVAccess.ReadWrite)]
     public SupermatterAlertLevelPrototype CurrentAlertLevel;
-    [ViewVariables(VVAccess.ReadOnly)]
+
+    [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
+    public ProtoId<SupermatterAlertLevelPrototype> CurrentAlertLevelId;
+    [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public float LastIntegrity;
 
-    [DataField("baseAlertState")]
+    [DataField("baseAlertState"),AutoNetworkedField]
     public ProtoId<SupermatterAlertLevelPrototype> BaseAlertState = "Stable";
 
+    [ViewVariables(VVAccess.ReadOnly),AutoNetworkedField]
+    public EntityUid? MonitoringConsole;
 
+    [ViewVariables(VVAccess.ReadOnly)]
+    public float IntegrityPercent => MaxIntegrity <= 0f ? 0f : Integrity / MaxIntegrity * 100f;
 }
 [Serializable, NetSerializable]
 public enum SupermatterState : byte

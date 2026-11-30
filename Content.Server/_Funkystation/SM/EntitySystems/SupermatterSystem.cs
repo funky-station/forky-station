@@ -252,7 +252,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
 
         UpdateIntegrity(uid, sm);
 
-        var integrity = GetIntegrityPercent(sm.Integrity, sm.MaxIntegrity);
+        var integrity = sm.IntegrityPercent;
 
         if (integrity < sm.CurrentAlertLevel.LowerThreshold)
         {
@@ -296,7 +296,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
     {
         var oldLevel = sm.CurrentAlertLevel;
         var newLevel = _proto.Index(next);
-
+        sm.CurrentAlertLevelId = next;
         sm.CurrentAlertLevel = newLevel;
 
         var ev = new SupermatterAlertLevelChangedEvent(
@@ -756,15 +756,9 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
     /// <summary>
     /// Percent crystal remaining (0–100), for portable test parity with historical damage-based display.
     /// </summary>
-    public static float GetIntegrityPercent(SharedSupermatterComponent sm) =>
-        GetIntegrityPercent(sm.Integrity, sm.MaxIntegrity);
+    public static float GetIntegrityPercent(SharedSupermatterComponent sm) => sm.IntegrityPercent;
 
-    public static float GetIntegrityPercent(float integrity, float maxIntegrity)
-    {
-        if (maxIntegrity <= 0f)
-            return 0f;
-        return integrity / maxIntegrity * 100f;
-    }
+
 
     /// <summary>
     /// Gets the dominant Characteristics for delamination

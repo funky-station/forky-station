@@ -1,0 +1,187 @@
+using Content.Shared._Funkystation.SM.Components;
+using Content.Shared.UserInterface;
+using Robust.Shared.Network;
+
+namespace Content.Shared._Funkystation.SM;
+
+/// <summary>
+/// Supermatter monitoring console: picks an active crystal on the same grid and pushes read-only BUI state.
+/// </summary>
+public sealed partial class SupermatterConsoleSystem : EntitySystem
+{
+    [Dependency] private SharedUserInterfaceSystem _ui = default!;
+    [Dependency] private INetManager _netManager = default!;
+
+    private float _updateAccumulator;
+
+    public override void Initialize()
+    {
+        base.Initialize();
+        SubscribeLocalEvent<SupermatterConsoleComponent, BeforeActivatableUIOpenEvent>(OnBeforeUiOpen);
+        SubscribeLocalEvent<SupermatterConsoleComponent, MapInitEvent>(OnMapInit);
+        SubscribeLocalEvent<SupermatterConsoleComponent, AnchorStateChangedEvent>(OnAnchorChanged);
+
+    }
+
+    public override void Update(float frameTime)
+    {
+        base.Update(frameTime);
+
+        _updateAccumulator += frameTime;
+        if (_updateAccumulator < 0.5f)
+            return;
+
+        _updateAccumulator = 0f;
+
+        var query = EntityQueryEnumerator<SupermatterConsoleComponent, TransformComponent>();
+        while (query.MoveNext(out var uid, out _, out _))
+        {
+            if (!_ui.IsUiOpen(uid, SupermatterConsoleUiKey.Key))
+                continue;
+            UpdateBuiState(uid);
+        }
+    }
+    private void OnBeforeUiOpen(EntityUid uid, SupermatterConsoleComponent _, BeforeActivatableUIOpenEvent args)
+    {
+        UpdateBuiState(uid);
+    }
+
+    private void OnMapInit(EntityUid uid, SupermatterConsoleComponent _, MapInitEvent args)
+    {
+        TryAssignNearestSupermatter(uid);
+    }
+
+    private void OnAnchorChanged(EntityUid uid, SupermatterConsoleComponent _, AnchorStateChangedEvent args)
+    {
+        if (args.Anchored)
+            return;
+        DetachSupermatter(uid);
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    private bool TryAssignNearestSupermatter(EntityUid consoleUid)
+    {
+        if (!TryComp<SupermatterConsoleComponent>(consoleUid, out var console))
+            return false;
+
+        var consoleXform = Transform(consoleUid);
+
+        if (consoleXform.GridUid is not { } gridUid)
+            return false;
+
+        EntityUid? bestSm = null;
+        var bestDistance = float.MaxValue;
+
+        var query = EntityQueryEnumerator<SharedSupermatterComponent, TransformComponent>();
+
+        while (query.MoveNext(out var smUid, out var sm, out var smXform))
+        {
+            if (smXform.GridUid != gridUid)
+                continue;
+
+            if (HasComp<SupermatterShardComponent>(smUid))
+                continue;
+
+            if (sm.Delaminated)
+                continue;
+
+            if (sm.MonitoringConsole != null)
+                continue;
+
+            var distance =
+                (consoleXform.Coordinates.Position -
+                 smXform.Coordinates.Position).LengthSquared();
+
+            if (distance >= bestDistance)
+                continue;
+
+            bestDistance = distance;
+            bestSm = smUid;
+        }
+
+        if (bestSm is not { } target)
+            return false;
+
+        console.MonitoredSupermatter = target;
+
+        if (TryComp<SharedSupermatterComponent>(target, out var targetSm))
+            targetSm.MonitoringConsole = consoleUid;
+
+        Dirty(consoleUid, console);
+
+        return true;
+    }
+
+    private void DetachSupermatter(EntityUid consoleUid)
+    {
+        if (!TryComp<SupermatterConsoleComponent>(consoleUid, out var console))
+            return;
+
+        if (console.MonitoredSupermatter is not { } smUid)
+            return;
+
+        if (TryComp<SharedSupermatterComponent>(smUid, out var sm))
+        {
+            if (sm.MonitoringConsole == consoleUid)
+                sm.MonitoringConsole = null;
+        }
+
+        console.MonitoredSupermatter = null;
+
+        Dirty(consoleUid, console);
+    }
+
+    private void SetDisconnectedState(EntityUid consoleUid)
+    {
+        _ui.SetUiState(consoleUid,
+            SupermatterConsoleUiKey.Key,
+            new SupermatterConsoleBoundUserInterfaceState(
+                false,
+                default,
+                0,
+                0,
+                0,
+                0,
+                false,
+                0,
+                0,
+                0));
+    }
+
+    /// <summary>
+    /// Sever authoritative UI Data Update of the BUI State
+    /// </summary>
+    /// <param name="consoleUid"></param>
+    private void UpdateBuiState(EntityUid consoleUid)
+    {
+        if (!_netManager.IsServer)
+            return;
+        if (!TryComp<SupermatterConsoleComponent>(consoleUid, out var console))
+            return;
+
+        if (console.MonitoredSupermatter is not { } crystal || Deleted(crystal) || !TryComp<SharedSupermatterComponent>(crystal, out var sm))
+        {
+            SetDisconnectedState(consoleUid);
+            return;
+        }
+        var net = GetNetEntity(crystal);
+
+        _ui.SetUiState(consoleUid,
+            SupermatterConsoleUiKey.Key,
+            new SupermatterConsoleBoundUserInterfaceState(
+                true,
+                net,
+                sm.IntegrityPercent,
+                sm.Integrity,
+                sm.MaxIntegrity,
+                sm.Power,
+                sm.Delamming,
+                sm.LastAbsorbedGas.TotalMoles,
+                (byte)sm.PreferredDelamType,
+                sm.Delamming ? sm.DelamCountdown : 0f));
+    }
+
+
+}
