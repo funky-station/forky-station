@@ -180,5 +180,5 @@ public sealed class AnnouncementTests : InteractionTest // inherits from interac
         Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(EventEndAnnouncement));
     }
 
-
+    // todo: pa system test
 }
