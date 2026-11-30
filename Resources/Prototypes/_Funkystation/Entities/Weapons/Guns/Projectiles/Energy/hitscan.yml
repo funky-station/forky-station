@@ -1,6 +1,6 @@
 - type: entity
   parent: Pulse
-  id: LowPowerPulse
+  id: FunkyLowPowerPulse
   name: Low-energy Pulse
   categories: [ HideSpawnMenu ]
   components:
@@ -11,7 +11,7 @@
 
 - type: entity
   parent: Pulse
-  id: BreachPowerPulse
+  id: FunkyBreachPowerPulse
   name: Breaching Pulse
   categories: [ HideSpawnMenu ]
   components:
@@ -23,7 +23,7 @@
 
 - type: entity
   parent: Pulse
-  id: HighPowerPulse
+  id: FunkyHighPowerPulse
   name: High-energy Pulse
   categories: [ HideSpawnMenu ]
   components:

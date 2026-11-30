@@ -46,7 +46,7 @@
     - DeathAcidifierImplanter # crew will try to steal their amazing hardsuits
     - FreedomImplanter
   inhand:
-  - WeaponAdvancedPulseRifle # Funky: WeaponPulseRifle > WeaponAdvancedPulseRifle
+  - FunkyWeaponAdvancedPulseRifle # Funky: WeaponPulseRifle > FunkyWeaponAdvancedPulseRifle
 
 - type: chameleonOutfit
   id: DeathSquadChameleonOutfit
