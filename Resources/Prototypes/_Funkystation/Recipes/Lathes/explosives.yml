@@ -1,6 +1,6 @@
 - type: latheRecipe
-  id: BreachingCharge
-  result: BreachingCharge
+  id: FunkyBreachingCharge
+  result: FunkyBreachingCharge
   completetime: 1
   materials:
     Plastic: 500

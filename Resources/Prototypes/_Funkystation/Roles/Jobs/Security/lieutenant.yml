@@ -32,7 +32,7 @@
     back:
     - Flash
     - MagazinePistol
-    - BreachingCharge
+    - FunkyBreachingCharge
 
 - type: chameleonOutfit
   id: LieutenantChameleonOutfit

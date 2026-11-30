@@ -1,6 +1,6 @@
 - type: entity
   parent: [BasePlasticExplosive, BaseSecurityContraband]
-  id: BreachingCharge
+  id: FunkyBreachingCharge
   name: breaching charge
   description: When you need in that room by any means necessary.
   components:

@@ -120,7 +120,7 @@
   - ChemicalPayload
   - CableDetStack1
   - EmptyDetonator
-  - BreachingCharge # Funky
+  - FunkyBreachingCharge # Funky
 
 - type: technology
   id: SpecialMeans
