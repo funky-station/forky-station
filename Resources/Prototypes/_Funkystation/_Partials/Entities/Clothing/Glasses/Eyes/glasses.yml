@@ -7,7 +7,7 @@
   id: ClothingEyesGlassesSunglasses
   description: A pair of black sunglasses. Despite popular belief, these are designed to protect the eyes from bright sunlight, not military-grade dazzling equipment. # Giving a hint to the player that sunglasses work differently here
   components:
-  - !Remove type: FlashImmunity
+  - type: !Remove FlashImmunity
 
 - type: entity
   id: ClothingEyesGlassesSecurity
