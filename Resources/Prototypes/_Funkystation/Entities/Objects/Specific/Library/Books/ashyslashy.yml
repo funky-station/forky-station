@@ -9,7 +9,6 @@
   description: A haunting work of fiction... you hope it's fiction...
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base
@@ -32,7 +31,6 @@
   description: A haunting work of fiction... you hope it's fiction...
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base
@@ -55,7 +53,6 @@
   description: A haunting work of fiction... you hope it's fiction...
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base

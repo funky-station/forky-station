@@ -9,7 +9,6 @@
   description: An older book full of pie recipies.
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base
