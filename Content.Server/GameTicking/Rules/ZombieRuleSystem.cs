@@ -132,7 +132,9 @@ public sealed partial class ZombieRuleSystem : GameRuleSystem<ZombieRuleComponen
                     ColorOverride: Color.Crimson),
                     station);
             }
-            _roundEnd.RequestRoundEnd(checkCooldown: false);
+
+            _roundEnd.DoRoundEndBehavior(zombieRuleComponent.ZombieRoundEndBehavior,
+            zombieRuleComponent.ZombieEvacShuttleTime);
         }
 
         // we include dead for this count because we don't want to end the round

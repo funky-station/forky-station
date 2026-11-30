@@ -5,7 +5,8 @@ using Content.Shared._Funkystation.Unions;
 using Content.Shared.CCVar;
 using Content.Shared.Chat;
 using Content.Shared.Interaction.Events;
-using Content.Shared.Timing;
+using Content.Shared.Timing.Systems;
+using Content.Shared.Timing.Components;
 using Robust.Server.GameObjects;
 using Robust.Shared.Configuration;
 
