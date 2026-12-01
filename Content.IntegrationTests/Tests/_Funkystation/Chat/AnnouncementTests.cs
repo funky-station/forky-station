@@ -2,11 +2,14 @@ using System.Linq;
 using Content.Client.UserInterface.Systems.Chat;
 using Content.IntegrationTests.Fixtures;
 using Content.IntegrationTests.Fixtures.Attributes;
+using Content.Server._Funkystation.Communications;
 using Content.Server._Funkystation.SistrCore;
 using Content.Server.Chat.Systems;
 using Content.Server.GameTicking;
 using Content.Server.Power.Components;
+using Content.Server.Station.Systems;
 using Content.Shared._Funkystation.CCVar;
+using Content.Shared._Funkystation.Communications;
 using Content.Shared.Chat;
 using Content.Shared.Power.EntitySystems;
 using Robust.Client.UserInterface;
@@ -31,6 +34,7 @@ public sealed class AnnouncementTests : GameTest
     private ChatUIController _playerChatController;
 
     private static readonly CVarDef<bool> PAEnabledCvar = PAAnnouncementCVars.PAEnabled;
+    private static readonly CVarDef<bool> PAExclusiveCvar = PAAnnouncementCVars.PAExclusiveAnnouncements;
     private static readonly CVarDef<bool> SistrRequiredCvar = SistrCVars.SistrRequired;
 
     // dependencies / constants for basic announcement test
@@ -45,6 +49,8 @@ public sealed class AnnouncementTests : GameTest
     private const int EventDuration = 1;
     private const string EventStartAnnouncement = "Started";
     private const string EventEndAnnouncement = "Ended";
+
+    private static readonly EntProtoId PASpeaker = "PASpeaker";
 
     [TestPrototypes]
     private static readonly string Prototypes = $@"
@@ -167,5 +173,64 @@ public sealed class AnnouncementTests : GameTest
         Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(EventEndAnnouncement));
     }
 
-    // todo: pa system test
+    [Test, TestOf(typeof(PASystem))]
+    public async Task PASystemExclusiveAnnouncementTest()
+    {
+        // disable SISTR, make sure PA is enabled
+        await OverrideCVar(Side.Server, PAEnabledCvar, true);
+        await OverrideCVar(Side.Server, PAExclusiveCvar, true);
+        await OverrideCVar(Side.Server, SistrRequiredCvar, false);
+
+        await Client.WaitPost(() => _playerChatController.History.Clear());
+
+        var announcement = new ChatAnnouncement(AnnouncementText);
+
+        var stationUid = Server.System<StationSystem>().GetStations().Single();
+
+        await Server.WaitPost(() =>
+        {
+            _chatSystem.DispatchStationAnnouncement(announcement, stationUid);
+        });
+
+        await Pair.RunUntilSynced();
+
+        Assert.That(_playerChatController.History, Has.Count.EqualTo(0));
+
+        var speakerUid = EntityUid.Invalid;
+
+        // make sure that with PA speaker, announcement is heard
+        await Server.WaitAssertion(() =>
+        {
+            // spawn PA speaker
+            speakerUid = SSpawn(PASpeaker);
+            _xform.SetMapCoordinates(speakerUid, _xform.GetMapCoordinates(Pair.Player!.AttachedEntity!.Value));
+
+            _powerReceiverSystem.SetNeedsPower(speakerUid, false);
+            using (Assert.EnterMultipleScope())
+            {
+                Assert.That(SEntMan.TryGetComponent<ApcPowerReceiverComponent>(speakerUid, out var comp));
+                Assert.That(!comp!.NeedsPower);
+            }
+        });
+        await Pair.RunTicksSync(1); // give the power system a tick to update
+
+        await Server.WaitAssertion(() =>
+        {
+            using (Assert.EnterMultipleScope())
+            {
+                Assert.That(_powerReceiverSystem.IsPowered(speakerUid));
+                Assert.That(SEntMan.TryGetComponent<PAAnnouncerComponent>(speakerUid, out var comp));
+                Assert.That(comp!.Enabled);
+            }
+            _chatSystem.DispatchStationAnnouncement(announcement, stationUid);
+        });
+
+        await Pair.RunUntilSynced();
+
+        using (Assert.EnterMultipleScope())
+        {
+            Assert.That(_playerChatController.History, Has.Count.EqualTo(1));
+            Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(AnnouncementText));
+        }
+    }
 }
