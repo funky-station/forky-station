@@ -12,7 +12,7 @@
     fixtures:
       projectile:
         shape:
-          !type:PhysShapeAabb # no idea what this is for but it's in the arrow so I'm putting it here so I don't crash the game
+          !type:PhysShapeAabb # MIGHT want to change some of these later once the sprite is final so it fits
           bounds: "-0.1,-0.3,0.2,-0.1"
         hard: false
         mask:
@@ -29,16 +29,14 @@
 - type: entity
   parent: [ FunkyBase37mmProjectile, BaseSecurityContraband ]
   id: Funky37mmLessLethalProjectile
-  name: rubber 37mm grenade
+  name: 37mm rubber grenade
   description: A rubber 37mm grenade designed to put down any ner do wells.
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
     layers:
-    - state: tail
-    - state: rod
-    - state: tip-rounded
-      color: black
+    - state: base
+    - state: tip-rubber
   - type: Projectile
     bluntStaminaDamageFactor: 1.0 # deals the same amount of stamina damage as blunt damage dealt
     damage:
@@ -68,14 +66,13 @@
 - type: entity
   parent: [ FunkyBase37mmProjectile, BaseSecurityContraband ]
   id: Funky37mmTeargasProjectile
-  name: teargas bolt
-  description: A single use bolt that releases a small amount of teargas on contact.
+  name: 37mm tear gas grenade
+  description: A single use 37mm grenade that releases a small amount of tear gas on contact.
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
     layers:
-    - state: tail
-    - state: rod
+    - state: base
     - state: tip-teargas
   - type: Projectile # extra damage to the person hit because it is supposed to be exploding while touching them
     damage: # about 27 total damage with the explosion, plus teargas
@@ -87,8 +84,8 @@
     fixtureID: projectile
     maxTriggers: 1
   - type: SmokeOnTrigger # todo once teargas is reworked: replace with the new teargas
-    duration: 5
-    spreadAmount: 4
+    duration: 8
+    spreadAmount: 5
     smokePrototype: TearGasSmokeWhite
     solution:
       reagents:
@@ -108,5 +105,29 @@
     totalIntensity: 0.5
     canCreateVacuum: false
 
+- type: entity
+  parent: BaseBola
+  id: Funky37mmGrenadeBolaProjectile
+  name: disposable tactical bola (37mm Grenade)
+  description: A single use bola made for being shot out of a 37mm grenade launcher
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Throwable/securitybola.rsi
+    state: icon
+  - type: Ensnaring # supposed to knock someone down but be easy to remove
+    freeTime: 1.0 # fast
+    breakoutTime: 2.0 # fast
+    walkSpeed: 0.90 # very little reduction because it knocks down
+    sprintSpeed: 0.90
+    staminaDamage: 0
+    canThrowTrigger: true
+    canMoveBreakout: true
+    maxEnsnares: 1
+  - type: DamageOnLand # should break
+    damage:
+      types:
+        Blunt: 15
+  - type: StunOnCollide
+    knockdownAmount: 0.1 # as low as possible while still tripping you
 
 # DO NOT ADD A FLASHBANG GRENADE UNLESS YOU WANT THE RETURN OF THE STUN META

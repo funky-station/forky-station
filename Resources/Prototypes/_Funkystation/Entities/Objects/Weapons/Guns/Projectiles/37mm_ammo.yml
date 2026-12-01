@@ -39,15 +39,13 @@
 - type: entity
   parent: [ FunkyBase37mmAmmo, BaseSecurityContraband ]
   id: Funky37mmLessLethalAmmo
-  name: rubber 37mm grenade
+  name: 37mm rubber grenade
   description: A rubber 37mm grenade designed to put down any ner do wells.
   components:
   - type: Sprite
     layers:
-    - state: tail
-    - state: rod
-    - state: tip-rounded
-      color: black
+    - state: base
+    - state: tip-rubber
   - type: CartridgeAmmo
     proto: Funky37mmLessLethalProjectile
     deleteOnSpawn: true
@@ -55,13 +53,12 @@
 - type: entity
   parent: [ FunkyBase37mmAmmo, BaseSecurityContraband ]
   id: Funky37mmTeargasAmmo # todo: add a lathe recipe
-  name: teargas grenade
-  description: A single use 37mm grenade that releases a small amount of teargas on contact.
+  name: 37mm tear gas grenade
+  description: A single use 37mm grenade that releases a small amount of tear gas on contact.
   components:
   - type: Sprite #temp
     layers:
-    - state: tail
-    - state: rod
+    - state: base
     - state: tip-teargas
   - type: CartridgeAmmo
     proto: Funky37mmTeargasProjectile
@@ -70,16 +67,31 @@
 - type: entity
   parent: [ BaseItem, BaseSecurityContraband ]
   id: Funky37mmTeargasSpent
-  name: spent teargas grenade
-  description: A used up teargas grenade, its just trash now.
+  name: spent 37mm tear gas grenade
+  description: A used up 37mm tear gas grenade, its just trash now.
   components:
   - type: Sprite
     sprite: _Funkystation/Objects/Weapons/Guns/Projectiles/grenade37mm.rsi #Sprites are not done and are pretty much just the arrow sprites
     drawdepth: Items
     layers:
-    - state: tail
-    - state: rod
-    - state: tip-teargas-used
+    - state: teargas-used
   - type: Tag
     tags:
     - Trash
+
+- type: entity
+  parent: [ FunkyBase37mmAmmo, BaseSecurityContraband ]
+  id: Funky37mmBolaAmmo
+  name: 37mm bola grenade
+  description: A 37mm grenade that launches a bola at high velocity.
+  components:
+  - type: Sprite
+    layers:
+    - state: bola
+      map: [ "enum.AmmoVisualLayers.Base" ]
+    - state: tip-bola
+      map: [ "enum.AmmoVisualLayers.Tip" ]
+  - type: CartridgeAmmo
+    proto: Funky37mmGrenadeBolaProjectile
+  - type: Appearance
+  - type: SpentAmmoVisuals

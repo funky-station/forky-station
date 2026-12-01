@@ -8,23 +8,23 @@
   },
   "states": [
     {
-      "name": "tail"
-    },
-    {
-      "name": "rod"
+      "name": "base"
     },
     {
       "name": "tip-pointed"
     },
     {
-      "name": "tip-rounded"
+      "name": "tip-rubber"
     },
     {
-      "name": "tip-bola"
+      "name": "bola"
     },
-    {
-      "name": "solution1"
-    },
+      {
+        "name": "base-spent"
+      },
+      {
+        "name": "tip-bola"
+      },
     {
       "name": "inhand-left",
       "directions": 4
@@ -37,7 +37,7 @@
           "name": "tip-teargas"
       },
       {
-          "name": "tip-teargas-used"
+          "name": "teargas-used"
       }
   ]
 }

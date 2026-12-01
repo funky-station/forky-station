@@ -59,7 +59,7 @@
     minAngle: 0
     maxAngle: 2
     fireRate: 1
-    projectileSpeed: 35
+    projectileSpeed: 25
     selectedMode: SemiAuto
     availableModes:
     - SemiAuto
