@@ -180,6 +180,10 @@ public sealed class AnnouncementTests : GameTest
         }
     }
 
+    /// <summary>
+    /// Tests that when announcements are set to be exclusively broadcast by PA speakers, they are not audible without a PA speaker,
+    /// and they are audible with a PA speaker.
+    /// </summary>
     [Test, TestOf(typeof(PASystem))]
     public async Task PASystemExclusiveAnnouncementTest()
     {
