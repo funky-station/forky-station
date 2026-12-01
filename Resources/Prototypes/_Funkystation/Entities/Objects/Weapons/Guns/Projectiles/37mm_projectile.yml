@@ -1,11 +1,11 @@
 - type: entity
   abstract: true
   parent: [ BaseItem ] # no Solution Dart because the bolts A. do not embed, and B. yeah no I'm not giving sec the ability to do that
-  id: FunkyBaseCrossbowBoltProjectile
+  id: FunkyBase37mmProjectile
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Weapons/Guns/Projectiles/bolts.rsi #Sprites are not done and are pretty much just the arrow sprites
+    sprite: _Funkystation/Objects/Weapons/Guns/Projectiles/grenade37mm.rsi #Sprites are not done and are pretty much just the arrow sprites
   - type: Item
     size: Small
   - type: Fixtures
@@ -27,10 +27,10 @@
         Piercing: 35
 
 - type: entity
-  parent: [ FunkyBaseCrossbowBoltProjectile, BaseSecurityContraband ]
-  id: FunkyCrossbowBoltLessLethalProjectile
-  name: rubber bolt
-  description: A bolt with a rounder rubber tip. It still hurts though.
+  parent: [ FunkyBase37mmProjectile, BaseSecurityContraband ]
+  id: Funky37mmLessLethalProjectile
+  name: rubber 37mm grenade
+  description: A rubber 37mm grenade designed to put down any ner do wells.
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
@@ -57,16 +57,17 @@
   - type: ScatteringGrenade # TODO: offset the spawn so it doesn't spawn in walls
     triggerKey: trigger
     randomAngle: true
-    fillPrototype: FunkyCrossbowBoltLessLethalAmmo
+    fillPrototype: Funky37mmLessLethalAmmo
     capacity: 1
     randomDistance: true
     randomThrowDistanceMin: 0.5
     randomThrowDistanceMax: 2
+  # todo: add a knockdown if the person doesn't have enough armour on
 # once condition med is added, add a chance to break the person who was hit's ribs or something like that if the damage isn't enough
 
 - type: entity
-  parent: [ FunkyBaseCrossbowBoltProjectile, BaseSecurityContraband ]
-  id: FunkyCrossbowBoltTeargasProjectile
+  parent: [ FunkyBase37mmProjectile, BaseSecurityContraband ]
+  id: Funky37mmTeargasProjectile
   name: teargas bolt
   description: A single use bolt that releases a small amount of teargas on contact.
   categories: [ HideSpawnMenu ]
@@ -85,9 +86,9 @@
   - type: TriggerOnCollide
     fixtureID: projectile
     maxTriggers: 1
-  - type: SmokeOnTrigger
-    duration: 2
-    spreadAmount: 1
+  - type: SmokeOnTrigger # todo once teargas is reworked: replace with the new teargas
+    duration: 5
+    spreadAmount: 4
     smokePrototype: TearGasSmokeWhite
     solution:
       reagents:
@@ -97,7 +98,7 @@
     sound:
       collection: GlassBreak
   - type: SpawnOnTrigger # Doesn't need to be a scattering grenade because the explosion will knock it around
-    proto: FunkyCrossbowBoltTeargasSpent
+    proto: Funky37mmTeargasSpent
     predicted: true
   - type: ExplodeOnTrigger
   - type: Explosive
@@ -108,4 +109,4 @@
     canCreateVacuum: false
 
 
-# DO NOT ADD A FLASHBANG BOLT UNLESS YOU WANT THE RETURN OF THE STUN META
+# DO NOT ADD A FLASHBANG GRENADE UNLESS YOU WANT THE RETURN OF THE STUN META

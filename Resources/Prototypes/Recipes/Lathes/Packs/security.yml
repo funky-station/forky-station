@@ -59,7 +59,7 @@
   - MagazineRifle50Empty # Funky
   - SpeedLoaderMagnum
   - SpeedLoaderMagnumEmpty
-  - FunkyCrossbowBoltLessLethalAmmo # Funky
+  - Funky37mmLessLethalAmmo # Funky
 
 - type: latheRecipePack
   id: SecurityWeaponsStatic

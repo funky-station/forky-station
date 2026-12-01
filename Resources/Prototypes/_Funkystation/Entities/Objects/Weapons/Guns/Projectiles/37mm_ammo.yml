@@ -1,10 +1,10 @@
 - type: entity
   abstract: true
   parent: [ BaseItem ]
-  id: FunkyBaseCrossbowBoltAmmo
+  id: FunkyBase37mmAmmo
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Weapons/Guns/Projectiles/bolts.rsi #Sprites are not done and are pretty much just the arrow sprites
+    sprite: _Funkystation/Objects/Weapons/Guns/Projectiles/grenade37mm.rsi #Sprites are not done and are pretty much just the arrow sprites
     drawdepth: Items
   - type: Item
     size: Small
@@ -37,10 +37,10 @@
         acts: [ "Destruction" ]
 
 - type: entity
-  parent: [ FunkyBaseCrossbowBoltAmmo, BaseSecurityContraband ]
-  id: FunkyCrossbowBoltLessLethalAmmo
-  name: rubber bolt
-  description: A crossbow bolt with a rounder rubber tip. It still hurts though.
+  parent: [ FunkyBase37mmAmmo, BaseSecurityContraband ]
+  id: Funky37mmLessLethalAmmo
+  name: rubber 37mm grenade
+  description: A rubber 37mm grenade designed to put down any ner do wells.
   components:
   - type: Sprite
     layers:
@@ -49,14 +49,14 @@
     - state: tip-rounded
       color: black
   - type: CartridgeAmmo
-    proto: FunkyCrossbowBoltLessLethalProjectile
+    proto: Funky37mmLessLethalProjectile
     deleteOnSpawn: true
 
 - type: entity
-  parent: [ FunkyBaseCrossbowBoltAmmo, BaseSecurityContraband ]
-  id: FunkyCrossbowBoltTeargasAmmo # todo: add a lathe recipe
-  name: teargas bolt
-  description: A single use bolt that releases a small amount of teargas on contact.
+  parent: [ FunkyBase37mmAmmo, BaseSecurityContraband ]
+  id: Funky37mmTeargasAmmo # todo: add a lathe recipe
+  name: teargas grenade
+  description: A single use 37mm grenade that releases a small amount of teargas on contact.
   components:
   - type: Sprite #temp
     layers:
@@ -64,17 +64,17 @@
     - state: rod
     - state: tip-teargas
   - type: CartridgeAmmo
-    proto: FunkyCrossbowBoltTeargasProjectile
+    proto: Funky37mmTeargasProjectile
     deleteOnSpawn: true
 
 - type: entity
   parent: [ BaseItem, BaseSecurityContraband ]
-  id: FunkyCrossbowBoltTeargasSpent
-  name: spent teargas bolt
-  description: A used up teargas bolt, its just trash now.
+  id: Funky37mmTeargasSpent
+  name: spent teargas grenade
+  description: A used up teargas grenade, its just trash now.
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Weapons/Guns/Projectiles/bolts.rsi #Sprites are not done and are pretty much just the arrow sprites
+    sprite: _Funkystation/Objects/Weapons/Guns/Projectiles/grenade37mm.rsi #Sprites are not done and are pretty much just the arrow sprites
     drawdepth: Items
     layers:
     - state: tail

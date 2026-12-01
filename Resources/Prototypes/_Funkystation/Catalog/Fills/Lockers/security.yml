@@ -1,19 +1,19 @@
 # Format is locker, then the table it uses
 - type: entity
   parent: [GunSafeBaseSecure, BaseSecurityContraband]
-  id: FunkyGunSafeCrossbow
-  name: crossbow safe
+  id: FunkyGunSafe37mm
+  name: 37mm grenade launcher safe
   components:
   - type: EntityTableContainerFill
     containers:
       entity_storage: !type:NestedSelector
-        tableId: FunkyFillGunSafeCrossbow
+        tableId: FunkyFillGunSafe37mm
 
 - type: entityTable
-  id: FunkyFillGunSafeCrossbow
+  id: FunkyFillGunSafe37mm
   table: !type:AllSelector
     children:
-    - id: FunkyCrossbowSecurity
+    - id: Funky37mmLauncherSecurity
       amount: 3
-    - id: FunkyCrossbowBoltLessLethalAmmo
-      amount: 12 # four for each crossbow
+    - id: Funky37mmLessLethalAmmo
+      amount: 12 # four for each launcher

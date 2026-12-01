@@ -8,8 +8,8 @@
 
 - type: latheRecipe
   parent: BaseAmmoRecipe
-  id: FunkyCrossbowBoltLessLethalAmmo
-  result: FunkyCrossbowBoltLessLethalAmmo
+  id: Funky37mmLessLethalAmmo
+  result: Funky37mmLessLethalAmmo
   materials:
     Plastic: 100
     Steel: 200
