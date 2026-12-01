@@ -1,31 +1,30 @@
 using System.Linq;
 using Content.Client.UserInterface.Systems.Chat;
+using Content.IntegrationTests.Fixtures;
 using Content.IntegrationTests.Fixtures.Attributes;
-using Content.IntegrationTests.Tests.Interaction;
 using Content.Server._Funkystation.SistrCore;
-using Content.Server.Administration.Managers;
 using Content.Server.Chat.Systems;
 using Content.Server.GameTicking;
 using Content.Server.Power.Components;
-using Content.Server.Station.Systems;
 using Content.Shared._Funkystation.CCVar;
 using Content.Shared.Chat;
-using Content.Shared.Maps;
 using Content.Shared.Power.EntitySystems;
 using Robust.Client.UserInterface;
 using Robust.Shared.Configuration;
+using Robust.Shared.GameObjects;
 using Robust.Shared.Prototypes;
 
 namespace Content.IntegrationTests.Tests._Funkystation.Chat;
 
 [TestFixture]
 [TestOf(typeof(ChatAnnouncement))]
-public sealed class AnnouncementTests : InteractionTest // inherits from interaction test because im too lazy to do player setup myself
+public sealed class AnnouncementTests : GameTest
 {
     public override PoolSettings PoolSettings => new()
     {
         DummyTicker = false,
         InLobby = true,
+        Connected = true,
     };
 
     [SidedDependency(Side.Client)] private IUserInterfaceManager _userInterfaceManager = null!;
@@ -41,8 +40,8 @@ public sealed class AnnouncementTests : InteractionTest // inherits from interac
     // dependencies / constants for SISTR test
     [SidedDependency(Side.Server)] private GameTicker _ticker = null!;
     [SidedDependency(Side.Server)] private SharedPowerReceiverSystem _powerReceiverSystem = null!;
+    [SidedDependency(Side.Server)] private Robust.Server.GameObjects.TransformSystem _xform = null!;
     private static readonly EntProtoId SistrCore = "SistrCore";
-    private static readonly ProtoId<GameMapPrototype> MapProto = "StationTest";
     private const int EventDuration = 1;
     private const string EventStartAnnouncement = "Started";
     private const string EventEndAnnouncement = "Ended";
@@ -58,17 +57,6 @@ public sealed class AnnouncementTests : InteractionTest // inherits from interac
     startAnnouncement: {EventStartAnnouncement}
     endAnnouncement: {EventEndAnnouncement}
   - type: IonStormRule
-
-- type: gameMap
-  id: {MapProto}
-  mapName: {MapProto}
-  mapPath: /Maps/Test/empty.yml
-  minPlayers: 0
-  stations:
-    Station:
-      stationProto: TestStation
-      components:
-        - type: StationEventEligible
 ";
     private const string TestStationEvent = "TestStationEvent";
 
@@ -77,6 +65,12 @@ public sealed class AnnouncementTests : InteractionTest // inherits from interac
         await base.DoSetup();
 
         _playerChatController = _userInterfaceManager.GetUIController<ChatUIController>();
+
+        await Server.WaitPost(() =>
+        {
+            _ticker.ToggleReadyAll(true);
+            _ticker.StartRound(true);
+        });
     }
 
     // HOW THE FUCK DO YOU WRITE THESE FUCKING THINGS???
@@ -115,15 +109,6 @@ public sealed class AnnouncementTests : InteractionTest // inherits from interac
     [Test, TestOf(typeof(SistrCoreSystem))]
     public async Task StationEventAnnouncementSistrTest()
     {
-        await Server.WaitPost(() =>
-        {
-            _ticker.ToggleReadyAll(true);
-            _ticker.StartRound();
-            var stationSystem = Server.System<StationSystem>();
-            var stationProto = ProtoMan.Index(MapProto);
-            stationSystem.InitializeNewStation(stationProto.Stations["Station"], [TestMap!.Grid], gameMap: stationProto);
-        });
-
         // disable PA, make sure SISTR is enabled
         await OverrideCVar(Side.Server, PAEnabledCvar, false);
         await OverrideCVar(Side.Server, SistrRequiredCvar, true);
@@ -146,25 +131,27 @@ public sealed class AnnouncementTests : InteractionTest // inherits from interac
         // make sure the ended announcement is not audible either
         Assert.That(_playerChatController.History, Has.Count.EqualTo(1));
 
-        // spawn SISTR core
-        var core = await Spawn(SistrCore);
+        var coreUid = EntityUid.Invalid;
 
         // make sure that with SISTR, announcement is made
         await Server.WaitAssertion(() =>
         {
-            _powerReceiverSystem.SetNeedsPower(SEntMan.GetEntity(core), false);
+            // spawn SISTR core
+            coreUid = SSpawn(SistrCore);
+            _xform.SetMapCoordinates(coreUid, _xform.GetMapCoordinates(Pair.Player!.AttachedEntity!.Value)); // been trying to get the core on the station without relying on the player's position, cant figure it out :/
 
+            _powerReceiverSystem.SetNeedsPower(coreUid, false);
             Assert.Multiple(() =>
             {
-                Assert.That(TryComp<ApcPowerReceiverComponent>(core, out var comp));
+                Assert.That(SEntMan.TryGetComponent<ApcPowerReceiverComponent>(coreUid, out var comp));
                 Assert.That(!comp!.NeedsPower);
             });
         });
-        await RunTicks(1); // give the power system a tick to update
+        await Pair.RunTicksSync(1); // give the power system a tick to update
 
         await Server.WaitAssertion(() =>
         {
-            Assert.That(_powerReceiverSystem.IsPowered(SEntMan.GetEntity(core)));
+            Assert.That(_powerReceiverSystem.IsPowered(coreUid));
             var rule = _ticker.AddGameRule(TestStationEvent);
             Assert.That(_ticker.StartGameRule(rule));
         });
