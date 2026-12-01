@@ -104,6 +104,12 @@
     {
       "name": "chips"
     },
+      {
+          "name": "chips-yellow"
+      },
+      {
+          "name": "chips-green"
+      },
     {
       "name": "chips-inhand-right",
       "directions": 4
@@ -115,6 +121,12 @@
     {
       "name": "chips-trash"
     },
+      {
+          "name": "chips-green-trash"
+      },
+      {
+          "name": "chips-yellow-trash"
+      },
     {
       "name": "chocolatebar"
     },
@@ -185,6 +197,9 @@
     {
       "name": "cnds"
     },
+      {
+          "name": "chocobuds"
+      },
     {
       "name": "cnds-inhand-right",
       "directions": 4
@@ -193,6 +208,9 @@
       "name": "cnds-inhand-left",
       "directions": 4
     },
+      {
+          "name": "chocobuds-trash"
+      },
     {
       "name": "cnds-trash"
     },
