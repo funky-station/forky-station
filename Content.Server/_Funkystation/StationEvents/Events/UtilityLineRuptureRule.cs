@@ -4,6 +4,7 @@ using Content.Server.Pinpointer;
 using Content.Server.StationEvents.Events;
 using Content.Server._Funkystation.StationEvents.Components;
 using Content.Shared.Atmos;
+using Content.Shared.Chat;
 using Content.Shared.Chemistry.Components;
 using Content.Shared.GameTicking.Components;
 using Robust.Shared.Timing;
@@ -37,14 +38,23 @@ public sealed partial class UtilityLineRuptureRule : StationEventSystem<UtilityL
         component.TargetCoordinates = targetCoords;
         component.RuptureTime = _timing.CurTime + TimeSpan.FromSeconds(10);
 
+        if (!SistrCore.ShouldStationEventBeAnnounced(uid))
+            return;
+
         var mapCoords = _transform.ToMapCoordinates(targetCoords);
         var locationName = FormattedMessage.RemoveMarkupPermissive(_navMap.GetNearestBeaconString(mapCoords));
 
-        {
-            // Announce 10 seconds before it happens (if you weren't paying attention you get round removed bye)
-            var msg = Loc.GetString("utility-line-rupture-announcement", ("location", locationName));
-            _chat.DispatchStationAnnouncement(targetStation.Value, msg, Loc.GetString("utility-line-rupture-sender"), playDefaultSound: true, colorOverride: Color.FromHex("#f9a524"));
-        }
+        // Announce 10 seconds before it happens (if you weren't paying attention you get round removed bye)
+        var msg = Loc.GetString("utility-line-rupture-announcement", ("location", locationName));
+
+        var announcement = new ChatAnnouncement(
+            Message: msg,
+            Source: targetStation,
+            SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId),
+            ShouldPlaySound: true,
+            ColorOverride: Color.FromHex("#f9a524"));
+
+        _chat.DispatchStationAnnouncement(announcement, targetStation);
     }
 
     protected override void ActiveTick(EntityUid uid, UtilityLineRuptureRuleComponent component, GameRuleComponent gameRule, float frameTime)
