@@ -38,22 +38,23 @@ public sealed partial class UtilityLineRuptureRule : StationEventSystem<UtilityL
         component.TargetCoordinates = targetCoords;
         component.RuptureTime = _timing.CurTime + TimeSpan.FromSeconds(10);
 
+        if (!SistrCore.ShouldStationEventBeAnnounced(uid))
+            return;
+
         var mapCoords = _transform.ToMapCoordinates(targetCoords);
         var locationName = FormattedMessage.RemoveMarkupPermissive(_navMap.GetNearestBeaconString(mapCoords));
 
-        {
-            // Announce 10 seconds before it happens (if you weren't paying attention you get round removed bye)
-            var msg = Loc.GetString("utility-line-rupture-announcement", ("location", locationName));
+        // Announce 10 seconds before it happens (if you weren't paying attention you get round removed bye)
+        var msg = Loc.GetString("utility-line-rupture-announcement", ("location", locationName));
 
-            var announcement = new ChatAnnouncement(
-                Message: msg,
-                Source: targetStation,
-                SenderName: Loc.GetString("utility-line-rupture-sender"),
-                ShouldPlaySound: true,
-                ColorOverride: Color.FromHex("#f9a524"));
+        var announcement = new ChatAnnouncement(
+            Message: msg,
+            Source: targetStation,
+            SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId),
+            ShouldPlaySound: true,
+            ColorOverride: Color.FromHex("#f9a524"));
 
-            _chat.DispatchStationAnnouncement(announcement, targetStation);
-        }
+        _chat.DispatchStationAnnouncement(announcement, targetStation);
     }
 
     protected override void ActiveTick(EntityUid uid, UtilityLineRuptureRuleComponent component, GameRuleComponent gameRule, float frameTime)
