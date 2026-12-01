@@ -61,7 +61,7 @@
   description: A light emitting device.
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Misc/Lights/lamp.rsi # Funky
+    sprite: Objects/Misc/Lights/lamp.rsi
     layers:
       - state: lamp
         map: [ "base" ]
@@ -70,7 +70,7 @@
         visible: false
         map: [ "light" ]
   - type: Item
-    sprite: _Funkystation/Objects/Misc/Lights/lamp.rsi # Funky
+    sprite: Objects/Misc/Lights/lamp.rsi
   - type: HolidayVisuals
     holidays:
       festive:
@@ -104,7 +104,7 @@
   description: A light emitting device that would look great on a desk.
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Misc/Lights/lampgreen.rsi # Funky
+    sprite: Objects/Misc/Lights/lampgreen.rsi
     layers:
       - state: lampgreen
         map: [ "base" ]
@@ -113,7 +113,7 @@
         visible: false
         map: [ "light" ]
   - type: Item
-    sprite: _Funkystation/Objects/Misc/Lights/lampgreen.rsi # Funky
+    sprite: bjects/Misc/Lights/lampgreen.rsi
   - type: HolidayVisuals
     holidays:
       festive:
@@ -137,7 +137,7 @@
   description: Ultra-bright lamp for the bad cop.
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Misc/Lights/lampint.rsi # Funky
+    sprite: Objects/Misc/Lights/lampint.rsi
     layers:
       - state: lamp-int
         map: [ "enum.FlashVisualLayers.BaseLayer" ]
@@ -149,7 +149,7 @@
         map: [ "enum.FlashVisualLayers.LightLayer" ]
         visible: false
   - type: Item
-    sprite: _Funkystation/Objects/Misc/Lights/lampint.rsi # Funky
+    sprite: Objects/Misc/Lights/lampint.rsi
   - type: StaticPrice
     price: 2500
   - type: PointLight
@@ -196,7 +196,7 @@
   - type: Item
     size: Normal
   - type: Sprite
-    sprite: _Funkystation/Objects/Misc/Lights/lights.rsi # Funky
+    sprite: Objects/Misc/Lights/lights.rsi
     layers:
       - state: floodlight
         map: [ "base" ]
@@ -219,7 +219,6 @@
     enabled: false
     radius: 8
     energy: 5
-    color: '#ffe0b7' # Funky
   - type: ItemSlots
     slots:
       cell_slot:
@@ -259,10 +258,10 @@
   components:
   - type: Item
     size: Normal
-    sprite: _Funkystation/Objects/Misc/Lights/lights.rsi # Funky
+    sprite: Objects/Misc/Lights/lights.rsi
     heldPrefix: floodlight-broken
   - type: Sprite
-    sprite: _Funkystation/Objects/Misc/Lights/lights.rsi # Funky
+    sprite: Objects/Misc/Lights/lights.rsi
     state: floodlight-broken
   - type: Anchorable
   - type: Damageable
