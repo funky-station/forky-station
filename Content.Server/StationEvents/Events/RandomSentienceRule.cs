@@ -78,7 +78,7 @@ public sealed partial class RandomSentienceRule : StationEventSystem<RandomSenti
         // funky start
         if (_cfg.GetCVar(SistrCVars.SistrRequired))
         {
-            var isSistr = Comp<StationEventComponent>(uid).StartAnnouncementSender == "chat-manager-sender-sistr";
+            var isSistr = Comp<StationEventComponent>(uid).StartAnnouncementSender == _Funkystation.SistrCore.SistrCoreSystem.SistrLocId;
             if (isSistr && !SistrCore.StationHasFunctionalCore(station.Value)) // funky, no working sis/tr core on the station means no announcement
                 return;
         }

@@ -214,7 +214,7 @@ public sealed partial class EmergencyShuttleSystem
             // funky, sis/tr
             _chatSystem.DispatchGlobalAnnouncement(new ChatAnnouncement( // funky - announcement refactor
                 Message: Loc.GetString("emergency-shuttle-left", ("transitTime", $"{TransitTime:0}")),
-                SenderName: Loc.GetString("chat-manager-sender-sistr"),
+                SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId),
                 ColorOverride: Color.FromHex("#f9a524")));
 
             Timer.Spawn((int)(TransitTime * 1000) + _bufferTime.Milliseconds, () => _roundEnd.EndRound(), _roundEndCancelToken?.Token ?? default);
@@ -256,7 +256,7 @@ public sealed partial class EmergencyShuttleSystem
         // funky - sis/tr, not centcom
         _chatSystem.DispatchGlobalAnnouncement(new ChatAnnouncement( // funky - announcement refactor
             Message: Loc.GetString("emergency-shuttle-console-auth-revoked", ("remaining", component.AuthorizationsRequired)),
-            SenderName: Loc.GetString("chat-manager-sender-sistr"),
+            SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId),
             ColorOverride: Color.FromHex("#f9a524"))); // funky
         component.AuthorizedEntities.Clear();
         UpdateAllEmergencyConsoles();
@@ -280,7 +280,7 @@ public sealed partial class EmergencyShuttleSystem
         // funky, sis/tr
         _chatSystem.DispatchGlobalAnnouncement(new ChatAnnouncement( // funky - announcement refactor
             Message: Loc.GetString("emergency-shuttle-console-auth-revoked", ("remaining", remaining)),
-            SenderName: Loc.GetString("chat-manager-sender-sistr"),
+            SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId),
             ColorOverride: Color.FromHex("#f9a524")));
         CheckForLaunch(component);
         UpdateAllEmergencyConsoles();
@@ -313,7 +313,7 @@ public sealed partial class EmergencyShuttleSystem
             // funky, sis/tr
             _chatSystem.DispatchGlobalAnnouncement(new ChatAnnouncement( // funky - announcement refactor
                 Message: Loc.GetString("emergency-shuttle-console-auth-left", ("remaining", remaining)),
-                SenderName: Loc.GetString("chat-manager-sender-sistr"),
+                SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId),
                 ShouldPlaySound: paExclusive,
                 AltAnnouncementSound: sound,
                 ColorOverride: DangerColor));
@@ -424,7 +424,7 @@ public sealed partial class EmergencyShuttleSystem
         // funky, sis/tr
         _chatSystem.DispatchGlobalAnnouncement(new ChatAnnouncement( // funky - announcement refactor
             Message: Loc.GetString("emergency-shuttle-launch-time", ("consoleAccumulator", $"{_consoleAccumulator:0}")),
-            SenderName: Loc.GetString("chat-manager-sender-sistr"), // funky
+            SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId), // funky
             ShouldPlaySound: paExclusive,
             AltAnnouncementSound: sound, // funky
             ColorOverride: DangerColor));

@@ -348,7 +348,7 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
             _chatSystem.DispatchStationAnnouncement(new ChatAnnouncement(
                 Message: Loc.GetString(stationShuttleComp.FailureAnnouncement),
                 Source: result.Station,
-                SenderName: Loc.GetString("chat-manager-sender-sistr"),
+                SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId),
                 ShouldPlaySound: paExclusive,
                 AltAnnouncementSound: sound,
                 ColorOverride: Color.FromHex("#f9a524")),
@@ -401,7 +401,7 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
                 ("location", location),
                 ("extended", extendedText)),
             Source: result.Station,
-            SenderName: Loc.GetString("chat-manager-sender-sistr"), // funky
+            SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId), // funky
             ShouldPlaySound: paExclusive, // funky
             AltAnnouncementSound: audio, // funky
             ColorOverride: Color.FromHex("#f9a524")),

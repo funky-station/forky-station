@@ -129,7 +129,7 @@ namespace Content.Server.PowerSink
             var announcement = new ChatAnnouncement(
                 Message: Loc.GetString("powersink-imminent-explosion-announcement"),
                 Source: station.Value,
-                SenderName: Loc.GetString("chat-manager-sender-sistr"),
+                SenderName: Loc.GetString(_Funkystation.SistrCore.SistrCoreSystem.SistrLocId),
                 ColorOverride: Color.FromHex("#f9a524"));
 
             _chat.DispatchStationAnnouncement(announcement, station);

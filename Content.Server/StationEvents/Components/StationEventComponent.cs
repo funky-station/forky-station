@@ -33,11 +33,11 @@ public sealed partial class StationEventComponent : Component
 
     // funky. loc id for who's speaking. override per-event in yaml if some event shouldn't be sis/tr
     [DataField]
-    public string StartAnnouncementSender = "chat-manager-sender-sistr";
+    public LocId StartAnnouncementSender = _Funkystation.SistrCore.SistrCoreSystem.SistrLocId;
 
     // funky
     [DataField]
-    public string EndAnnouncementSender = "chat-manager-sender-sistr";
+    public LocId EndAnnouncementSender = _Funkystation.SistrCore.SistrCoreSystem.SistrLocId;
 
     [DataField]
     public ProtoId<AnnouncementSoundPrototype>? StartAudio; // Macrocosm edit - announcement sound prototypes
