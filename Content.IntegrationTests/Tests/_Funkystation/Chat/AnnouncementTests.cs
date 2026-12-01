@@ -28,6 +28,7 @@ public sealed class AnnouncementTests : GameTest
         DummyTicker = false,
         InLobby = true,
         Connected = true,
+        Dirty = true,
     };
 
     [SidedDependency(Side.Client)] private IUserInterfaceManager _userInterfaceManager = null!;
@@ -50,6 +51,7 @@ public sealed class AnnouncementTests : GameTest
     private const string EventStartAnnouncement = "Started";
     private const string EventEndAnnouncement = "Ended";
 
+    // dependencies / constants for PA test
     private static readonly EntProtoId PASpeaker = "PASpeaker";
 
     [TestPrototypes]
@@ -95,18 +97,17 @@ public sealed class AnnouncementTests : GameTest
 
         await Client.WaitPost(() => _playerChatController.History.Clear());
 
-        await Server.WaitPost(() =>
-        {
-            _chatSystem.DispatchGlobalAnnouncement(announcement);
-        });
+        await Server.WaitPost(() => _chatSystem.DispatchGlobalAnnouncement(announcement));
 
         await Pair.RunUntilSynced();
 
         // make sure there is only one message in the player's chat and it is the announcement
-        Assert.That(_playerChatController.History, Has.Count.EqualTo(1));
-        Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(AnnouncementText));
+        using (Assert.EnterMultipleScope())
+        {
+            Assert.That(_playerChatController.History, Has.Count.EqualTo(1), "After making the global announcement, there is not exactly one message in the player's chat.");
+            Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(AnnouncementText), $"After making the global announcement, the last message in the player's chat is not equal to '{AnnouncementText}'.");
+        }
     }
-
 
     /// <summary>
     /// Tests that when the SISTR core is required, station event announcements are not made when it is not present,
@@ -124,18 +125,21 @@ public sealed class AnnouncementTests : GameTest
         await Server.WaitAssertion(() =>
         {
             var rule = _ticker.AddGameRule(TestStationEvent);
-            Assert.That(_ticker.StartGameRule(rule));
+            Assert.That(_ticker.StartGameRule(rule), "The test game rule failed to start.");
         });
 
         await Pair.RunUntilSynced();
 
-        // make sure that without SISTR, the announcement is not made
-        Assert.That(_playerChatController.History, Has.Count.EqualTo(1)); // an admin alert still pops up so this is 1
+        using (Assert.EnterMultipleScope())
+        {
+            // make sure that without SISTR, the announcement is not made
+            Assert.That(_playerChatController.History, Has.Count.EqualTo(1), "When the SISTR core was not present, there was an unexpected number of messages in the player's chat after STARTING the test game rule."); // an admin alert still pops up so this is 1
 
-        await Pair.RunSeconds(EventDuration + 1); // wait for event to end
+            await Pair.RunSeconds(EventDuration + 1); // wait for event to end
 
-        // make sure the ended announcement is not audible either
-        Assert.That(_playerChatController.History, Has.Count.EqualTo(1));
+            // make sure the ended announcement is not audible either
+            Assert.That(_playerChatController.History, Has.Count.EqualTo(1), "When the SISTR core was not present, there was an unexpected number of messages in the player's chat after ENDING the test game rule.");
+        }
 
         var coreUid = EntityUid.Invalid;
 
@@ -147,30 +151,33 @@ public sealed class AnnouncementTests : GameTest
             _xform.SetMapCoordinates(coreUid, _xform.GetMapCoordinates(Pair.Player!.AttachedEntity!.Value)); // been trying to get the core on the station without relying on the player's position, cant figure it out :/
 
             _powerReceiverSystem.SetNeedsPower(coreUid, false);
-            Assert.Multiple(() =>
+            using (Assert.EnterMultipleScope())
             {
-                Assert.That(SEntMan.TryGetComponent<ApcPowerReceiverComponent>(coreUid, out var comp));
+                Assert.That(SEntMan.TryGetComponent<ApcPowerReceiverComponent>(coreUid, out var comp), $"SISTR core lacks a {nameof(ApcPowerReceiverComponent)}.");
                 Assert.That(!comp!.NeedsPower);
-            });
+            }
         });
         await Pair.RunTicksSync(1); // give the power system a tick to update
 
         await Server.WaitAssertion(() =>
         {
-            Assert.That(_powerReceiverSystem.IsPowered(coreUid));
+            Assert.That(_powerReceiverSystem.IsPowered(coreUid), "SISTR core didn't become powered after disabling its power receiver's power requirement.");
             var rule = _ticker.AddGameRule(TestStationEvent);
-            Assert.That(_ticker.StartGameRule(rule));
+            Assert.That(_ticker.StartGameRule(rule), "The test game rule failed to start.");
         });
 
         await Pair.RunUntilSynced();
 
-        Assert.That(_playerChatController.History, Has.Count.EqualTo(3));
-        Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(EventStartAnnouncement));
+        using (Assert.EnterMultipleScope())
+        {
+            Assert.That(_playerChatController.History, Has.Count.EqualTo(3), "When the SISTR core WAS present, there was an unexpected number of messages in the player's chat after STARTING the test game rule.");
+            Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(EventStartAnnouncement), $"When the SISTR core WAS present, after starting the test game rule, the last message in the player's chat did not match '{EventStartAnnouncement}'.");
 
-        await Pair.RunSeconds(EventDuration + 1); // wait for event to end
+            await Pair.RunSeconds(EventDuration + 1); // wait for event to end
 
-        Assert.That(_playerChatController.History, Has.Count.EqualTo(4));
-        Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(EventEndAnnouncement));
+            Assert.That(_playerChatController.History, Has.Count.EqualTo(4), "When the SISTR core WAS present, there was an unexpected number of messages in the player's chat after ENDING the test game rule.");
+            Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(EventEndAnnouncement), $"When the SISTR core WAS present, after ending the test game rule, the last message in the player's chat did not match '{EventEndAnnouncement}'.");
+        }
     }
 
     [Test, TestOf(typeof(PASystem))]
@@ -194,7 +201,7 @@ public sealed class AnnouncementTests : GameTest
 
         await Pair.RunUntilSynced();
 
-        Assert.That(_playerChatController.History, Has.Count.EqualTo(0));
+        Assert.That(_playerChatController.History, Has.Count.EqualTo(0), "After trying to make an announcement without a PA speaker, there were messages in the player's chat when there shouldn't be.");
 
         var speakerUid = EntityUid.Invalid;
 
@@ -208,7 +215,7 @@ public sealed class AnnouncementTests : GameTest
             _powerReceiverSystem.SetNeedsPower(speakerUid, false);
             using (Assert.EnterMultipleScope())
             {
-                Assert.That(SEntMan.TryGetComponent<ApcPowerReceiverComponent>(speakerUid, out var comp));
+                Assert.That(SEntMan.TryGetComponent<ApcPowerReceiverComponent>(speakerUid, out var comp), $"PA speaker lacks a {nameof(ApcPowerReceiverComponent)}.");
                 Assert.That(!comp!.NeedsPower);
             }
         });
@@ -218,9 +225,9 @@ public sealed class AnnouncementTests : GameTest
         {
             using (Assert.EnterMultipleScope())
             {
-                Assert.That(_powerReceiverSystem.IsPowered(speakerUid));
+                Assert.That(_powerReceiverSystem.IsPowered(speakerUid), "PA speaker didn't become powered after disabling its power receiver's power requirement.");
                 Assert.That(SEntMan.TryGetComponent<PAAnnouncerComponent>(speakerUid, out var comp));
-                Assert.That(comp!.Enabled);
+                Assert.That(comp!.Enabled, "PA speaker's announcer component didn't become enabled.");
             }
             _chatSystem.DispatchStationAnnouncement(announcement, stationUid);
         });
@@ -229,8 +236,8 @@ public sealed class AnnouncementTests : GameTest
 
         using (Assert.EnterMultipleScope())
         {
-            Assert.That(_playerChatController.History, Has.Count.EqualTo(1));
-            Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(AnnouncementText));
+            Assert.That(_playerChatController.History, Has.Count.EqualTo(1), "After trying to make an announcement with a PA speaker present, there were an unexpected amount of messages in the player's chat.");
+            Assert.That(_playerChatController.History.Last().Msg.Message, Is.EqualTo(AnnouncementText), $"After trying to make an announcement with a PA speaker present, the last message in the player's chat was not equal to '{AnnouncementText}'.");
         }
     }
 }
