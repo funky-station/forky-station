@@ -6,11 +6,11 @@
 # Jamjar
 - type: loadout
   id: GlassesJamjar
-  effects: !Clear
+  effects: !Remove
   groupBy: "glasses"
 
 # Jensen
 - type: loadout
   id: GlassesJensen
-  effects: !Clear
+  effects: !Remove
   groupBy: "glasses"
