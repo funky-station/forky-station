@@ -1,0 +1,19 @@
+# Format is locker, then the table it uses
+- type: entity
+  parent: [GunSafeBaseSecure, BaseSecurityContraband]
+  id: FunkyGunSafe37mm
+  name: 37mm grenade launcher safe
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:NestedSelector
+        tableId: FunkyFillGunSafe37mm
+
+- type: entityTable
+  id: FunkyFillGunSafe37mm
+  table: !type:AllSelector
+    children:
+    - id: Funky37mmLauncherSecurity
+      amount: 3
+    - id: Funky37mmLessLethalAmmo
+      amount: 12 # four for each launcher

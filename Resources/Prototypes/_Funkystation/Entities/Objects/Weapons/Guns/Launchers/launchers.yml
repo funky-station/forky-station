@@ -31,3 +31,57 @@
   - type: GunRequiresWield
   - type: StaticPrice
     price: 10000
+
+- type: entity
+  parent: BaseItem
+  id: Funky37mmLauncherSecurity # 37 mm to justify it not being able to be used with clake rounds and similar
+  name: AEGIS 37mm grenade launcher
+  description: "The AEGIS nonlethal 37mm! For when you want to put down riots without people being hurt! (disclaimer: this launcher was shown to be nonlethal in a controlled testing environment, use outside of which is not covered by this claim, AEGIS does not accept any responsibility for any injuries this weapon causes)"
+  components:
+  - type: Appearance
+  - type: Sprite
+    sprite: _Funkystation/Objects/Weapons/Guns/Launchers/agies37mm.rsi
+    layers:
+    - state: icon
+      map: ["enum.BreechVisuals.Open"]
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - Back
+  - type: Item
+    size: Large
+  - type: Wieldable
+  - type: UseDelayOnShoot
+  - type: UseDelay
+    delay: 4
+  - type: GunRequiresWield
+  - type: Gun
+    minAngle: 0
+    maxAngle: 2
+    fireRate: 1
+    projectileSpeed: 25
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/grenade_launcher.ogg
+    soundEmpty: null
+  - type: BallisticAmmoProvider # todo: change the sound when a grenade is added
+    capacity: 1
+    proto: Funky37mmLessLethalAmmo
+    whitelist:
+      tags:
+      - Grenade37mm
+  - type: BreechLoaded
+    ToggleDelay: 3
+    openSound: # temporary sound
+      path: "/Audio/Items/bow_pull.ogg"
+    closeSound:
+      path: "/Audio/Weapons/Guns/Misc/arrow_nock.ogg"
+  - type: GenericVisualizer
+    visuals:
+      enum.BreechVisuals.Open:
+        enum.BreechVisuals.Open:
+          True: { state: breach-open }
+          False: { state: icon }
+
