@@ -71,7 +71,7 @@
     proto: null
     whitelist:
       tags:
-      - CrossbowBolt
+      - Grenade37mm
   - type: BreechLoaded
     ToggleDelay: 3
     openSound: # temporary sound

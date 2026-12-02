@@ -22,7 +22,7 @@
     muzzleFlash: null
   - type: Tag
     tags:
-    - CrossbowBolt
+    - Grenade37mm
   - type: Damageable
   - type: Destructible
     thresholds:

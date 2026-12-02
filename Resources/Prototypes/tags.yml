@@ -409,11 +409,6 @@
 - type: Tag
   id: Creamsicle # Blacklist on BountyFruit
 
-# begin Funky
-- type: Tag
-  id: CrossbowBolt #Storage Whitelist: Quiver, used as ammo for crossbows
-# end Funky
-
 - type: Tag
   id: Crowbar # Storage whitelist: BaseClothingBeltEngineering, ClothingBeltChiefEngineer. ItemMapper: BaseClothingBeltEngineering, ClothingBeltChiefEngineer
 
@@ -671,6 +666,11 @@
 
 - type: Tag
   id: GrenadeFlashBang # Storage whitelist: ClusterBang
+
+# begin Funky
+- type: Tag # Exists so sec cannot use clake rounds
+  id: Grenade37mm #Ammo: 37mm Grenade launcher
+# end Funky
 
 - type: Tag
   id: GuideEmbeded # Applied by GuideEntityEmbed and used by GuidebookSystem. This tag hides the guidebook link when examining an entity inside a guide book.
