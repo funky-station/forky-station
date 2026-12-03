@@ -1,6 +1,6 @@
 supermatter-console-ui-title = Supermatter monitor
 supermatter-console-linked = Monitoring active supermatter on this grid.
-supermatter-console-no-crystal = No active supermatter detected on this grid.
+supermatter-console-no-crystal = This monitor is not connected to any supermatter.
 supermatter-console-integrity = Integrity: { $percent }% ({ $current } / { $max })
 supermatter-console-internal-energy = Internal energy: { $mev } MeV
 supermatter-console-absorbed-moles = Absorbed moles (last tick): { $moles }
@@ -10,3 +10,5 @@ supermatter-console-delam-type-Tesla = Tesla
 supermatter-console-delam-type-Explosion = Explosive
 supermatter-console-delam-type-Cascade = Resonance cascade
 supermatter-console-delamming-countdown = WARNING: Delamination in progress — { $seconds } s remaining.
+supermatter-console-ui-detach = Detach
+supermatter-console-ui-search = Search

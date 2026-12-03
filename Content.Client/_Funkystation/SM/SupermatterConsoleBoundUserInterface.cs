@@ -1,4 +1,5 @@
 using Content.Shared._Funkystation.SM;
+using Content.Shared._Funkystation.SM.Components;
 using JetBrains.Annotations;
 using Robust.Client.UserInterface;
 
@@ -22,6 +23,7 @@ public sealed class SupermatterConsoleBoundUserInterface : BoundUserInterface
 
         if (State is SupermatterConsoleBoundUserInterfaceState s)
             _window.UpdateState(s);
+        _window.SearchDetachButtonPressed += OnSearchDetachButtonPressed;
     }
 
     protected override void UpdateState(BoundUserInterfaceState state)
@@ -37,5 +39,12 @@ public sealed class SupermatterConsoleBoundUserInterface : BoundUserInterface
         base.Dispose(disposing);
         if (disposing)
             _window?.Dispose();
+    }
+
+    private void OnSearchDetachButtonPressed()
+    {
+        if (_window is null) return;
+
+        SendPredictedMessage(new ConsoleSearchDetachMessage());
     }
 }

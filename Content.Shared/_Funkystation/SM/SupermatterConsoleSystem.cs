@@ -20,6 +20,7 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
         SubscribeLocalEvent<SupermatterConsoleComponent, BeforeActivatableUIOpenEvent>(OnBeforeUiOpen);
         SubscribeLocalEvent<SupermatterConsoleComponent, MapInitEvent>(OnMapInit);
         SubscribeLocalEvent<SupermatterConsoleComponent, AnchorStateChangedEvent>(OnAnchorChanged);
+        SubscribeLocalEvent<SupermatterConsoleComponent, ConsoleSearchDetachMessage>(OnSearchDetachMessage);
 
     }
 
@@ -46,25 +47,23 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
         UpdateBuiState(uid);
     }
 
-    private void OnMapInit(EntityUid uid, SupermatterConsoleComponent _, MapInitEvent args)
+    private void OnMapInit(EntityUid uid, SupermatterConsoleComponent comp, MapInitEvent args)
     {
-        TryAssignNearestSupermatter(uid);
+        TryAssignNearestSupermatter(uid, comp);
     }
 
-    private void OnAnchorChanged(EntityUid uid, SupermatterConsoleComponent _, AnchorStateChangedEvent args)
+    private void OnAnchorChanged(EntityUid uid, SupermatterConsoleComponent comp, AnchorStateChangedEvent args)
     {
         if (args.Anchored)
             return;
-        DetachSupermatter(uid);
+        DetachSupermatter(uid, comp);
     }
 
     /// <summary>
     ///
     /// </summary>
-    private bool TryAssignNearestSupermatter(EntityUid consoleUid)
+    private bool TryAssignNearestSupermatter(EntityUid consoleUid, SupermatterConsoleComponent consoleComp)
     {
-        if (!TryComp<SupermatterConsoleComponent>(consoleUid, out var console))
-            return false;
 
         var consoleXform = Transform(consoleUid);
 
@@ -104,22 +103,20 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
         if (bestSm is not { } target)
             return false;
 
-        console.MonitoredSupermatter = target;
+        consoleComp.MonitoredSupermatter = target;
 
         if (TryComp<SharedSupermatterComponent>(target, out var targetSm))
             targetSm.MonitoringConsole = consoleUid;
 
-        Dirty(consoleUid, console);
+        Dirty(consoleUid, consoleComp);
 
         return true;
     }
 
-    private void DetachSupermatter(EntityUid consoleUid)
+    private void DetachSupermatter(EntityUid consoleUid, SupermatterConsoleComponent consoleComp)
     {
-        if (!TryComp<SupermatterConsoleComponent>(consoleUid, out var console))
-            return;
 
-        if (console.MonitoredSupermatter is not { } smUid)
+        if (consoleComp.MonitoredSupermatter is not { } smUid)
             return;
 
         if (TryComp<SharedSupermatterComponent>(smUid, out var sm))
@@ -128,9 +125,19 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
                 sm.MonitoringConsole = null;
         }
 
-        console.MonitoredSupermatter = null;
+        consoleComp.MonitoredSupermatter = null;
 
-        Dirty(consoleUid, console);
+        Dirty(consoleUid, consoleComp);
+    }
+
+    private void OnSearchDetachMessage(EntityUid uid, SupermatterConsoleComponent component, ConsoleSearchDetachMessage args)
+    {
+        if (component.MonitoredSupermatter is not { } smUid)
+            TryAssignNearestSupermatter(uid, component);
+        else
+        {
+            DetachSupermatter(uid, component);
+        }
     }
 
     private void SetDisconnectedState(EntityUid consoleUid)

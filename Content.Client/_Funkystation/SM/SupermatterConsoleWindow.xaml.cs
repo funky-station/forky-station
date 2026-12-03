@@ -8,9 +8,12 @@ namespace Content.Client._Funkystation.SM;
 [GenerateTypedNameReferences]
 public sealed partial class SupermatterConsoleWindow : FancyWindow
 {
+
+    public event Action? SearchDetachButtonPressed;
     public SupermatterConsoleWindow()
     {
         RobustXamlLoader.Load(this);
+        searchDetach.OnPressed += _ => SearchDetachButtonPressed?.Invoke();
     }
 
     public void UpdateState(SupermatterConsoleBoundUserInterfaceState state)
@@ -52,4 +55,6 @@ public sealed partial class SupermatterConsoleWindow : FancyWindow
             DelamLabel.Visible = false;
         }
     }
+
+
 }

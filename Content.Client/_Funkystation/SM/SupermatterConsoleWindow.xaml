@@ -9,5 +9,10 @@
         <RichTextLabel Name="AbsorbedLabel"/>
         <RichTextLabel Name="PredictedDelamLabel"/>
         <RichTextLabel Name="DelamLabel"/>
+        <GridContainer Name="Connection" Columns="3" Margin="2 2 2 2">
+            <PanelContainer/>
+            <Button Name="searchDetach" Text="{Loc supermatter-console-ui-detach}">
+            </Button>
+        </GridContainer>
     </BoxContainer>
 </controls:FancyWindow>

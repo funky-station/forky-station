@@ -284,7 +284,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         UpdateItemPull(uid, sm);
 
         ReleaseGas(uid, sm, args);
-
+        Dirty(uid, sm);
         sm.DelamBeganThisAtmos = false;
     }
 
