@@ -18,6 +18,9 @@ public sealed partial class SupermatterConsoleWindow : FancyWindow
 
     public void UpdateState(SupermatterConsoleBoundUserInterfaceState state)
     {
+        searchDetach.Text = state.Attached
+            ? Loc.GetString("supermatter-console-ui-detach")
+            : Loc.GetString("supermatter-console-ui-search");
         if (!state.HasActiveCrystal)
         {
             StatusLabel.SetMessage(Loc.GetString("supermatter-console-no-crystal"));

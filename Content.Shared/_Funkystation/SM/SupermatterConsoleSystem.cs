@@ -1,4 +1,5 @@
 using Content.Shared._Funkystation.SM.Components;
+using Content.Shared.Popups;
 using Content.Shared.UserInterface;
 using Robust.Shared.Network;
 
@@ -11,6 +12,7 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
 {
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
     [Dependency] private INetManager _netManager = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
 
     private float _updateAccumulator;
 
@@ -132,8 +134,18 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
 
     private void OnSearchDetachMessage(EntityUid uid, SupermatterConsoleComponent component, ConsoleSearchDetachMessage args)
     {
-        if (component.MonitoredSupermatter is not { } smUid)
-            TryAssignNearestSupermatter(uid, component);
+        if (component.MonitoredSupermatter is null)
+        {
+            if (!TryAssignNearestSupermatter(uid, component))
+            {
+                _popup.PopupCursor(
+                    Loc.GetString("supermatter-console-no-crystal-found"),
+                    args.Actor,
+                    PopupType.SmallCaution);
+
+                return;
+            }
+        }
         else
         {
             DetachSupermatter(uid, component);
@@ -145,6 +157,7 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
         _ui.SetUiState(consoleUid,
             SupermatterConsoleUiKey.Key,
             new SupermatterConsoleBoundUserInterfaceState(
+                false,
                 false,
                 default,
                 0,
@@ -178,6 +191,7 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
         _ui.SetUiState(consoleUid,
             SupermatterConsoleUiKey.Key,
             new SupermatterConsoleBoundUserInterfaceState(
+                true,
                 true,
                 net,
                 sm.IntegrityPercent,
