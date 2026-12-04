@@ -2,6 +2,7 @@
   id: Cargo
   name: funky-department-Logistics
   description: funky-department-Logistics-description
+  color: "#c18f7e"
   roles:
   - !Remove SalvageSpecialist
   - !Index:1 Botanist # Between Quartermaster and Cargo Technician
@@ -13,6 +14,7 @@
 # TODO: Fix this
 - type: department
   id: Civilian
+  color: "#807b7a"
   roles: !Clear # Almost everything here would be a change so might as well...
   - Passenger
   - Lawyer
@@ -23,6 +25,7 @@
 
 - type: department
   id: Command
+  color: "#245699"
   roles:
   - !Remove HeadOfPersonnel
   - !Remove HeadOfSecurity
@@ -34,11 +37,17 @@
 
 - type: department
   id: Engineering
+  color: "#d97c57"
   roles:
   - !Remove AtmosphericTechnician
 
 - type: department
+  id: Medical
+  color: "#4adea5"
+
+- type: department
   id: Security
+  color: "#c52d55"
   roles: !Clear # Security is the only department with a clear hierarchy, so jobs get grouped alphabetically into their strata
   - FunkyCommandant
   - Detective
@@ -51,6 +60,7 @@
 - type: department
   id: Service
   description: funky-department-Service-description
+  color: "#90ae51"
   roles:
   - !Remove Botanist
   - !Remove HeadOfPersonnel
@@ -61,6 +71,7 @@
 
 - type: department
   id: Silicon
+  color: "#78d6d4"
   roles:
   - !Remove StationAi
 
