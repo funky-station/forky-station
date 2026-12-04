@@ -9,7 +9,7 @@
   access:
   - !Remove Service
   - Cargo
-  extendedAccess: !Clear
+  extendedAccess: !Remove
   special:
   - !type:GiveItemOnHolidaySpecial
     holiday: FourTwenty
