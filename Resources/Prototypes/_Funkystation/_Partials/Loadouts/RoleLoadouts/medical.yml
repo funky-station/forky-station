@@ -5,7 +5,7 @@
   groups: !Clear
   - GroupTankHarness
   - ChiefMedicalOfficerHead
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - MedicalMask
   - ChiefMedicalOfficerJumpsuit
   - ChiefMedicalOfficerOuterClothing
@@ -22,7 +22,7 @@
   groups: !Clear
   - GroupTankHarness
   - MedicalDoctorHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - MedicalMask
   - MedicalDoctorJumpsuit
   - MedicalDoctorOuterClothing
@@ -38,7 +38,7 @@
   id: JobMedicalIntern
   groups: !Clear
   - GroupTankHarness
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - MedicalInternJumpsuit
   - FunkyPager
   - AssistiveItems
@@ -51,7 +51,7 @@
   id: JobChemist
   groups: !Clear
   - GroupTankHarness
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - MedicalMask
   - ChemistJumpsuit
   - ChemistOuterClothing
@@ -69,7 +69,7 @@
   groups: !Clear
   - GroupTankHarness
   - ParamedicHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - MedicalMask
   - ParamedicJumpsuit
   - ParamedicOuterClothing

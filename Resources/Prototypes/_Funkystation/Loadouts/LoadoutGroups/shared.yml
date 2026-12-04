@@ -1,7 +1,8 @@
 ﻿# Eyewear
 
+# Use this for "blue collar" and/or low-wage jobs (e.g. Logistics, Service)
 - type: loadoutGroup
-  id: FunkyEyewearDefault
+  id: FunkyEyewearDefaultLowerClass
   name: funky-loadout-group-eyewear
   minLimit: 0
   loadouts:
@@ -10,8 +11,21 @@
   - FunkySunglassesCheap
   - GlassesJensen
 
+# Use this for most "white collar" jobs (e.g. Medical, Science)
 - type: loadoutGroup
-  id: FunkyEyewearDefaultRich
+  id: FunkyEyewearDefaultMiddleClass
+  name: funky-loadout-group-eyewear
+  minLimit: 0
+  loadouts:
+  - Glasses
+  - GlassesJamjar
+  - FunkySunglassesCheap
+  - FunkySunglasses
+  - GlassesJensen
+
+# Use this for Command, Security, and IA
+- type: loadoutGroup
+  id: FunkyEyewearDefaultUpperClass
   name: funky-loadout-group-eyewear
   minLimit: 0
   loadouts:

@@ -3,7 +3,7 @@
   groups:
   - GroupTankHarness
   - FunkyXOHead
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - FunkyXONeck # TODO: Kill this with hammers
   - FunkyXOJumpsuit
   - FunkyXOOuterClothing
@@ -18,7 +18,7 @@
   id: JobFunkyMagistrate # Should be FunkyJobMagistrate but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
   - GroupTankHarness
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - LawyerJumpsuit
   - FunkyPager
   - Survival
@@ -31,7 +31,7 @@
   id: JobFunkyInternalAffairsAgent # Should be FunkyJobInternalAffairsAgent but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
   - GroupTankHarness
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - LawyerNeck
   - LawyerJumpsuit
   - FunkyPager

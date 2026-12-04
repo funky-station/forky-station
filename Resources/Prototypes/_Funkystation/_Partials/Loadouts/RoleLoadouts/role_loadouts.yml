@@ -9,7 +9,7 @@
   groups: !Clear
   # No GroupTankHarness because they get a back slot with CaptainOuterClothing
   - CaptainHead
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - CaptainNeck
   - CaptainJumpsuit
   - CaptainOuterClothing
@@ -25,7 +25,7 @@
   id: JobPassenger
   groups: !Clear
   - GroupTankHarness
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - PassengerFace
   - PassengerNeck
   - PassengerJumpsuit
@@ -44,7 +44,7 @@
   groups: !Clear
   - GroupTankHarness
   - BartenderHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - BartenderJumpsuit
   - BartenderOuterClothing
   - FunkyPager
@@ -59,7 +59,7 @@
   id: JobServiceWorker
   groups: !Clear
   - GroupTankHarness
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - BartenderJumpsuit
   - FunkyPager
   - AssistiveItems
@@ -73,7 +73,7 @@
   groups: !Clear
   - GroupTankHarness
   - ChefHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - ChefMask
   - ChefJumpsuit
   - ChefOuterClothing
@@ -88,7 +88,7 @@
   id: JobLibrarian
   groups: !Clear
   - GroupTankHarness
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - LibrarianJumpsuit
   - FunkyPager
   - AssistiveItems
@@ -101,7 +101,7 @@
   id: JobLawyer
   groups: !Clear
   - GroupTankHarness
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - LawyerNeck
   - LawyerJumpsuit
   - FunkyPager
@@ -116,7 +116,7 @@
   groups: !Clear
   - GroupTankHarness
   - ChaplainHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - ChaplainMask
   - ChaplainNeck
   - ChaplainJumpsuit
@@ -134,7 +134,7 @@
   groups: !Clear
   - GroupTankHarness
   - JanitorHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - JanitorJumpsuit
   - JanitorOuterClothing
   - JanitorGloves
@@ -151,7 +151,7 @@
   groups: !Clear
   - GroupTankHarness
   - BotanistHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - BotanistJumpsuit
   - BotanistBackpack
   - BotanistOuterClothing
@@ -168,7 +168,7 @@
   groups: !Clear
   - GroupTankHarness
   - ClownHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - ClownJumpsuit
   - ClownBackpack
   - ClownOuterClothing
@@ -185,7 +185,7 @@
   groups: !Clear
   - GroupTankHarness
   - MimeHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - MimeMask
   - MimeJumpsuit
   - MimeOuterClothing
@@ -201,7 +201,7 @@
   canCustomizeName: true
   groups: !Clear
   - GroupTankHarness
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - MusicianJumpsuit
   - MusicianOuterClothing
   - FunkyPager
@@ -218,7 +218,7 @@
   groups: !Clear
   - GroupTankHarness
   - QuartermasterHead
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - QuartermasterNeck # TODO: Kill this with hammers
   - QuartermasterJumpsuit
   - QuartermasterOuterClothing
@@ -235,7 +235,7 @@
   groups: !Clear
   - GroupTankHarness
   - CargoTechnicianHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - FunkyLogisticsNeck
   - CargoTechnicianJumpsuit
   - CargoTechnicianOuterClothing
@@ -299,7 +299,7 @@
   groups: !Clear
   - GroupTankHarness
   - ResearchDirectorHead
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - ResearchDirectorNeck # TODO: Kill this with hammers
   - ResearchDirectorJumpsuit
   - ResearchDirectorOuterClothing
@@ -317,7 +317,7 @@
   groups: !Clear
   - GroupTankHarness
   - ScientistHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - ScientistNeck
   - ScientistJumpsuit
   - ScientistOuterClothing
@@ -334,7 +334,7 @@
   id: JobResearchAssistant
   groups: !Clear
   - GroupTankHarness
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - ResearchAssistantJumpsuit
   - FunkyPager
   - AssistiveItems
@@ -349,7 +349,7 @@
   groups: !Clear
   # No GroupTankHarness because they get a back slot with WardenOuterClothing
   - WardenHead
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - FunkyWardenNeck # TODO: Replace with FunkySecurityNeck
   - WardenJumpsuit # TODO: Replace with SecurityJumpsuit
   - WardenOuterClothing
@@ -369,7 +369,7 @@
   groups: !Clear
   # No GroupTankHarness because they get a back slot with SecurityOuterClothing
   - SecurityHead
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - FunkySecurityNeck
   - SecurityJumpsuit
   - SecurityOuterClothing
@@ -390,7 +390,7 @@
   groups: !Clear
   # No GroupTankHarness because they get a back slot with DetectiveOuterClothing
   - DetectiveHead
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - DetectiveNeck
   - DetectiveJumpsuit
   - DetectiveOuterClothing
@@ -407,7 +407,7 @@
   id: JobSecurityCadet
   groups: !Clear
   # No GroupTankHarness because they get a back slot with SecurityCadetGear
-  - FunkyEyewearDefaultRich
+  - FunkyEyewearDefaultUpperClass
   - SecurityCadetJumpsuit
   - SecurityBackpack
   - FunkyPager
@@ -423,7 +423,7 @@
   groups: !Clear
   - GroupTankHarness
   - ReporterHead
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - ReporterJumpsuit
   - ReporterOuterClothing
   - FunkyPager
@@ -437,7 +437,7 @@
   id: JobPsychologist
   groups: !Clear
   - GroupTankHarness
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultMiddleClass
   - PsychologistJumpsuit
   - FunkyPager
   - AssistiveItems
@@ -451,7 +451,7 @@
   groups: !Clear
   - GroupTankHarness
   - TramDriverHat
-  - FunkyEyewearDefault
+  - FunkyEyewearDefaultLowerClass
   - TramDriverJumpsuit
   - TramDriverOuterClothing
   - TramDriverGloves
