@@ -14,6 +14,7 @@
 # TODO: Fix this
 - type: department
   id: Civilian
+  description: funky-department-Civilian-description
   color: "#807b7a"
   roles: !Clear # Almost everything here would be a change so might as well...
   - Passenger
