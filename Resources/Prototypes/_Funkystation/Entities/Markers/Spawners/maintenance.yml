@@ -426,16 +426,236 @@
       table: !type:NestedSelector
         tableId: AllMedicineReagentBottlesTable
 
-#- type: entityTable
-#  id: MaintenanceMedicationLootCommonTable
-#  table: !type:AllSelector
-#    children:
-#    - id: ClothingHeadHatCanadaBeanie
-#      prob: 0.6
-#
-#- type: entityTable
-#  id: MaintenanceMedicationLootUncommonTable
-#  table: !type:AllSelector
-#    children:
-#    - id: ClothingHeadHatCanadaBeanie
-#      prob: 0.6
+- type: entity
+  name: Random Common Maints Chem Spawner
+  id: RandomMaintsChemCommonSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/bleach.rsi
+      state: random_common
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintenanceChemLootCommonTable
+
+- type: entityTable
+  id: MaintenanceChemLootCommonTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerDrainCleaner
+    - id: ReagentContainerWashingSoda
+    - id: ReagentContainerMouthwash
+    - id: ReagentContainerFluorideToothpaste
+    - id: ReagentContainerColdMedicine
+    - id: ReagentContainerNailPolishRemover
+      weight: 2
+    - id: ReagentContainerCalamineLotion
+      weight: 2
+    - id: ReagentContainerDeodorant
+      weight: 2
+    - id: ReagentContainerSilicaPacket
+      weight: 2
+    - id: ReagentContainerChloraseptic
+      weight: 2
+    - id: BoxAntacid
+      weight: 2
+
+- type: entity
+  name: Random Uncommon Maints Chem Spawner
+  id: RandomMaintsChemUncommonSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/bleach.rsi
+      state: random_uncommon
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintenanceChemLootUncommonTable
+
+- type: entityTable
+  id: MaintenanceChemLootUncommonTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerBleach
+    - id: ReagentContainerPoolChlorine
+    - id: ReagentContainerBathSalts
+    - id: BoxMothballs
+    - id: OldThermometer
+
+- type: entity
+  name: Random Rare Maints Chem Spawner
+  id: RandomMaintsChemRareSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/bleach.rsi
+      state: random_rare
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintenanceChemLootRareTable
+
+- type: entityTable
+  id: MaintenanceChemLootRareTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerDentalAmalgam
+    - id: BoxIodineSwabs
+    - id: BoxSleepGummies
+    - id: SpecimenJar
+
+- type: entity
+  name: Random Cleaning Supply Spawner
+  id: RandomCleaningSupplySpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/bleach.rsi
+      state: icon
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomCleaningSupplyTable
+
+- type: entityTable
+  id: RandomCleaningSupplyTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerDrainCleaner
+    - id: ReagentContainerWashingSoda
+    - id: ReagentContainerPoolChlorine
+    - id: ReagentContainerBleach
+
+- type: entity
+  name: Random Maints Med Spawner
+  id: RandomMaintsMedsSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Specific/Medical/medical.rsi
+      state: gauze
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintenanceMedsTable
+
+- type: entityTable
+  id: MaintenanceMedsTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerChloraseptic
+    - id: BoxAntacid
+    - id: OldThermometer
+      weight: 0.2
+    - !type:GroupSelector
+      children:
+      - id: BoxIodineSwabs
+        weight: 0.2
+      - id: IodineSwab
+        amount: !type:RangeNumberSelector
+          range: 1, 2
+    - !type:GroupSelector
+      children:
+      - id: BoxSleepGummies
+        weight: 0.2
+      - id: FoodSleepGummies
+        amount: !type:RangeNumberSelector
+          range: 1, 3
+    - id: Ointment1
+      amount: !type:RangeNumberSelector
+        range: 1, 2
+    - id: ReagentContainerCalamineLotion
+      amount: !type:RangeNumberSelector
+        range: 1, 2
+    - id: Brutepack1
+      amount: !type:RangeNumberSelector
+        range: 1, 2
+    - id: Gauze1
+      amount: !type:RangeNumberSelector
+        range: 2, 3
+
+- type: entity
+  name: Random Personal Hygiene Product Spawner
+  id: RandomPersonalHygieneProductSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/mouthwash.rsi
+      state: icon
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomPersonalHygieneProductTable
+
+- type: entityTable
+  id: RandomPersonalHygieneProductTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerMouthwash
+    - id: ReagentContainerFluorideToothpaste
+    - id: ReagentContainerDeodorant
+    - id: ReagentContainerNailPolishRemover
+    - id: ReagentContainerBathSalts
+      weight: 0.5
+
+- type: entity
+  name: Random Laundry Supply Spawner
+  id: RandomLaundrySupplySpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/washing_soda.rsi
+      state: icon
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomLaundrySupplyTable
+
+- type: entityTable
+  id: RandomLaundrySupplyTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerBleach
+    - id: ReagentContainerWashingSoda
+    - id: LaundryBag
+    - id: BoxMothballs
+      weight: 0.5
+    - id: ReagentContainerBleach
+      weight: 0.5
