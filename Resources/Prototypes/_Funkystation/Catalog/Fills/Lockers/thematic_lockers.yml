@@ -21,7 +21,7 @@
   table: !type:GroupSelector
     children:
     - id: ClosetMaintenanceLockerFullRandom
-      weight: 10
+      weight: 15
     - id: ClosetMaintenanceLockerJani
     - id: ClosetMaintenanceLockerClothing
     - id: ClosetMaintenanceLockerLaundry
@@ -37,6 +37,8 @@
     - id: ClosetMaintenanceLockerChef
       weight: 0.5
     - id: ClosetMaintenanceLockerDruggy
+      weight: 0.5
+    - id: ClosetMaintenanceLockerSickly
       weight: 0.5
     - id: ClosetMaintenanceLockerElectricitan
       weight: 0.5
@@ -65,6 +67,7 @@
     containers:
       entity_storage: !type:NestedSelector
         tableId: MaintenanceLockerLoot
+
 #sickly
 - type: entity
   id: ClosetMaintenanceLockerSickly
@@ -89,11 +92,34 @@
       prob: 0.1
     - id: ClothingNeckStethoscope
       prob: 0.05
+    - id: OldThermometer
+      prob: 0.1
     - id: PillTricordrazine
       amount: !type:RangeNumberSelector
         range: 0, 1
-    - id: FuClothingHeadFaceshield
+    - id: IodineSwab
+      amount: !type:RangeNumberSelector
+        range: 0, 2
+    - id: ReagentContainerMouthwash
+      prob: 0.5
+    - id: ReagentContainerChloraseptic
+      prob: 0.5
+    - id: ReagentContainerFluorideToothpaste
+      prob: 0.2
+    - id: ReagentContainerBleach
       prob: 0.1
+    - id: ReagentContainerColdMedicine
+      prob: 0.5
+    - id: BoxAntacid
+      prob: 0.5
+    - id: FuClothingHeadFaceshield
+      prob: 0.2
+    - !type:GroupSelector
+      prob: 0.5
+      children:
+      - id: BoxSleepGummies
+        weight: 0.2
+      - id: FoodSleepGummies
     - !type:NestedSelector
       rolls: !type:RangeNumberSelector
         range: 0, 1
@@ -102,6 +128,7 @@
       rolls: !type:RangeNumberSelector
         range: 0, 2
       tableId: AllSoapsTable
+
 #jani
 - type: entity
   id: ClosetMaintenanceLockerJani
@@ -126,6 +153,11 @@
         range: 0, 1
     - id: SprayBottleSpaceCleaner
       prob: 0.2
+    - !type:GroupSelector
+      prob: 0.7
+      children:
+      - id: ReagentContainerBleach
+      - id: ReagentContainerDrainCleaner
     - !type:GroupSelector
       prob: 0.5
       children:
@@ -154,6 +186,7 @@
     - id: ClothingHandsGlovesJanitor
     - id: FuClothingHandsGlovesJanitorInsul
       weight: 0.05
+
 #clothing
 - type: entity
   id: ClosetMaintenanceLockerClothing
@@ -171,6 +204,8 @@
   id: ClosetMaintenanceLockerClothingTable
   table: !type:AllSelector
     children:
+    - id: BoxMothballs
+      prob: 0.2
     - !type:NestedSelector
       rolls: !type:RangeNumberSelector
         range: 3, 5
@@ -178,6 +213,7 @@
     - !type:NestedSelector
       prob: 0.33
       tableId: MaintenanceLockerLoot
+
 #plumber
 - type: entity
   id: ClosetMaintenanceLockerPlumber
@@ -204,6 +240,9 @@
       - id: Plunger
         amount: !type:RangeNumberSelector
           range: 0, 1
+      - id: ReagentContainerBleach
+        prob: 0.3
+      - id: ReagentContainerDrainCleaner
       - !type:NestedSelector
         rolls: !type:RangeNumberSelector
           range: 0, 1
@@ -216,6 +255,7 @@
         rolls: !type:RangeNumberSelector
           range: 0, 1
         tableId: RareJanitorGloveTable
+
 #druggy
 - type: entity
   id: ClosetMaintenanceLockerDruggy
@@ -239,6 +279,8 @@
       prob: 0.3
     - id: ClothingShoesTourist
       prob: 0.3
+    - id: ReagentContainerColdMedicine
+      prob: 0.5
     - id: PackPaperRollingFilters
       amount: !type:RangeNumberSelector
         range: 1, 2
@@ -258,6 +300,7 @@
       rolls: !type:RangeNumberSelector
         range: 0, 1
       tableId: MaintenanceLockerLoot
+
 #electricitan
 - type: entity
   id: ClosetMaintenanceLockerElectricitan
@@ -309,6 +352,7 @@
       rolls: !type:RangeNumberSelector
         range: 0, 1
       tableId: MaintenanceLockerLoot
+
 #laundry
 - type: entity
   id: ClosetMaintenanceLockerLaundry
@@ -331,6 +375,9 @@
         range: 0, 3
     - id: WashingMachineCircuitboard
       prob: 0.1
+    - id: ReagentContainerBleach
+      prob: 0.7
+    - id: ReagentContainerWashingSoda
     - !type:NestedSelector
       rolls: !type:RangeNumberSelector
         range: 1, 2
@@ -343,6 +390,7 @@
       rolls: !type:RangeNumberSelector
         range: 0, 1
       tableId: MaintenanceLockerLoot
+
 #musician
 - type: entity
   id: ClosetMaintenanceLockerMusician
@@ -362,6 +410,14 @@
     children:
     - id: DrinkChampagneBottleFull
       prob: 0.3
+    - id: ReagentContainerMouthwash
+      prob: 0.5
+    - id: ReagentContainerFluorideToothpaste
+      prob: 0.5
+    - id: BoxAntacid
+      prob: 0.2
+    - id: FoodSleepGummies
+      prob: 0.2
     - !type:GroupSelector
       children:
       - id: ClothingUniformJumpsuitMusician
@@ -386,6 +442,7 @@
     - id: ClothingEyesGlassesCheapSunglasses
       weight: 15
     - id: ClothingEyesGlassesSunglasses
+
 #service worker
 - type: entity
   id: ClosetMaintenanceLockerServiceWorker
@@ -411,6 +468,10 @@
       prob: 0.5
     - id: DrinkCanPackBeer
       prob: 0.2
+    - id: BoxAntacid
+      prob: 0.2
+    - id: FoodSleepGummies
+      prob: 0.2
     - !type:GroupSelector
       children:
       - id: ClothingUniformJumpsuitMusician
@@ -423,6 +484,7 @@
       rolls: !type:RangeNumberSelector
         range: 0, 1
       tableId: MaintenanceLockerLoot
+
 #prankster
 - type: entity
   id: ClosetMaintenanceLockerPrankster
@@ -444,6 +506,8 @@
       prob: 0.2
     - id: FoodMeatClown
       prob: 0.1
+    - id: RubberChicken
+      prob: 0.2
     - id: TrashBananaPeel
       amount: !type:RangeNumberSelector
         range: 1, 3
@@ -465,6 +529,7 @@
       rolls: !type:RangeNumberSelector
         range: 0, 1
       tableId: MaintenanceLockerLoot
+
 #engi
 - type: entity
   id: ClosetMaintenanceLockerEngi
@@ -533,6 +598,7 @@
     - id: Wirecutter
     - id: Welder
     - id: Multitool
+
 #plushies
 - type: entity
   id: ClosetMaintenanceLockerPlushies
@@ -558,6 +624,7 @@
       rolls: !type:RangeNumberSelector
         range: 0, 1
       tableId: MaintenanceLockerLoot
+
 #nerd
 - type: entity
   id: ClosetMaintenanceLockerNerd
@@ -581,6 +648,10 @@
     - id: DrinkSpaceMountainWindBottleFull
       amount: !type:RangeNumberSelector
         range: 0, 1
+    - id: FoodSleepGummies
+      prob: 0.5
+      amount: !type:RangeNumberSelector
+        range: 0, 2
     - id: MysteryFigureBox
       amount: !type:RangeNumberSelector
         range: 1, 3
@@ -591,6 +662,7 @@
       - id: ClothingEyesGlassesGar
     - !type:NestedSelector
       tableId: MaintenanceLockerLoot
+
 #chemist
 - type: entity
   id: ClosetMaintenanceLockerChemist
@@ -632,6 +704,8 @@
       - id: HotplateMachineCircuitboard
       - id: ElectrolysisUnitMachineCircuitboard
       - id: HotplateMachineCircuitboard
+    - id: ReagentContainerBleach
+      prob: 0.1
     - !type:NestedSelector
       rolls: !type:RangeNumberSelector
         range: 0, 2
@@ -644,6 +718,7 @@
       rolls: !type:RangeNumberSelector
         range: 0, 1
       tableId: MaintenanceLockerLoot
+
 #science
 - type: entity
   id: ClosetMaintenanceLockerScience
@@ -673,6 +748,10 @@
         prob: 0.75
       - id: ClothingUniformJumpsuitScientist
         prob: 0.5
+      - id: ReagentContainerBleach
+        prob: 0.1
+      - id: SpecimenJar
+        prob: 0.2
       - id: ResearchDisk
         prob: 0.25
         amount: !type:RangeNumberSelector
@@ -681,6 +760,7 @@
         rolls: !type:RangeNumberSelector
           range: 0, 1
         tableId: MaintenanceLockerLoot
+
 #supply
 - type: entity
   id: ClosetMaintenanceLockerSupply
@@ -716,6 +796,7 @@
         rolls: !type:RangeNumberSelector
           range: 0, 1
         tableId: MaintenanceLockerLoot
+
 #chef
 - type: entity
   id: ClosetMaintenanceLockerChef
@@ -770,6 +851,7 @@
         rolls: !type:RangeNumberSelector
           range: 0, 1
         tableId: MaintenanceLockerLoot
+
 #medical
 - type: entity
   id: ClosetMaintenanceLockerMedical
@@ -794,6 +876,12 @@
         prob: 0.3
       - id: ClothingHeadHatCargosoft
         prob: 0.2
+      - id: ReagentContainerBleach
+        prob: 0.1
+      - id: ReagentContainerDentalAmalgam
+        prob: 0.3
+      - id: OldThermometer
+        prob: 0.2
       - !type:GroupSelector
         children:
           - id: Ointment
@@ -814,6 +902,7 @@
         rolls: !type:RangeNumberSelector
           range: 0, 1
         tableId: MaintenanceLockerLoot
+
 #pool cleaner
 - type: entity
   id: ClosetMaintenanceLockerPoolCleaner
@@ -832,6 +921,8 @@
   table: !type:AllSelector
     children:
       - id: BeachBall
+      - id: ReagentContainerPoolChlorine
+        prob: 0.8
       - id: DrinkWaterBottleFull
         amount: !type:RangeNumberSelector
           range: 1, 2
@@ -856,6 +947,7 @@
         rolls: !type:RangeNumberSelector
           range: 0, 1
         tableId: MaintenanceLockerLoot
+
 #prepper
 - type: entity
   id: ClosetMaintenanceLockerPrepper
@@ -891,6 +983,8 @@
         range: 1, 6
     - id: ClothingOuterArmorScrap
       prob: 0.1
+    - id: BoxIodineSwabs
+      prob: 0.3
     - id: ClothingHeadHelmetScrap
       prob: 0.2
     - id: ToolboxMechanicalFilledAllTools
@@ -912,6 +1006,7 @@
     - !type:NestedSelector
       prob: 0.25
       tableId: MaintenanceLockerLoot
+
 #salami
 - type: entity
   id: ClosetMaintenanceLockerSalami
