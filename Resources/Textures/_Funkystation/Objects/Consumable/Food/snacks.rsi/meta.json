@@ -89,9 +89,27 @@
     {
       "name": "chinese4"
     },
+      {
+          "name": "chipstube-green"
+      },
+      {
+          "name": "chipstube-red"
+      },
+      {
+          "name": "chipstube-red-trash"
+      },
+      {
+          "name": "chipstube-green-trash"
+      },
     {
       "name": "chips"
     },
+      {
+          "name": "chips-yellow"
+      },
+      {
+          "name": "chips-green"
+      },
     {
       "name": "chips-inhand-right",
       "directions": 4
@@ -103,15 +121,39 @@
     {
       "name": "chips-trash"
     },
+      {
+          "name": "chips-green-trash"
+      },
+      {
+          "name": "chips-yellow-trash"
+      },
     {
       "name": "chocolatebar"
+    },
+    {
+      "name": "chocolatebar-berry"
+    },
+    {
+      "name": "chocolatebar-caramel"
     },
     {
       "name": "chocolatebar-open"
     },
     {
+      "name": "chocolatebar-berry-open"
+    },
+    {
+      "name": "chocolatebar-caramel-open"
+    },
+    {
       "name": "chocolatebar-trash"
     },
+      {
+          "name": "chocolatebar-berry-trash"
+      },
+      {
+          "name": "chocolatebar-caramel-trash"
+      },
     {
       "name": "chocolatebar-inhand-right",
       "directions": 4
@@ -128,9 +170,36 @@
       "name": "chocolatebar-open-inhand-left",
       "directions": 4
     },
+      {
+          "name": "pizza-pack"
+      },
+      {
+          "name": "pizza"
+      },
+      {
+          "name": "pizza-trash"
+      },
+      {
+          "name": "pizza-deluxe-pack"
+      },
+      {
+          "name": "pizza-deluxe-trash"
+      },
+      {
+          "name": "pizza-vegetable-pack"
+      },
+      {
+          "name": "pizza-vegetable"
+      },
+      {
+          "name": "pizza-vegetable-trash"
+      },
     {
       "name": "cnds"
     },
+      {
+          "name": "chocobuds"
+      },
     {
       "name": "cnds-inhand-right",
       "directions": 4
@@ -139,6 +208,9 @@
       "name": "cnds-inhand-left",
       "directions": 4
     },
+      {
+          "name": "chocobuds-trash"
+      },
     {
       "name": "cnds-trash"
     },
@@ -156,6 +228,9 @@
     {
       "name": "energybar"
     },
+      {
+          "name": "energybar-blue"
+      },
     {
       "name": "energybar-inhand-right",
       "directions": 4
@@ -178,6 +253,9 @@
     {
       "name": "energybar-trash"
     },
+      {
+          "name": "energybar-blue-trash"
+      },
     {
       "name": "mre-brownie"
     },

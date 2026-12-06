@@ -3,7 +3,11 @@
   startingInventory:
     FoodSnackRaisins: 3
     FoodSnackChocolate: 3
-    FoodSnackCnDs: 3
+    FoodSnackChocolateBerry: 2
+    FoodSnackChocolateCaramel: 2
+    FoodSnackChipsTubeGreen: 3
+    FoodSnackChipsChipsTube: 2
+    FoodSnackChocoBuds: 3
     FoodSnackPistachios: 3
     FoodSnackSus: 3
     FoodSnackSemki: 3
