@@ -1,4 +1,4 @@
-# Format is locker, then the table it uses
+# Format is locker then the table it uses, based on the other tables
 - type: entity
   parent: [GunSafeBaseSecure, BaseSecurityContraband]
   id: FunkyGunSafe37mm
@@ -14,6 +14,8 @@
   table: !type:AllSelector
     children:
     - id: Funky37mmLauncherSecurity
-      amount: 3
+      amount: 2
     - id: Funky37mmLessLethalAmmo
-      amount: 12 # four for each launcher
+      amount: 2 # two for each launcher with the one they come with
+    - id: Funky37mmTeargasAmmo
+      amount: 6 # two for each launcher

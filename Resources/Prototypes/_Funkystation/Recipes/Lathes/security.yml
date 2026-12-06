@@ -11,5 +11,24 @@
   id: Funky37mmLessLethalAmmo
   result: Funky37mmLessLethalAmmo
   materials:
-    Plastic: 100
-    Steel: 200
+    Plastic: 500
+    Steel: 250
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: Funky37mmTeargasAmmo
+  result: Funky37mmTeargasAmmo
+  materials:
+    Glass: 50
+    Plastic: 200
+    Steel: 50
+    Plasma: 100
+
+- type: latheRecipe
+  parent: BaseWeaponRecipeLong
+  id: Funky37mmLauncherSecurity
+  result: Funky37mmLauncherSecurity
+  materials:
+    Plastic: 1000
+    Steel: 300
+    Glass: 100 # Why does it need glass? Because for some reason the circuits use them (see the door electronics and the like)

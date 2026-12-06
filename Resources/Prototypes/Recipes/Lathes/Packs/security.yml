@@ -60,6 +60,7 @@
   - SpeedLoaderMagnum
   - SpeedLoaderMagnumEmpty
   - Funky37mmLessLethalAmmo # Funky
+  - Funky37mmTeargasAmmo # Funky
 
 - type: latheRecipePack
   id: SecurityWeaponsStatic
@@ -67,6 +68,7 @@
   - Flash
   - CombatKnife
   - RiotShield
+  - Funky37mmLauncherSecurity # Funky
 
 ## Dynamic recipes
 
