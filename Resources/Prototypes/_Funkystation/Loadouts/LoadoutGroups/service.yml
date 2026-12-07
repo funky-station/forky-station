@@ -35,3 +35,10 @@
   loadouts:
   - FunkyHDLaceupBoots # putting this first so it's the default
   - FunkyHDHighHeelBoots
+
+- type: loadoutGroup
+  id: FunkyHDJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - FunkyCommandWhistle
