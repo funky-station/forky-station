@@ -8,10 +8,6 @@
   - !Index:1 Botanist # Between Quartermaster and Cargo Technician
   - FunkyCourier
 
-# For some reason the engine wants to respect the alphabetical order regarding the ID Passenger (and ONLY Passenger) over anything
-# Like literally anything. Clearing the list and rewriting it doesn't work. !Index doesn't work.
-# Is this fucking hardcoded??? I looked but couldn't find anything.
-# TODO: Fix this
 - type: department
   id: Civilian
   description: funky-department-Civilian-description
