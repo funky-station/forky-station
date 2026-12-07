@@ -37,7 +37,7 @@
   - FunkyHDHighHeelBoots
 
 - type: loadoutGroup
-  id: FunkyHDJobTrinkets
+  id: FunkyHospitalityDirectorJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
   loadouts:
