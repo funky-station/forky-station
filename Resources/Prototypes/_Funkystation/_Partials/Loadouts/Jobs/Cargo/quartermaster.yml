@@ -1,0 +1,5 @@
+# TODO: Delete this file when QM cloak/mantle is removed
+
+- type: loadout
+  id: QuartermasterMantle
+  effects: !Remove

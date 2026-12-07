@@ -1,0 +1,15 @@
+- type: loadout
+  id: OffsetCaneClown
+  effects: !Remove
+
+- type: loadout
+  id: OffsetCaneMime
+  effects: !Remove
+
+- type: loadout
+  id: OffsetCaneNT
+  effects: !Remove
+
+- type: loadout
+  id: Cane
+  effects: !Remove

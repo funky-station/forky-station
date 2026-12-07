@@ -1,0 +1,7 @@
+# TODO: Delete this file when RD cloak/mantle is removed
+
+- type: loadout
+  id: ResearchDirectorMantle
+  equipment:
+    neck: ClothingNeckMantleRD
+  effects: !Remove

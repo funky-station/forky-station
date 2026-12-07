@@ -80,9 +80,7 @@
 
 - type: loadout
   id: CigarCase
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: Command
+  effects: !Remove
   storage: !Clear
     jumpsuit:
     - CigarCase
@@ -90,9 +88,7 @@
 
 - type: loadout
   id: CigarGold
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: Command
+  effects: !Remove
   storage: !Clear
     jumpsuit:
     - CigarGold
@@ -115,9 +111,7 @@
 
 - type: loadout
   id: BoxFolderClipboardThreePapers
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: Command
+  effects: !Remove
   storage: !Clear
     jumpsuit:
     - BoxFolderClipboardThreePapers
