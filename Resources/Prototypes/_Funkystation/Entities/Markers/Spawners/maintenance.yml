@@ -521,6 +521,20 @@
     - id: BoxSleepGummies
     - id: SpecimenJar
 
+- type: entityTable
+  id: MaintenanceChemGeneralTable
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector
+      weight: 1
+      tableId: MaintenanceChemLootCommonTable
+    - !type:NestedSelector
+      weight: 0.5
+      tableId: MaintenanceChemLootUncommonTable
+    - !type:NestedSelector
+      weight: 0.2
+      tableId: MaintenanceChemLootRareTable
+
 - type: entity
   name: Random Cleaning Supply Spawner
   id: RandomCleaningSupplySpawner
