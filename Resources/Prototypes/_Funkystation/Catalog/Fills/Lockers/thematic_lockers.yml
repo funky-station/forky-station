@@ -954,7 +954,7 @@
   parent: ClosetMaintenance
   name: maintenance closet
   description: It's a storage unit.
-  suffix: Prepper
+  suffix: DO NOT MAP Prepper
   components:
   - type: EntityTableContainerFill
     containers:
@@ -1014,6 +1014,7 @@
   name: maintenance closet
   description: It's a storage unit.
   suffix: Salami
+  categories: [ HideSpawnMenu ]
   components:
   - type: EntityTableContainerFill
     containers:
