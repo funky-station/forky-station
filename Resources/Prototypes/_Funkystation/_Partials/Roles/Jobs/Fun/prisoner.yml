@@ -1,3 +1,8 @@
+- type: startingGear
+  id: PrisonerGear
+  equipment:
+    pocket1: PagerTransPink # They only get the pink one because it's basically the equivalent of a prison laptop
+
 # The chameleon outfit needs to be associated with the job
 - type: chameleonOutfit
   id: PrisonerChameleonOutfit
