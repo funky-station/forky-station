@@ -350,8 +350,8 @@
   # No GroupTankHarness because they get a back slot with WardenOuterClothing
   - WardenHead
   - FunkyEyewearDefaultUpperClass
-  - FunkyWardenNeck # TODO: Replace with FunkySecurityNeck
-  - WardenJumpsuit # TODO: Replace with SecurityJumpsuit
+  - FunkySecurityNeck
+  - SecurityJumpsuit
   - WardenOuterClothing
   - SecurityShoes
   - SecurityBelt

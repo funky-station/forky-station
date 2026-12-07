@@ -414,18 +414,6 @@
   name: funky-loadout-group-head
 
 - type: loadoutGroup
-  id: WardenJumpsuit
-  name: funky-loadout-group-uniform
-  loadouts: !Clear
-  - FunkySecurityService
-  - FunkySecurityDressPants
-  - FunkySecurityDressSkirt
-  - FunkySecurityDressSkirtStockings
-  - FunkySecurityMessPants
-  - FunkySecurityMessSkirt
-  - FunkySecurityMessSkirtStockings
-
-- type: loadoutGroup
   id: WardenOuterClothing
   name: funky-loadout-group-outer-clothing
 

@@ -41,14 +41,6 @@
   - SecStar
   - FunkySecurityWhistle
 
- # TODO: Remove this and just use FunkySecurityNeck
-- type: loadoutGroup
-  id: FunkyWardenNeck
-  name: funky-loadout-group-neckwear
-  minLimit: 0
-  loadouts:
-  - FunkySecurityMessTie
-
 - type: loadoutGroup
   id: FunkySecurityGloves
   name: funky-loadout-group-gloves
