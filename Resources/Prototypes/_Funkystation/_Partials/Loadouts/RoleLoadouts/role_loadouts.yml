@@ -450,12 +450,9 @@
   id: JobTramDriver
   groups: !Clear
   - GroupTankHarness
-  - TramDriverHat
   - FunkyEyewearDefaultLowerClass
-  - TramDriverJumpsuit
   - TramDriverOuterClothing
   - TramDriverGloves
-  - CommonBackpack # TODO: Remove this and just give them a pouch
   - FunkyPager
   - Survival
   - Trinkets

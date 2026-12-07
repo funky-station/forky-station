@@ -505,16 +505,8 @@
   name: funky-loadout-group-uniform
 
 - type: loadoutGroup
-  id: TramDriverJumpsuit
-  name: funky-loadout-group-uniform
-
-- type: loadoutGroup
   id: TramDriverOuterClothing
   name: funky-loadout-group-outer-clothing
-
-- type: loadoutGroup
-  id: TramDriverHat
-  name: funky-loadout-group-head
 
 - type: loadoutGroup
   id: TramDriverGloves

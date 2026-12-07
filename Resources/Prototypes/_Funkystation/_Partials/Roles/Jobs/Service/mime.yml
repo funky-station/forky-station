@@ -6,3 +6,4 @@
   id: MimeGear
   equipment:
     id: MimeWallet
+    pocket2: PouchGeneric
