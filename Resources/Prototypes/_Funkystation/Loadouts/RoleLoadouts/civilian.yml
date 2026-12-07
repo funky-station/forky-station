@@ -3,7 +3,8 @@
   groups:
   - GroupTankHarness
   - FunkyEyewearDefaultLowerClass
-  - Trinkets
+  - AssistiveItems
   - Survival
+  - Trinkets
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid

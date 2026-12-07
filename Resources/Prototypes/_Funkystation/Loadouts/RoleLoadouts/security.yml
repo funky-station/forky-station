@@ -10,6 +10,7 @@
   - SecurityShoes
   - SecurityBelt
   - SecurityBackpack
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - FunkyCommandantJobTrinkets
@@ -30,6 +31,7 @@
   - SecurityBelt
   - SecurityBackpack
   - FunkyPager
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - SecurityJobTrinkets
@@ -50,6 +52,7 @@
   - SecurityBelt
   - SecurityBackpack
   - FunkyPager
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - SecurityJobTrinkets

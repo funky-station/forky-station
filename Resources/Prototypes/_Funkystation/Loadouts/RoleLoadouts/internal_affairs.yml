@@ -8,6 +8,7 @@
   - FunkyXOUniform
   - FunkyXOOuterClothing
   - FunkyXOBackpack
+  - AssistiveItems
   - Survival
   - Trinkets
   - FunkyExecutiveOfficerJobTrinkets
@@ -21,6 +22,7 @@
   - FunkyEyewearDefaultUpperClass
   - LawyerJumpsuit
   - FunkyPager
+  - AssistiveItems
   - Survival
   - Trinkets
   #- FunkyMagistrateJobTrinkets
@@ -35,6 +37,7 @@
   - LawyerNeck
   - LawyerJumpsuit
   - FunkyPager
+  - AssistiveItems
   - Survival
   - Trinkets
   #- FunkyInternalAffairsAgentJobTrinkets
