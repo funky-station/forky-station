@@ -194,6 +194,18 @@
       {
           "name": "pizza-vegetable-trash"
       },
+      {
+          "name": "cookies"
+      },
+      {
+          "name": "cookies-blue"
+      },
+      {
+          "name": "cookies-trash"
+      },
+      {
+          "name": "cookies-blue-trash"
+      },
     {
       "name": "cnds"
     },

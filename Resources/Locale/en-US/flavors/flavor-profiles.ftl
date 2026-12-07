@@ -185,6 +185,10 @@ flavor-complex-compressed-meat = like compressed meat
 flavor-complex-dog-food = like dog food
 flavor-complex-canned-tuna = like canned tuna
 
+# current snacks pull
+flavor-complex-fancy-pastry = like butter, nuts and berries
+
+
 # Drink-specific flavors.
 
 ## Generic alcohol/soda taste. This should be replaced with an actual flavor profile.
@@ -329,6 +333,7 @@ flavor-complex-vodka-martini = like a spy movie from Russia
 flavor-complex-vodka-tonic = refreshingly bitter
 flavor-complex-coconut-rum = like nutty fermented sugar
 flavor-complex-bacchus-blessing = like a wall of bricks
+
 
 ### This is exactly what pilk tastes like. I'm not even joking. I might've been a little drunk though
 flavor-complex-pilk = like sweet milk

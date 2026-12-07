@@ -56,6 +56,78 @@
     trash:
     - FoodPacketChocoBudsTrash
 
+# cookies box
+
+- type: entity
+  name: chocolate cookies
+  parent: FoodSnackBase
+  id: FoodSnackCookies
+  description: CookieCorp's strong suit. The packaging feels half empty.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - dough
+    - chocolate
+  - type: Sprite
+    state: cookies
+  - type: Item
+    heldPrefix: cnds
+  - type: Edible
+    trash:
+    - FoodPacketCookiesTrash
+
+- type: entity
+  name: vanilla flavored cookies
+  parent: FoodSnackBase
+  id: FoodSnackCookiesVanilla
+  description: A worse version of the classic.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - sweetdough
+    - chocolate
+  - type: Sprite
+    state: cookies-blue
+  - type: Item
+    heldPrefix: cnds
+  - type: Edible
+    trash:
+    - FoodPacketCookiesVanillaTrash
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketCookiesTrash
+  name: chips
+  components:
+  - type: Sprite
+    state: cookies-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#008000"
+      right:
+      - state: trash-inhand-right
+        color: "#008000"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketCookiesVanillaTrash
+  name: chips
+  components:
+  - type: Sprite
+    state: cookies-blue-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#008000"
+      right:
+      - state: trash-inhand-right
+        color: "#008000"
+
 - type: entity
   name: cheesie honkers
   parent: FoodSnackBase
@@ -450,7 +522,7 @@
     sprite: _Funkystation/Objects/Consumable/Food/snacks.rsi
     state: pizza-pack
   - type: Item
-    heldPrefix: chocolatebar #MUST CHANGE
+    heldPrefix: chocolatebar # MUST CHANGE
     size: Tiny
     storedOffset: 1,-1
   - type: Tag
@@ -1368,3 +1440,215 @@
       right:
       - state: trash-inhand-right
         color: "#8B7356"
+
+# Fancy pastries box attempt
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketRibbonTrash
+  name: ribbon trash
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: ribbon-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: placeholder-inhand-left
+        color: "#5193FF"
+      right:
+      - state: placeholder-inhand-right
+        color: "#5193FF"
+
+# NT BRAND
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackFancyBoxBlueClosed
+  name: NT-branded fancy pastries box
+  description: The packaging looks expensive. It's given by Nanotrasen to it's finest cogs.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: box-blue-closed
+  - type: Item
+    heldPrefix: placeholder
+    storedOffset: 0,-1
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketRibbonTrash
+    - id: FoodSnackFancyBoxBlue
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackFancyBoxBlue
+  name: NT-branded fancy pastries box
+  description: The packaging looks expensive. It's given by Nanotrasen to it's finest cogs.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: box-blue
+  - type: Item
+    heldPrefix: placeholder
+    storedOffset: 0,-1
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketLidBlueTrash
+    - id: FoodSnackFancyBoxBlueOpened
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  name: fancy pastries box
+  parent: FoodSnackBase
+  id: FoodSnackFancyBoxBlueOpened
+  description: An assortment of carefully packaged pastries. A small printed plaque reads "Thank you for your work. A special gift, for a special person".
+  components:
+  - type: FlavorProfile
+    flavors:
+    - fancypastry # must review this taste profile
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: box-blue-open
+  - type: Item
+    heldPrefix: placeholder
+    storedOffset: 0,-1
+  - type: Edible
+    trash:
+    - FoodPacketBoxBlueTrash
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketBoxBlueTrash
+  name: empty box trash
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: box-blue-trash
+  - type: Item
+    inhandVisuals: #must specify folder cause it no worky :(
+      left:
+      - state: placeholder-inhand-left
+        color: "#5193FF"
+      right:
+      - state: placeholder-inhand-right
+        color: "#5193FF"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketLidBlueTrash
+  description: This was torn open with quite some force.
+  name: lid trash
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: lid-blue-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: placeholder-inhand-left
+        color: "#5193FF"
+      right:
+      - state: placeholder-inhand-right
+        color: "#5193FF"
+
+# GENERIC
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackFancyBoxClosed
+  name: fancy pastries box
+  description: Highly regarded as some of the best sweets money can buy. The label reads "Made with all-natural ingredients". The packaging looks expensive.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: box-closed
+  - type: Item
+    heldPrefix: placeholder
+    storedOffset: 0,-1
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketRibbonTrash
+    - id: FoodSnackFancyBox
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackFancyBox
+  name: fancy pastries box
+  description: Highly regarded as some of the best sweets money can buy. The label reads "Made with all-natural ingredients". The packaging looks expensive.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: box
+  - type: Item
+    heldPrefix: placeholder
+    storedOffset: 0,-1
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketLidTrash
+    - id: FoodSnackFancyBoxOpened
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  name: fancy pastries box
+  parent: FoodSnackBase
+  id: FoodSnackFancyBoxOpened
+  description: An assortment of carefully packaged pastries. They all look incredibly tasty.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - fancypastry # must review this taste profile
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: box-open
+  - type: Item
+    heldPrefix: placeholder
+    storedOffset: 0,-1
+  - type: Edible
+    trash:
+    - FoodPacketBoxTrash
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketBoxTrash
+  name: empty box trash
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: box-trash
+  - type: Item
+    inhandVisuals: #must specify folder cause it no worky :(
+      left:
+      - state: placeholder-inhand-left
+        color: "#5193FF"
+      right:
+      - state: placeholder-inhand-right
+        color: "#5193FF"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketLidTrash
+  description: This was torn open with quite some force.
+  name: lid trash
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Consumable/Food/fancy_box.rsi
+    state: lid-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: placeholder-inhand-left
+        color: "#5193FF"
+      right:
+      - state: placeholder-inhand-right
+        color: "#5193FF"

@@ -2,7 +2,12 @@
   id: GetmoreChocolateCorpInventory
   startingInventory:
     FoodSnackRaisins: 3
+    FoodSnackCookies: 2
+    FoodSnackCookiesVanilla: 2
     FoodSnackChocolate: 3
+    FoodSnackChips: 3
+    FoodSnackChipsSmall: 2
+    FoodSnackChipsFingers: 3
     FoodSnackChocolateBerry: 2
     FoodSnackChocolateCaramel: 2
     FoodSnackChipsTubeGreen: 3

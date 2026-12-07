@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "license": "idk",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "box-blue-closed"
+    },
+    {
+      "name": "box-blue"
+    },
+    {
+      "name": "box-blue-open"
+    },
+    {
+      "name": "lid-blue-trash"
+    },
+    {
+      "name": "box-blue-trash"
+    },
+    {
+      "name": "box-closed"
+    },
+    {
+      "name": "box"
+    },
+    {
+      "name": "box-open"
+    },
+    {
+      "name": "lid-trash"
+    },
+    {
+      "name": "box-trash"
+    },
+    {
+      "name": "ribbon-trash"
+    },
+    {
+      "name": "placeholder-inhand-right",
+      "directions": 4
+    },
+    {
+      "name": "placeholder-inhand-left",
+      "directions": 4
+    }
+  ]
+}
