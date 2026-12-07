@@ -47,10 +47,12 @@
   color: "#c52d55"
   roles: !Clear # Security is the only department with a clear hierarchy, so jobs get grouped alphabetically into their strata
   - FunkyCommandant
+  # Answer to the Commandant
   - Detective
-  - FunkyDispatcher
   - FunkyLieutenant
   - Warden
+  # Answer to the last three jobs
+  - FunkyDispatcher
   - SecurityCadet
   - SecurityOfficer
 
