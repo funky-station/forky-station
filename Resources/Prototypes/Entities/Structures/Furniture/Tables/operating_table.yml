@@ -6,6 +6,7 @@
   components:
   - type: Sprite
     sprite: Structures/Furniture/Tables/optable.rsi
+    state: operating_table
     noRot: true
   - type: Icon
     sprite: Structures/Furniture/Tables/optable.rsi
