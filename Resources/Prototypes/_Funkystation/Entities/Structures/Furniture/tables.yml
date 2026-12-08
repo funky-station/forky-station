@@ -48,17 +48,23 @@
       behaviors:
       - !type:SpawnEntitiesBehavior
         spawn:
-          SheetSteelPlank1:
+          SheetSteel1:
             min: 1
             max: 4
       - !type:PlaySoundBehavior
         sound:
           collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Construction
+    graph: TableRound
+    node: tableRound
 
 - type: entity
   parent: BaseMovableSurface
   id: TablePlasticRound
   name: plastic round table
+  description: A round piece of plastic standing on four legs.
   components:
   - type: Sprite
     sprite: _Funkystation/Structures/Furniture/Tables/round.rsi
@@ -81,11 +87,17 @@
       - !type:PlaySoundBehavior
         sound:
           collection: MetalBreak #need to find noises of plastic being broke
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Construction
+    graph: TablePlasticRound
+    node: tablePlasticRound
 
 - type: entity
   parent: BaseMovableSurface
   id: TableWoodRound
   name: wood round table
+  description: A rounded piece of wood standing on four legs.
   components:
   - type: Sprite
     sprite: _Funkystation/Structures/Furniture/Tables/round.rsi
@@ -108,3 +120,8 @@
       - !type:PlaySoundBehavior
         sound:
           collection: WoodDestroy
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Construction
+    graph: TableWoodRound
+    node: tableWoodRound
