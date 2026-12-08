@@ -12,10 +12,10 @@ namespace Content.Server._Impstation.PersonalEconomy;
 /// </summary>
 public sealed class PayrollSystem : EntitySystem
 {
-    [Dependency] private readonly ServerBankingSystem _banking = null!;
-    [Dependency] private readonly IGameTiming _timing = null!;
-    [Dependency] private readonly SharedTransformSystem _xform = null!;
-    [Dependency] private readonly StationRecordsSystem _records = null!;
+    [Dependency] private ServerBankingSystem _banking = null!;
+    [Dependency] private IGameTiming _timing = null!;
+    [Dependency] private SharedTransformSystem _xform = null!;
+    [Dependency] private StationRecordsSystem _records = null!;
 
     public override void Initialize()
     {

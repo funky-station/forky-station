@@ -11,7 +11,7 @@ namespace Content.Client._Impstation.PersonalEconomy;
 
 public sealed class ClientBankingSystem : SharedBankingSystem
 {
-    [Dependency] private readonly IPlayerManager _player = default!;
+    [Dependency] private IPlayerManager _player = default!;
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
 
     private int? _playerPin;

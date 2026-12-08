@@ -16,11 +16,11 @@ namespace Content.Server._Impstation.PersonalEconomy;
 /// </summary>
 public sealed class CurrencyExchangeSystem : EntitySystem
 {
-    [Dependency] private readonly ItemSlotsSystem _itemSlots = null!;
-    [Dependency] private readonly SharedHandsSystem _hands = null!;
-    [Dependency] private readonly StackSystem _stack = null!;
-    [Dependency] private readonly ServerBankingSystem _banking = null!;
-    [Dependency] private readonly SharedStationSystem _station = null!;
+    [Dependency] private ItemSlotsSystem _itemSlots = null!;
+    [Dependency] private SharedHandsSystem _hands = null!;
+    [Dependency] private StackSystem _stack = null!;
+    [Dependency] private ServerBankingSystem _banking = null!;
+    [Dependency] private SharedStationSystem _station = null!;
     [Dependency] private IConfigurationManager _cfg = default!;
 
     private static readonly ProtoId<StackPrototype> Spesos = "Credit";

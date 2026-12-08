@@ -13,8 +13,8 @@ namespace Content.Client._Impstation.PersonalEconomy.UI.POS;
 [GenerateTypedNameReferences]
 public sealed partial class PoSMenu : FancyWindow
 {
-    [Dependency] private readonly IPlayerManager _playerMan = null!;
-    [Dependency] private readonly IEntityManager _entityManager = null!;
+    [Dependency] private IPlayerManager _playerMan = null!;
+    [Dependency] private IEntityManager _entityManager = null!;
 
     public Action<string>? OnNumberEntered;
     public Action? OnClearButtonPressed;

@@ -15,10 +15,10 @@ namespace Content.Client._Impstation.PersonalEconomy.UI.AccountManagement;
 [GenerateTypedNameReferences]
 public sealed partial class AccountManagementMenu : FancyWindow
 {
-    [Dependency] private readonly IEntityManager _entMan = null!;
-    [Dependency] private readonly IPrototypeManager _protoMan = null!;
-    [Dependency] private readonly IGameTiming _timing = null!;
-    [Dependency] private readonly IConfigurationManager _cfg = null!;
+    [Dependency] private IEntityManager _entMan = null!;
+    [Dependency] private IPrototypeManager _protoMan = null!;
+    [Dependency] private IGameTiming _timing = null!;
+    [Dependency] private IConfigurationManager _cfg = null!;
 
     private readonly ClientBankingSystem _banking;
 
