@@ -2,13 +2,14 @@
   id: DiscountDansInventory
   startingInventory:
     FoodSnackCheesie: 3
-    FoodSnackChipsFingers: 3
+    FoodSnackChips: 3
     FoodSnackPizzaPack: 3
+    FoodSnackPizzaVegPack: 3
     FoodSnackPizzaDeluxePack: 2
-    FoodSnackPizzaVegPack: 2
     DrinkEnergyDrinkCan: 4
     FoodSnackPopcorn: 3
     FoodSnackEnergy: 3
+    FoodSnackEnergyBlue: 3
     CigPackMixed: 2
     DiscountDanLighter: 1
   contrabandInventory:

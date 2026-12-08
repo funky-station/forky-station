@@ -156,7 +156,7 @@
   components:
   - type: FlavorProfile
     flavors:
-    - boritos # must review this taste profile
+    - cheaptortilla
   - type: Sprite
     state: chips
   - type: Item
@@ -256,15 +256,15 @@
         color: "#008000"
 
 - type: entity
-  name: Mr. Chip classic tube
+  name: Mr. Chip spicy tube
   parent: FoodSnackBase
   id: FoodSnackChipsTubeGreen
-  description: Mr. Chip's name-brand chips. These look extremely tasty.
+  description: The sector's renowned brand of chips, now in a new flavour!
   components:
   - type: FlavorProfile
     flavors:
       - oily
-      - salty
+      - spicy
       - potatoes
   - type: Sprite
     state: chipstube-green
@@ -275,15 +275,15 @@
     - FoodPacketChipsTubeGreenTrash
 
 - type: entity
-  name: Mr. Chip spicy tube
+  name: Mr. Chip classic tube
   parent: FoodSnackBase
   id: FoodSnackChipsTubeRed
-  description: The sector's renowned brand of chips, now in a new flavour!
+  description: Mr. Chip's name-brand chips. These look extremely tasty.
   components:
   - type: FlavorProfile
     flavors:
     - oily
-    - spicy
+    - salty
     - potatoes
   - type: Sprite
     state: chipstube-red
@@ -478,8 +478,8 @@
 - type: entity
   parent: FoodSnackBase
   id: FoodSnackEnergyBlue
-  name: K-energy Ultimate
-  description: A desperate attempt at rebranding.
+  name: K-energy Ultra bar
+  description: A shining example of product proliferation.
   components:
   - type: Sprite
     state: energybar-blue

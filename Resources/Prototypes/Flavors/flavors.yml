@@ -1504,3 +1504,8 @@
   id: fancypastry
   flavorType: Complex
   description: flavor-complex-fancy-pastry
+
+- type: flavor
+  id: cheaptortilla
+  flavorType: Complex
+  description: flavor-complex-cheap-tortilla-chips
