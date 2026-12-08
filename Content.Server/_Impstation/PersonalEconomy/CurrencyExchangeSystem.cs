@@ -1,10 +1,12 @@
 using Content.Server.Stack;
 using Content.Shared._Impstation.PersonalEconomy.Components;
 using Content.Shared._Impstation.PersonalEconomy.Events;
+using Content.Shared.CCVar;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Stacks;
 using Content.Shared.Station;
+using Robust.Shared.Configuration;
 using Robust.Shared.Prototypes;
 
 namespace Content.Server._Impstation.PersonalEconomy;
@@ -19,6 +21,7 @@ public sealed class CurrencyExchangeSystem : EntitySystem
     [Dependency] private readonly StackSystem _stack = null!;
     [Dependency] private readonly ServerBankingSystem _banking = null!;
     [Dependency] private readonly SharedStationSystem _station = null!;
+    [Dependency] private IConfigurationManager _cfg = default!;
 
     private static readonly ProtoId<StackPrototype> Spesos = "Credit";
     private static readonly ProtoId<StackPrototype> Scrip = "Scrip";
@@ -62,18 +65,22 @@ public sealed class CurrencyExchangeSystem : EntitySystem
         if (!TryGetOutput(stack.StackTypeId, out var output))
             return;
 
+        var rate = _cfg.GetCVar(CCVars.ScripPerSpeso);
+        if (rate <= 0)
+            return;
+
         // tax skimmed off, rest paid out in the other currency at a set rate
         var inputIsScrip = stack.StackTypeId == Scrip;
-        var paid = CurrencyExchangeComponent.ComputeConversion(stack.Count, inputIsScrip, ent.Comp.TaxPercent, ent.Comp.ScripPerSpeso);
+        var paid = CurrencyExchangeComponent.ComputeConversion(stack.Count, inputIsScrip, ent.Comp.TaxPercent, rate);
+        if (paid <= 0)
+            return;
+
         QueueDel(cashUid.Value);
 
         // the skimmed tax, in scrip, goes to the stations pool (everything is valued in scrip there)
-        var inputScrip = inputIsScrip ? stack.Count : stack.Count * ent.Comp.ScripPerSpeso;
-        var paidScrip = inputIsScrip ? paid * ent.Comp.ScripPerSpeso : paid;
-        DepositTaxToStation(ent, inputScrip - paidScrip);
-
-        if (paid <= 0)
-            return;
+        var inputScrip = inputIsScrip ? stack.Count : (long) stack.Count * rate;
+        var paidScrip = inputIsScrip ? (long) paid * rate : paid;
+        DepositTaxToStation(ent, (int) Math.Min(inputScrip - paidScrip, int.MaxValue));
 
         var result = _stack.SpawnNextToOrDrop(paid, output, ent.Owner);
         _hands.PickupOrDrop(args.Actor, result);

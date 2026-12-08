@@ -28,8 +28,6 @@
   description: A fresh bank card, ready to be programmed at an account management console.
   components:
   - type: BankCard
-    startingBalance: 0
-    salary: 0
 
 - type: entity
   name: bank card box

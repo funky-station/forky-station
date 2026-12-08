@@ -1,14 +1,18 @@
 using Content.Client._Impstation.PersonalEconomy.UI;
 using Content.Shared._Impstation.PersonalEconomy.Components;
 using Content.Shared._Impstation.PersonalEconomy.Events;
+using Content.Shared.CCVar;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Stacks;
 using Robust.Client.UserInterface;
+using Robust.Shared.Configuration;
 
 namespace Content.Client._Impstation.PersonalEconomy.BUI;
 
 public sealed class CurrencyExchangeBoundUserInterface : BoundUserInterface
 {
+    [Dependency] private IConfigurationManager _cfg = default!;
+
     private readonly ItemSlotsSystem _itemSlots;
 
     private CurrencyExchangeMenu? _menu;
@@ -38,6 +42,6 @@ public sealed class CurrencyExchangeBoundUserInterface : BoundUserInterface
         if (cashUid == null || !EntMan.TryGetComponent<StackComponent>(cashUid, out var stack))
             return null;
 
-        return (stack.Count, stack.StackTypeId == "Scrip", exchange.TaxPercent, exchange.ScripPerSpeso);
+        return (stack.Count, stack.StackTypeId == "Scrip", exchange.TaxPercent, _cfg.GetCVar(CCVars.ScripPerSpeso));
     }
 }

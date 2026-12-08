@@ -16,15 +16,15 @@ public sealed partial class CurrencyExchangeComponent : Component
     [DataField, AutoNetworkedField]
     public int TaxPercent = 10;
 
-    // how many scrip one speso is worth
-    [DataField, AutoNetworkedField]
-    public int ScripPerSpeso = 30;
-
     public static int ComputeConversion(int count, bool inputIsScrip, int taxPercent, int scripPerSpeso)
     {
+        if (scripPerSpeso <= 0)
+            return 0;
+
         var afterTax = 100 - taxPercent;
-        return inputIsScrip
-            ? count * afterTax / (100 * scripPerSpeso) // scrip 2 spesos
-            : count * scripPerSpeso * afterTax / 100;   // spesos 2 scrip
+        var result = inputIsScrip
+            ? (long) count * afterTax / (100L * scripPerSpeso) // scrip 2 spesos
+            : (long) count * scripPerSpeso * afterTax / 100;   // spesos 2 scrip
+        return (int) Math.Min(result, int.MaxValue);
     }
 }

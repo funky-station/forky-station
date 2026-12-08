@@ -255,11 +255,11 @@ public sealed partial class AccountManagementMenu : FancyWindow
         if (payroll != null && _banking.TryGetAccount(payroll.StationAccount, out var acc))
             balance = acc.Value.Comp.Balance;
 
-        var rate = AccountManagementConsoleComponent.CashoutRate;
+        var rate = _cfg.GetCVar(CCVars.ScripPerSpeso);
         CashOutBalanceLabel.Text = Loc.GetString("nanobank-cash-out-balance", ("balance", $"{balance:n0}"));
         CashOutRateLabel.Text = Loc.GetString("nanobank-cash-out-rate", ("rate", rate));
 
-        var spesos = int.TryParse(CashOutAmountBox.Text, out var amount) && amount > 0
+        var spesos = rate > 0 && int.TryParse(CashOutAmountBox.Text, out var amount) && amount > 0
             ? amount / rate
             : 0;
         CashOutPreviewLabel.Text = Loc.GetString("nanobank-cash-out-preview", ("amount", spesos));

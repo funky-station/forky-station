@@ -7,6 +7,7 @@ using Content.Shared.Access.Systems;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Examine;
 using Content.Shared.Hands.EntitySystems;
+using Content.Shared.Interaction;
 using Content.Shared.Inventory;
 using Content.Shared.PDA;
 using Content.Shared.Popups;
@@ -31,6 +32,7 @@ public abstract partial class SharedBankingSystem : EntitySystem
     [Dependency] private SharedStationSystem _station = default!;
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private SharedInteractionSystem _interaction = default!;
 
     // we dont want command being targetted in this stuff
     private const string CommandDepartment = "Command";
@@ -44,6 +46,8 @@ public abstract partial class SharedBankingSystem : EntitySystem
         SubscribeLocalEvent<BankCardComponent, ExaminedEvent>(OnExamined);
         SubscribeLocalEvent<ATMComponent, InsertCardMessage>(OnInsertCardRequested);
         SubscribeLocalEvent<ATMComponent, EjectCardMessage>(OnEjectCardRequested);
+        SubscribeLocalEvent<ATMComponent, InteractUsingEvent>(OnCardUsedOnAtm, after: [typeof(ItemSlotsSystem)]);
+        SubscribeLocalEvent<PoSSystemComponent, AfterInteractUsingEvent>(OnCardUsedOnPos);
         SubscribeLocalEvent<PoSSystemComponent, PoSTransactionSuccededMessage>(OnTransactionSucceded);
         SubscribeLocalEvent<PoSSystemComponent, PoSTipMessage>(OnTip);
 
@@ -150,6 +154,22 @@ public abstract partial class SharedBankingSystem : EntitySystem
             return;
 
         _itemSlots.TryEjectToHands(ent, slot, args.Actor, excludeUserAudio: true);
+    }
+
+    private void OnCardUsedOnAtm(Entity<ATMComponent> ent, ref InteractUsingEvent args)
+    {
+        if (_itemSlots.GetItemOrNull(ent.Owner, ent.Comp.CardSlotId) != args.Used)
+            return;
+
+        _interaction.InteractionActivate(args.User, ent);
+    }
+
+    private void OnCardUsedOnPos(Entity<PoSSystemComponent> ent, ref AfterInteractUsingEvent args)
+    {
+        if (args.Handled || !args.CanReach || !HasComp<BankCardComponent>(args.Used))
+            return;
+
+        args.Handled = _interaction.InteractionActivate(args.User, ent);
     }
 
     // the console only honors management actions for crew with command access, like the comms console

@@ -77,7 +77,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
         SubscribeLocalEvent<PoSSystemComponent, UnlockPosMessage>(OnUnlockPos);
         SubscribeLocalEvent<PoSSystemComponent, UpdatePoSSettingsMessage>(OnPoSSettingsUpdate);
         SubscribeLocalEvent<PoSSystemComponent, BoundUIClosedEvent>(OnPosUiClosed);
-        SubscribeLocalEvent<PoSSystemComponent, InteractUsingEvent>(OnPosInteractUsing);
+        SubscribeLocalEvent<PoSSystemComponent, InteractUsingEvent>(OnPosInteractUsing, after: [typeof(ItemSlotsSystem)]);
         SubscribeLocalEvent<PoSWiredMessage>(OnSignal);
 
         SubscribeNetworkEvent<RequestBankPinEvent>(OnRequestPin);
@@ -102,11 +102,15 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
             return;
 
         // only convert whole spesos worth, and only debit the scrip actually used
-        var spesos = args.Amount / AccountManagementConsoleComponent.CashoutRate;
+        var rate = _cfg.GetCVar(CCVars.ScripPerSpeso);
+        if (rate <= 0)
+            return;
+
+        var spesos = args.Amount / rate;
         if (spesos <= 0)
             return;
 
-        var scripUsed = spesos * AccountManagementConsoleComponent.CashoutRate;
+        var scripUsed = spesos * rate;
         if (account.Value.Comp.Balance < scripUsed)
             return;
 
@@ -378,11 +382,11 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
         return _salaryByJob.GetValueOrDefault(jobId);
     }
 
-    public AccountNumber CreateCardAccount(Entity<BankCardComponent> card, string name)
+    public AccountNumber CreateCardAccount(Entity<BankCardComponent> card, string name, int salary)
     {
         var account = CreateNewAccount(name, ResolveAccountParent(card));
-        SetAccountSalary(account.Comp.AccountNumber, card.Comp.Salary);
-        SetAccountBalance(account.Comp.AccountNumber, card.Comp.StartingBalance);
+        SetAccountSalary(account.Comp.AccountNumber, salary);
+        SetAccountBalance(account.Comp.AccountNumber, salary * card.Comp.StartingPaychecks);
         UpdateCardDetails(card, account.Comp.AccountNumber);
         return account.Comp.AccountNumber;
     }

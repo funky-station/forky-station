@@ -231,9 +231,7 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
 
         if (bankCard is { } realCardRealTrue)
         {
-            var accountNumber = _banking.CreateCardAccount(realCardRealTrue, characterName);
-
-            _banking.SetAccountSalary(accountNumber, _banking.GetSalaryForJob(jobPrototype.ID));
+            var accountNumber = _banking.CreateCardAccount(realCardRealTrue, characterName, _banking.GetSalaryForJob(jobPrototype.ID));
 
             if (TryGetPrimaryDepartment(jobPrototype.ID, out var department, out var isCommand))
                 _banking.SetAccountDepartment(accountNumber, department, isCommand);

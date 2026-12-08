@@ -18,15 +18,7 @@ public sealed partial class BankCardComponent : Component
     [DataField]
     public LocId NamedLocId = "bank-card-name";
 
-    /// <summary>
-    /// Here as it's the easiest way to set a starting value per-job, like with IDs
-    /// </summary>
+    // so we take base pay and multiply by this number to get starting bal
     [DataField]
-    public int StartingBalance = 10000;
-
-    /// <summary>
-    /// Here as it's the easiest way to set a starting value per-job, like with IDs
-    /// </summary>
-    [DataField]
-    public int Salary = 500;
+    public int StartingPaychecks = 3;
 }

@@ -15,4 +15,7 @@ public sealed partial class CCVars
     /// </summary>
     public static readonly CVarDef<float> PosTax =
         CVarDef.Create("economy.pos_tax", 4.95f, CVar.REPLICATED);
+
+    public static readonly CVarDef<int> ScripPerSpeso =
+        CVarDef.Create("economy.scrip_per_speso", 1500, CVar.REPLICATED);
 }

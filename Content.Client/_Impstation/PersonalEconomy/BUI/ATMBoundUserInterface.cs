@@ -46,7 +46,7 @@ public sealed class ATMBoundUserInterface : BoundUserInterface
         {
             _pendingPinAction = pin => SendPredictedMessage(new WithdrawMessage(amount, pin));
             _pinMenu.Reset();
-            _pinMenu.Open();
+            _pinMenu.OpenCentered();
         };
 
         _transactionMenu = new TransactionMenu();
@@ -101,7 +101,7 @@ public sealed class ATMBoundUserInterface : BoundUserInterface
             var reason = _transactionMenu.TransferReasonBox.Text;
             _pendingPinAction = pin => SendPredictedMessage(new RequestTransactionMessage(recipient, amount, reason, pin));
             _pinMenu.Reset();
-            _pinMenu.Open();
+            _pinMenu.OpenCentered();
 
             //finally, close the menu after a theoretically successful transaction
             _transactionMenu.Close();
