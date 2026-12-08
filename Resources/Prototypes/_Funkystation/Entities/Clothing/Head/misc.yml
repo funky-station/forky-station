@@ -41,9 +41,12 @@
   parent: ClothingHeadBase
   id: FunkyClothingHeadMirrorHelm
   name: mirror helm
-  description: A hat made of mirrors
+  description: A hat made of mirrors.
   components:
   - type: Sprite
     sprite: _Funkystation/Clothing/Head/Misc/mirrorhelm.rsi
   - type: Clothing
     sprite: _Funkystation/Clothing/Head/Misc/mirrorhelm.rsi
+  - type: Tag # to ignore the chameleon whitelist
+    tags:
+    - ClothMade
