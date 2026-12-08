@@ -4,9 +4,10 @@
   salary: 50
   roles:
   - CargoTechnician
+  - FunkyCourier
   - SalvageSpecialist
   - Bartender
-  - Boxer
+  - Botanist
   - Chaplain
   - Chef
   - Clown
@@ -16,9 +17,7 @@
   - Mime
   - Musician
   - Reporter
-  - Zookeeper
   - ServiceWorker
-  - PartyMaker
   - TechnicalAssistant
   - ResearchAssistant
   - MedicalIntern
@@ -34,7 +33,6 @@
   - Psychologist
   - Paramedic
   - Scientist
-  - Roboticist
 
 - type: paymentSalary
   id: HazardSalary
@@ -42,7 +40,6 @@
   roles:
   - SalvageSpecialist
   - Clown
-  - Zookeeper
   - TechnicalAssistant
   - AtmosphericTechnician
   - StationEngineer
@@ -52,10 +49,10 @@
   - SecurityOfficer
   - Detective
   - Warden
-  - SecurityClown
+  - FunkyCommandant
+  - FunkyLieutenant
   - HeadOfSecurity
   - Scientist
-  - Roboticist
   - ResearchAssistant
   - ResearchDirector
   - Captain
@@ -67,6 +64,17 @@
   - SecurityCadet
   - SecurityOfficer
   - Detective
+  - Warden
+  - FunkyCommandant
+  - FunkyLieutenant
+  - FunkyDispatcher
+
+- type: paymentSalary
+  id: SecurityLeadSalary
+  salary: 50
+  roles:
+  - FunkyCommandant
+  - FunkyLieutenant
 
 - type: paymentSalary
   id: CommandSalary
@@ -77,14 +85,15 @@
   - ChiefEngineer
   - ChiefMedicalOfficer
   - HeadOfPersonnel
-  - CommandMaid
-  - BlueshieldOfficer
-  - InternalAffairsAgent
+  - Quartermaster
+  - FunkyCorporateLiaison
+  - FunkyExecutiveOfficer
+  - FunkyHospitalityDirector
+  - FunkyInternalAffairsAgent
 
 - type: paymentSalary
   id: CeoSalary
   salary: 400
   roles:
   - Captain
-  - NanotrasenRepresentative
-  - Magistrate
+  - FunkyMagistrate
