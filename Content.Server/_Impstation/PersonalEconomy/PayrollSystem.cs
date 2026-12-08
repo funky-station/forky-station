@@ -1,4 +1,3 @@
-using Content.Server.Chat.Systems;
 using Content.Shared._Impstation.PersonalEconomy.Components;
 using Content.Shared.CriminalRecords;
 using Content.Shared.Security;
@@ -16,7 +15,6 @@ public sealed class PayrollSystem : EntitySystem
     [Dependency] private readonly ServerBankingSystem _banking = null!;
     [Dependency] private readonly IGameTiming _timing = null!;
     [Dependency] private readonly SharedTransformSystem _xform = null!;
-    [Dependency] private readonly ChatSystem _chat = null!;
     [Dependency] private readonly StationRecordsSystem _records = null!;
 
     public override void Initialize()
@@ -113,9 +111,6 @@ public sealed class PayrollSystem : EntitySystem
 
             _banking.TryMakeTransaction(station.Comp.StationAccount, comp.AccountNumber, comp.Salary, Loc.GetString("nanobank-salary-reason"));
         }
-
-        //"Station" sender renders as a station announcement rather than a Central Command one
-        _chat.DispatchStationAnnouncement(station.Owner, Loc.GetString("nanobank-payout-announcement"), Loc.GetString("nanobank-payout-sender"));
     }
 
     // pay is withheld for manually-suspended accounts and for wanted/detained crew

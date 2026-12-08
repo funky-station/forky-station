@@ -145,8 +145,6 @@ nanobank-withheld = Withheld
 nanobank-withheld-reason = Withheld: {$reason}
 nanobank-withheld-wanted = Wanted
 nanobank-withheld-detained = Detained
-nanobank-payout-announcement = Pay is out! Check your salaries for correct amounts.
-nanobank-payout-sender = Station
 
 #currency exchange
 currency-exchange-window-title = Currency Exchange

@@ -10,7 +10,7 @@ namespace Content.Shared._Impstation.PersonalEconomy.Components;
 /// This stores the destination account, charge & reason for a PoS system.
 /// </summary>
 [RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
-public sealed partial class PosSystemComponent : Component
+public sealed partial class PoSSystemComponent : Component
 {
     [AutoNetworkedField]
     public AccountNumber OwnerAccount = 0;

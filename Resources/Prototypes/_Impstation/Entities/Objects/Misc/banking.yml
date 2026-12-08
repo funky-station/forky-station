@@ -28,7 +28,6 @@
   description: A fresh bank card, ready to be programmed at an account management console.
   components:
   - type: BankCard
-    autoCreateAccount: false
     startingBalance: 0
     salary: 0
 
@@ -64,20 +63,14 @@
   description: It's called that on purpose now
   components:
   - type: Sprite
+    sprite: _Impstation/Structures/Machines/atm.rsi
     layers:
     - map: ["computerLayerBody"]
-      state: computer
-      sprite: _Impstation/Structures/Machines/computers.rsi
-    - map: ["computerLayerKeyboard"]
-      state: generic_keyboard
-      sprite: _Impstation/Structures/Machines/computers.rsi
+      state: "off"
     - map: ["computerLayerScreen"]
-      state: solar_screen
-    - map: ["computerLayerKeys"]
-      state: generic_keys
+      state: normal-unshaded
     - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
-      state: generic_panel_open
-      sprite: _Impstation/Structures/Machines/computers.rsi
+      state: panel
   - type: ActivatableUI
     key: enum.ATMUIKey.Key
     singleUser: true
@@ -112,17 +105,15 @@
     layers:
     - map: ["computerLayerBody"]
       state: computer
-      sprite: _Impstation/Structures/Machines/computers.rsi
     - map: ["computerLayerKeyboard"]
       state: generic_keyboard
-      sprite: _Impstation/Structures/Machines/computers.rsi
     - map: ["computerLayerScreen"]
-      state: allocate
+      state: account
+      sprite: _Impstation/Structures/Machines/computers.rsi
     - map: ["computerLayerKeys"]
       state: generic_keys
     - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
       state: generic_panel_open
-      sprite: _Impstation/Structures/Machines/computers.rsi
   - type: ActivatableUI
     key: enum.AccountManagementUIKey.Key
     singleUser: true
@@ -159,17 +150,14 @@
     layers:
     - map: ["computerLayerBody"]
       state: computer
-      sprite: _Impstation/Structures/Machines/computers.rsi
     - map: ["computerLayerKeyboard"]
       state: generic_keyboard
-      sprite: _Impstation/Structures/Machines/computers.rsi
     - map: ["computerLayerScreen"]
       state: solar_screen
     - map: ["computerLayerKeys"]
       state: generic_keys
     - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
       state: generic_panel_open
-      sprite: _Impstation/Structures/Machines/computers.rsi
   - type: ActivatableUI
     key: enum.CurrencyExchangeUIKey.Key
     singleUser: true
@@ -196,15 +184,15 @@
 
 - type: entity
   parent: BaseItem
-  id: POSSystem
+  id: PoSSystem
   name: payment square
   description: Historians believe these were invented largely to assist with scams and bribery. Nanotrasen continues this proud tradition, in the name of historical preservation.
   components:
   - type: Sprite
-    sprite: Objects/Tools/hand_labeler.rsi
-    state: hand_labeler
+    sprite: _Impstation/Objects/Economy/pay-square.rsi
+    state: icon
   - type: Item
-    sprite: Objects/Tools/hand_labeler.rsi
+    sprite: _Impstation/Objects/Economy/pay-square.rsi
     storedRotation: -90
   - type: UseDelay
     delay: 0.5
@@ -215,7 +203,7 @@
   - type: UserInterface
     interfaces:
       enum.POSUIKey.Key:
-        type: POSBoundUserInterface
+        type: PoSBoundUserInterface
   - type: DeviceNetwork
     deviceNetId: Wireless
   - type: DeviceLinkSource
@@ -224,7 +212,7 @@
     - POSTransactionFailed
   - type: WirelessNetworkConnection
     range: 200
-  - type: PosSystem
+  - type: PoSSystem
   - type: PhysicalComposition
 
 - type: entity
@@ -269,7 +257,7 @@
     - type: EntityTableContainerFill
       containers:
         storagebase:
-          id: POSSystem
+          id: PoSSystem
           amount: 4
     - type: Sprite
       layers:

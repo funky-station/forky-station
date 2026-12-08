@@ -44,8 +44,8 @@ public abstract partial class SharedBankingSystem : EntitySystem
         SubscribeLocalEvent<BankCardComponent, ExaminedEvent>(OnExamined);
         SubscribeLocalEvent<ATMComponent, InsertCardMessage>(OnInsertCardRequested);
         SubscribeLocalEvent<ATMComponent, EjectCardMessage>(OnEjectCardRequested);
-        SubscribeLocalEvent<PosSystemComponent, PoSTransactionSuccededMessage>(OnTransactionSucceded);
-        SubscribeLocalEvent<PosSystemComponent, PoSTipMessage>(OnTip);
+        SubscribeLocalEvent<PoSSystemComponent, PoSTransactionSuccededMessage>(OnTransactionSucceded);
+        SubscribeLocalEvent<PoSSystemComponent, PoSTipMessage>(OnTip);
 
         SubscribeLocalEvent<AccountManagementConsoleComponent, SetAccountStatusMessage>(OnSetAccountStatus);
         SubscribeLocalEvent<AccountManagementConsoleComponent, SetAccountSalaryMessage>(OnSetAccountSalary);
@@ -82,7 +82,7 @@ public abstract partial class SharedBankingSystem : EntitySystem
         _accountsByNumber[ent.Comp.AccountNumber] = ent;
     }
 
-    private void OnTransactionSucceded(Entity<PosSystemComponent> ent, ref PoSTransactionSuccededMessage args)
+    private void OnTransactionSucceded(Entity<PoSSystemComponent> ent, ref PoSTransactionSuccededMessage args)
     {
         //customer pays with the card in their hand. they must cover the subtotal plus tax
         var tax = PosTaxFor(ent.Comp);
@@ -99,7 +99,7 @@ public abstract partial class SharedBankingSystem : EntitySystem
         SignalPosTransaction(ent, success);
     }
 
-    private void OnTip(Entity<PosSystemComponent> ent, ref PoSTipMessage args)
+    private void OnTip(Entity<PoSSystemComponent> ent, ref PoSTipMessage args)
     {
         if (args.Amount <= 0 || !TryGetHeldCard(args.Actor, out var card))
             return;
@@ -114,9 +114,9 @@ public abstract partial class SharedBankingSystem : EntitySystem
         return (int) MathF.Round(subtotal * _cfg.GetCVar(CCVars.PosTax) / 100f);
     }
 
-    public int PosTaxFor(PosSystemComponent pos)
+    public int PosTaxFor(PoSSystemComponent poS)
     {
-        return pos.StationLinked ? 0 : PosTaxFor(pos.Amount);
+        return poS.StationLinked ? 0 : PosTaxFor(poS.Amount);
     }
 
     protected bool TryGetStationScripAccount(EntityUid pos, out AccountNumber account)
@@ -130,7 +130,7 @@ public abstract partial class SharedBankingSystem : EntitySystem
         return true;
     }
 
-    private void SignalPosTransaction(Entity<PosSystemComponent> ent, bool success)
+    private void SignalPosTransaction(Entity<PoSSystemComponent> ent, bool success)
     {
         RaiseLocalEvent(new PoSWiredMessage(ent, success));
     }
@@ -180,10 +180,10 @@ public abstract partial class SharedBankingSystem : EntitySystem
 
     private void OnGrantBonus(Entity<AccountManagementConsoleComponent> ent, ref GrantAccountBonusMessage args)
     {
-        if (!ConsoleAllowed(ent, args.Actor))
+        if (!ConsoleAllowed(ent, args.Actor) || !TryGetStationScripAccount(ent, out var station))
             return;
 
-        GrantBonus(args.Account, args.Amount);
+        GrantBonus(station, args.Account, args.Amount);
     }
 
     private void OnConsoleInsertCard(Entity<AccountManagementConsoleComponent> ent, ref InsertCardMessage args)
@@ -236,14 +236,24 @@ public abstract partial class SharedBankingSystem : EntitySystem
 
     private void OnGrantDepartmentBonus(Entity<AccountManagementConsoleComponent> ent, ref GrantDepartmentBonusMessage args)
     {
-        if (!ConsoleAllowed(ent, args.Actor) || args.Amount <= 0)
+        if (!ConsoleAllowed(ent, args.Actor) || args.Amount <= 0 || !TryGetStationScripAccount(ent, out var station))
             return;
 
+        var recipients = new List<AccountNumber>();
         var query = EntityQueryEnumerator<BankAccountComponent>();
         while (query.MoveNext(out _, out var comp))
         {
-            if (comp.Department == args.Department)
-                GrantBonus(comp.AccountNumber, args.Amount);
+            if (comp.Department == args.Department && comp.AccountNumber != station)
+                recipients.Add(comp.AccountNumber);
+        }
+
+        if (!TryGetAccount(station, out var stationAccount)
+            || stationAccount.Value.Comp.Balance < (long) args.Amount * recipients.Count)
+            return;
+
+        foreach (var recipient in recipients)
+        {
+            GrantBonus(station, recipient, args.Amount);
         }
     }
 
@@ -293,13 +303,15 @@ public abstract partial class SharedBankingSystem : EntitySystem
 
     public bool TryMakeTransaction(AccountNumber sender, AccountNumber recipient, int amount, string reason, string? recipientNameOverride = null)
     {
-        //todo need to do something for if a transaction becomes invalid after a client confirms it
+        // a transaction should be ok after (there might be the rare possibility that money is withdrawn twice for 2
+        // different transactions, and that leaves the account at 0
+        
+        // future update would be letting the balance just go negative
         if (!VerifyTransaction(sender, recipient, amount))
             return false;
 
         MakeTransaction(sender, recipient, amount, reason, recipientNameOverride);
         return true;
-
     }
 
     private bool VerifyTransaction(AccountNumber sender, AccountNumber recipient, int amount)
@@ -427,13 +439,9 @@ public abstract partial class SharedBankingSystem : EntitySystem
     }
 
     // adds funds to an account and logs it. used by the console for one-off bonuses
-    public virtual void GrantBonus(AccountNumber accessNumber, int amount)
+    public virtual void GrantBonus(AccountNumber station, AccountNumber recipient, int amount)
     {
-        if (amount <= 0 || !TryGetAccount(accessNumber, out var account))
-            return;
-
-        account.Value.Comp.Balance += amount;
-        AddTransaction(account.Value, Loc.GetString("nanobank-station-bank"), amount, 0, Loc.GetString("nanobank-bonus-reason"));
+        TryMakeTransaction(station, recipient, amount, Loc.GetString("nanobank-bonus-reason"));
     }
 
     // shows a withheld deposit

@@ -218,20 +218,6 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
             _cardSystem.TryChangeJobIcon(cardId, jobIcon, card);
 
         //imp edit start - set up bank cards for players that spawn with PDAs
-        //I only want to give bank cards set up here an account automatically, other cards should need to be activated by the HoP
-        //why is this so evil
-        //<star wars opening text crawl music>
-        //todo split this out into a single method call
-        //todo this kinda really sucks, I don't like that it just doesn't work for ppl not spawned by spawning in at the station aaeugh
-        //todo move all of this logic out into comp init / map init?
-        //put starting balance & salary into there
-        //basically, I need to get the job proto / starting gear that an ent was spawned with after it's been spawned
-        //or am I fine with economy stuff only applying to people spawned on the station?
-        //ok - thought 2 - make the bank cards get spawned like Id cards using the wierd yaml datafield, then PDAs that don't need cards won't spawn with them
-        //use card prototypes to determine starting money and all that, mess with things with traits here
-        //card prototypes let me do cute dept-branded cards, which is fun
-        //still not entirely sure how things will get the right name for visitors etc etc, but maybe it'll just work out? hopefully? probably?
-        //something something 1-2 TC disposable agent card for nukies, etc etc
         Entity<BankCardComponent>? bankCard = null;
         if (pdaComponent?.BankCardSlot?.ContainerSlot?.ContainedEntity is { } containedCard
             && TryComp<BankCardComponent>(containedCard, out var containedComp))
@@ -245,17 +231,12 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
 
         if (bankCard is { } realCardRealTrue)
         {
-            var bankCardComp = realCardRealTrue.Comp;
-            _banking.SetAccountName(bankCardComp.AccountNumber, characterName);
-            _banking.UpdateCardDetails(realCardRealTrue, bankCardComp.AccountNumber);
+            var accountNumber = _banking.CreateCardAccount(realCardRealTrue, characterName);
 
-            // salary comes from job PaymentSalaryPrototype entries rather than a flat val
-            _banking.SetAccountSalary(bankCardComp.AccountNumber, _banking.GetSalaryForJob(jobPrototype.ID));
+            _banking.SetAccountSalary(accountNumber, _banking.GetSalaryForJob(jobPrototype.ID));
 
-            // we can easily group accounts by this manner, since theres no easy way
-            // to track what job a player currently has. maybe make that editable thru hop?
             if (TryGetPrimaryDepartment(jobPrototype.ID, out var department, out var isCommand))
-                _banking.SetAccountDepartment(bankCardComp.AccountNumber, department, isCommand);
+                _banking.SetAccountDepartment(accountNumber, department, isCommand);
         }
         //imp edit end
 

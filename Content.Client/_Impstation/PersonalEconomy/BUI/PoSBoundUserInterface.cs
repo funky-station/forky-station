@@ -7,14 +7,14 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client._Impstation.PersonalEconomy.BUI;
 
-public sealed class POSBoundUserInterface : BoundUserInterface
+public sealed class PoSBoundUserInterface : BoundUserInterface
 {
     private readonly ClientBankingSystem _banking;
     private readonly IConfigurationManager _cfg;
     private PoSMenu? _menu;
     private TipMenu? _tipMenu;
 
-    public POSBoundUserInterface(EntityUid owner, Enum uiKey) : base(owner, uiKey)
+    public PoSBoundUserInterface(EntityUid owner, Enum uiKey) : base(owner, uiKey)
     {
         _banking = EntMan.System<ClientBankingSystem>();
         _cfg = IoCManager.Resolve<IConfigurationManager>();
@@ -24,7 +24,7 @@ public sealed class POSBoundUserInterface : BoundUserInterface
     {
         base.Open();
 
-        var comp = EntMan.GetComponent<PosSystemComponent>(Owner);
+        var comp = EntMan.GetComponent<PoSSystemComponent>(Owner);
 
         _menu = this.CreateWindow<PoSMenu>();
 
@@ -36,7 +36,7 @@ public sealed class POSBoundUserInterface : BoundUserInterface
 
         _menu.OnClearButtonPressed += () =>
         {
-            if (IsSetUp(EntMan.GetComponent<PosSystemComponent>(Owner)))
+            if (IsSetUp(EntMan.GetComponent<PoSSystemComponent>(Owner)))
                 ShowCustomerBox();
         };
     }
@@ -54,12 +54,12 @@ public sealed class POSBoundUserInterface : BoundUserInterface
             _tipMenu?.Close();
     }
 
-    private static bool IsSetUp(PosSystemComponent comp)
+    private static bool IsSetUp(PoSSystemComponent comp)
     {
         return comp.RecipientAccount != 0 && comp.Amount > 0;
     }
 
-    private bool IsOwner(PosSystemComponent comp)
+    private bool IsOwner(PoSSystemComponent comp)
     {
         // owner must be holding their card to access the settings view
         return comp.OwnerAccount != 0 && _banking.LocalHoldsAccount(comp.OwnerAccount.Number);
@@ -68,7 +68,7 @@ public sealed class POSBoundUserInterface : BoundUserInterface
     // this is what the owner of the keypad sees
     private void ShowLockBox()
     {
-        var claimed = EntMan.GetComponent<PosSystemComponent>(Owner).OwnerAccount != 0;
+        var claimed = EntMan.GetComponent<PoSSystemComponent>(Owner).OwnerAccount != 0;
         _menu!.CreateLockBox(claimed);
         _menu.OnNumberEntered = s =>
         {
@@ -89,7 +89,7 @@ public sealed class POSBoundUserInterface : BoundUserInterface
 
     private void OnCustomerAccountEntered(string s)
     {
-        var comp = EntMan.GetComponent<PosSystemComponent>(Owner);
+        var comp = EntMan.GetComponent<PoSSystemComponent>(Owner);
         if (!IsSetUp(comp))
             return;
 
@@ -106,7 +106,7 @@ public sealed class POSBoundUserInterface : BoundUserInterface
         ShowPaymentBox(comp, customerAccount);
     }
 
-    private void ShowPaymentBox(PosSystemComponent comp, int customerAccount)
+    private void ShowPaymentBox(PoSSystemComponent comp, int customerAccount)
     {
         var box = _menu!.CreatePaymentBox();
         //just assume that the bank account will not be null at this point. god help me for when I get around to deleting accounts (:
@@ -136,7 +136,7 @@ public sealed class POSBoundUserInterface : BoundUserInterface
 
     private void ShowSetupBox()
     {
-        var comp = EntMan.GetComponent<PosSystemComponent>(Owner);
+        var comp = EntMan.GetComponent<PoSSystemComponent>(Owner);
         var box = _menu!.CreateSetupBox();
         _menu.OnNumberEntered = null;
 

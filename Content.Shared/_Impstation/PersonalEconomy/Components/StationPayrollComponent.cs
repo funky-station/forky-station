@@ -12,7 +12,7 @@ public sealed partial class StationPayrollComponent : Component
     /// How long between payout cycles.
     /// </summary>
     [DataField, AutoNetworkedField]
-    public TimeSpan PayoutInterval = TimeSpan.FromMinutes(10);
+    public TimeSpan PayoutInterval = TimeSpan.FromMinutes(20);
 
     /// <summary>
     /// Time till next payout.

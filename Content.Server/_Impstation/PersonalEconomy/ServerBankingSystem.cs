@@ -66,7 +66,6 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
     {
         base.Initialize();
 
-        SubscribeLocalEvent<BankCardComponent, ComponentInit>(OnComponentInit);
         // after StationRecordsSystem so the record key is already stamped onto the PDA
         SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnPlayerSpawnComplete, after: [typeof(StationRecordsSystem)]);
 
@@ -75,10 +74,10 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
         SubscribeLocalEvent<ATMComponent, RequestTransactionMessage>(OnTransferRequested);
         SubscribeLocalEvent<AccountManagementConsoleComponent, ConvertStationScripMessage>(OnConvertStationScrip);
         SubscribeLocalEvent<AccountManagementConsoleComponent, CreateBusinessAccountMessage>(OnCreateBusinessAccount);
-        SubscribeLocalEvent<PosSystemComponent, UnlockPosMessage>(OnUnlockPos);
-        SubscribeLocalEvent<PosSystemComponent, UpdatePoSSettingsMessage>(OnPoSSettingsUpdate);
-        SubscribeLocalEvent<PosSystemComponent, BoundUIClosedEvent>(OnPosUiClosed);
-        SubscribeLocalEvent<PosSystemComponent, InteractUsingEvent>(OnPosInteractUsing);
+        SubscribeLocalEvent<PoSSystemComponent, UnlockPosMessage>(OnUnlockPos);
+        SubscribeLocalEvent<PoSSystemComponent, UpdatePoSSettingsMessage>(OnPoSSettingsUpdate);
+        SubscribeLocalEvent<PoSSystemComponent, BoundUIClosedEvent>(OnPosUiClosed);
+        SubscribeLocalEvent<PoSSystemComponent, InteractUsingEvent>(OnPosInteractUsing);
         SubscribeLocalEvent<PoSWiredMessage>(OnSignal);
 
         SubscribeNetworkEvent<RequestBankPinEvent>(OnRequestPin);
@@ -136,7 +135,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
     }
 
     // first valid unlock claims the pos system for that account
-    private void OnUnlockPos(Entity<PosSystemComponent> ent, ref UnlockPosMessage args)
+    private void OnUnlockPos(Entity<PoSSystemComponent> ent, ref UnlockPosMessage args)
     {
         AccountNumber ownerToCheck;
         if (ent.Comp.OwnerAccount.Number == 0)
@@ -166,7 +165,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
         _ui.ServerSendUiMessage(ent.Owner, POSUIKey.Key, new PosUnlockedMessage(), args.Actor);
     }
 
-    private void OnPoSSettingsUpdate(Entity<PosSystemComponent> ent, ref UpdatePoSSettingsMessage args)
+    private void OnPoSSettingsUpdate(Entity<PoSSystemComponent> ent, ref UpdatePoSSettingsMessage args)
     {
         if (ent.Comp.UnlockedBy != args.Actor || args.Amount < 0)
             return;
@@ -186,13 +185,13 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
         Dirty(ent);
     }
 
-    private void OnPosUiClosed(Entity<PosSystemComponent> ent, ref BoundUIClosedEvent args)
+    private void OnPosUiClosed(Entity<PoSSystemComponent> ent, ref BoundUIClosedEvent args)
     {
         if (ent.Comp.UnlockedBy == args.Actor)
             ent.Comp.UnlockedBy = null;
     }
 
-    private void OnPosInteractUsing(Entity<PosSystemComponent> ent, ref InteractUsingEvent args)
+    private void OnPosInteractUsing(Entity<PoSSystemComponent> ent, ref InteractUsingEvent args)
     {
         if (args.Handled || ent.Comp.OwnerAccount.Number != 0)
             return;
@@ -379,23 +378,13 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
         return _salaryByJob.GetValueOrDefault(jobId);
     }
 
-    //todo should this be a different event?
-    private void OnComponentInit(Entity<BankCardComponent> ent, ref ComponentInit args)
+    public AccountNumber CreateCardAccount(Entity<BankCardComponent> card, string name)
     {
-        // blank cards stay account-less until written at a console
-        if (!ent.Comp.AutoCreateAccount)
-            return;
-
-        SetupID(ent);
-    }
-
-    private void SetupID(Entity<BankCardComponent> ent)
-    {
-        var account = CreateNewAccount("Unknown", ResolveAccountParent(ent));
-        ent.Comp.AccountNumber = account.Comp.AccountNumber;
-        SetAccountSalary(account.Comp.AccountNumber, ent.Comp.Salary);
-        SetAccountBalance(account.Comp.AccountNumber, ent.Comp.StartingBalance);
-        Dirty(ent);
+        var account = CreateNewAccount(name, ResolveAccountParent(card));
+        SetAccountSalary(account.Comp.AccountNumber, card.Comp.Salary);
+        SetAccountBalance(account.Comp.AccountNumber, card.Comp.StartingBalance);
+        UpdateCardDetails(card, account.Comp.AccountNumber);
+        return account.Comp.AccountNumber;
     }
 
     // accounts get parented to the station so they're cleaned up with it

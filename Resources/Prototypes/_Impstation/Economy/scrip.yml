@@ -20,15 +20,14 @@
     baseLayer: base
     layerStates:
     - scrip
-    - scrip_10
-    - scrip_100
     - scrip_500
     - scrip_1000
+    - scrip_2500
     - scrip_5000
     - scrip_10000
     layerFunction: Threshold
   - type: StackLayerThreshold
-    thresholds: [10, 100, 500, 1000, 5000, 10000]
+    thresholds: [500, 1000, 2500, 5000, 10000]
   - type: Sprite
     sprite: _Impstation/Objects/Economy/scrip.rsi
     state: scrip
