@@ -1,5 +1,5 @@
 - type: constructionGraph
-  id: SharpsBinGraph
+  id: FunkySharpsBinGraph
   start: start
   graph:
   - node: start
@@ -11,7 +11,7 @@
         doAfter: 2.0
 
   - node: bin
-    entity: SharpsBin
+    entity: FunkySharpsBin
     edges:
     - to: start
       completed:
