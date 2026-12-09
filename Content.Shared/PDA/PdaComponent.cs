@@ -40,7 +40,7 @@ namespace Content.Shared.PDA
         public ProtoId<AlertLevelPrototype>? StationAlertLevel;
         [ViewVariables] public Color StationAlertColor = Color.White;
 
-        //imp edit below for bank cards
+        // funky edit start - bank cards
         public const string PdaBankCardSlotId = "PDA-bank-card";
         [DataField]
         public ItemSlot? BankCardSlot;
@@ -48,5 +48,6 @@ namespace Content.Shared.PDA
         //see above for the ID card stuff
         [DataField]
         public EntProtoId? BankCard;
+        // funky edit end
     }
 }

@@ -1,5 +1,4 @@
 using Content.Server._Impstation.PersonalEconomy;
-using Content.Server._Impstation.PersonalEconomy;
 using Content.Server.Access.Systems;
 using Content.Server.Humanoid;
 using Content.Server.Mind;
@@ -47,7 +46,7 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
     [Dependency] private MetaDataSystem _metaSystem = default!;
     [Dependency] private PdaSystem _pdaSystem = default!;
     [Dependency] private MindSystem _mindSystem = default!;
-    [Dependency] private ServerBankingSystem _banking = default!;
+    [Dependency] private ServerBankingSystem _banking = default!; // funky
 
     protected override bool DeferMissingSlotStorage => true; // funky, see SharedStationSpawningSystem
 
@@ -196,10 +195,7 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
     /// <param name="characterName">Character name to use for the ID.</param>
     /// <param name="jobPrototype">Job prototype to use for the PDA and ID.</param>
     /// <param name="station">The station this player is being spawned on.</param>
-    public void SetPdaAndIdCardData(EntityUid entity,
-        string characterName,
-        JobPrototype jobPrototype,
-        EntityUid? station)
+    public void SetPdaAndIdCardData(EntityUid entity, string characterName, JobPrototype jobPrototype, EntityUid? station)
     {
         if (!InventorySystem.TryGetSlotEntity(entity, "id", out var idUid))
             return;
@@ -217,7 +213,7 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
         if (ProtoMan.Resolve(jobPrototype.Icon, out var jobIcon))
             _cardSystem.TryChangeJobIcon(cardId, jobIcon, card);
 
-        //imp edit start - set up bank cards for players that spawn with PDAs
+        // funky edit start - set up bank cards for players that spawn with PDAs
         Entity<BankCardComponent>? bankCard = null;
         if (pdaComponent?.BankCardSlot?.ContainerSlot?.ContainedEntity is { } containedCard
             && TryComp<BankCardComponent>(containedCard, out var containedComp))
@@ -236,7 +232,7 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
             if (TryGetPrimaryDepartment(jobPrototype.ID, out var department, out var isCommand))
                 _banking.SetAccountDepartment(accountNumber, department, isCommand);
         }
-        //imp edit end
+        // funky edit end
 
         var extendedAccess = false;
         if (station != null)
