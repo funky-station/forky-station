@@ -1,0 +1,21 @@
+- type: entityTable
+  id: ForkyGreenerGameRulesTable # All the tables with the things that can happen in ForkyGreener
+  table: !type:AllSelector
+    children:
+    - !type:NestedSelector
+      tableId: BasicCalmEventsTable
+    - !type:NestedSelector
+      tableId: CargoGiftsTable
+    - !type:NestedSelector
+      tableId: CalmPestEventsTable
+    - !type:NestedSelector
+      tableId: SpicyPestEventsTable
+
+- type: entity
+  id: ForkyGreenerEventScheduler # The event scheduler used in forkygreener
+  parent: BaseGameRule
+  components:
+  - type: BasicStationEventScheduler
+    scheduledGameRules: !type:NestedSelector
+      tableId: ForkyGreenerGameRulesTable
+
