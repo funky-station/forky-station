@@ -1509,3 +1509,8 @@
   id: cheaptortilla
   flavorType: Complex
   description: flavor-complex-cheap-tortilla-chips
+
+- type: flavor
+  id: friendship
+  flavorType: Complex
+  description: flavor-complex-friendship

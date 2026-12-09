@@ -1652,3 +1652,109 @@
       right:
       - state: placeholder-inhand-right
         color: "#5193FF"
+
+# splittable snack
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackSnickSnack
+  name: Snick-Snack bar
+  description: You're unsure whether this is still in fashion, but remember to split it with a friend!
+  components:
+  - type: Sprite
+    state: friend-closed
+  - type: Item
+    heldPrefix: placeholder
+    storedOffset: 0,-1
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodSnackSnack
+    - id: FoodSnackSnick
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackSnick
+  name: Snick bar
+  description: Your fair share of the friendship!
+  components:
+  - type: Sprite
+    state: friend-left
+  - type: Item
+    heldPrefix: placeholder
+    storedOffset: 0,-1
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketSnickTrash
+    - id: FoodSnackSnickSnackBar
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackSnack
+  name: Snack bar
+  description: Your fair share of the friendship!
+  components:
+  - type: Sprite
+    state: friend-right
+  - type: Item
+    heldPrefix: placeholder
+    storedOffset: 0,-1
+  - type: SpawnItemsOnUse
+    items:
+    - id: FoodPacketSnackTrash
+    - id: FoodSnackSnickSnackBar
+    sound:
+      path: /Audio/Effects/unwrap.ogg
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketSnickTrash
+  name: sweet wrapping
+  components:
+  - type: Sprite
+    state: friend-left-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#990033"
+      right:
+      - state: trash-inhand-right
+        color: "#990033"
+
+- type: entity
+  categories: [ HideSpawnMenu ]
+  parent: FoodPacketTrash
+  id: FoodPacketSnackTrash
+  name: sweet wrapping
+  components:
+  - type: Sprite
+    state: friend-right-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#990033"
+      right:
+      - state: trash-inhand-right
+        color: "#990033"
+
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackSnickSnackBar
+  name: small layered chocolate bar
+  description: A bar of white chocolate, coated in darker chocolate, coated in even darker chocolate, coated in... you get the point.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - chocolate
+    - friendship
+  - type: Sprite
+    state: friend-bar
+  - type: Item
+    heldPrefix: energybar-open
+    storedOffset: 0,-2

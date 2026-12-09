@@ -19,6 +19,24 @@
       "name": "ramen"
     },
     {
+      "name": "friend-closed"
+    },
+    {
+      "name": "friend-bar"
+    },
+    {
+      "name": "friend-left"
+    },
+    {
+      "name": "friend-right"
+    },
+    {
+      "name": "friend-left-trash"
+    },
+    {
+      "name": "friend-right-trash"
+    },
+    {
       "name": "ramen-inhand-right",
       "directions": 4
     },
