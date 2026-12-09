@@ -9,7 +9,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client._Impstation.PersonalEconomy.BUI;
 
-public sealed class CurrencyExchangeBoundUserInterface : BoundUserInterface
+public sealed partial class CurrencyExchangeBoundUserInterface : BoundUserInterface
 {
     [Dependency] private IConfigurationManager _cfg = default!;
 

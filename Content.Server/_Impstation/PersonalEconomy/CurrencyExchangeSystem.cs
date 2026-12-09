@@ -14,7 +14,7 @@ namespace Content.Server._Impstation.PersonalEconomy;
 /// <summary>
 /// Converts spesos into scrip and vice versa. Meant to be brutal.
 /// </summary>
-public sealed class CurrencyExchangeSystem : EntitySystem
+public sealed partial class CurrencyExchangeSystem : EntitySystem
 {
     [Dependency] private ItemSlotsSystem _itemSlots = null!;
     [Dependency] private SharedHandsSystem _hands = null!;

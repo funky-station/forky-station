@@ -10,7 +10,7 @@ namespace Content.Server._Impstation.PersonalEconomy;
 /// <summary>
 /// the payroll systemmmm
 /// </summary>
-public sealed class PayrollSystem : EntitySystem
+public sealed partial class PayrollSystem : EntitySystem
 {
     [Dependency] private ServerBankingSystem _banking = null!;
     [Dependency] private IGameTiming _timing = null!;

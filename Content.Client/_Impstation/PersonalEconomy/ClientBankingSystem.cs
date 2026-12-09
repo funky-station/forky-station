@@ -9,7 +9,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Client._Impstation.PersonalEconomy;
 
-public sealed class ClientBankingSystem : SharedBankingSystem
+public sealed partial class ClientBankingSystem : SharedBankingSystem
 {
     [Dependency] private IPlayerManager _player = default!;
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
