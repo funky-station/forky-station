@@ -37,7 +37,7 @@
   id: Funky37mmLauncherSecurity # 37 mm to justify it not being able to be used with clake rounds and similar
   name: AEGIS 37mm grenade launcher
   description: "The AEGIS nonlethal 37mm grenade launcher! For when you want to put down riots without people being hurt! Works using compressed air to fire the rounds so you will need to wait a bit for it to recharge in between shots. (disclaimer: this launcher was shown to be nonlethal in a controlled testing environment, use outside of which is not covered by this claim, AEGIS does not accept any responsibility for any injuries this weapon causes)"
-  components:
+  components: # sounds are FINE for now, though they could be better
   - type: Appearance
   - type: Sprite
     sprite: _Funkystation/Objects/Weapons/Guns/Launchers/agies37mm.rsi
@@ -50,15 +50,20 @@
     - Back
   - type: Item
     size: Large
+  - type: GenericVisualizer
+    visuals:
+      enum.BreechVisuals.Open:
+        enum.BreechVisuals.Open:
+          True: { state: breach-open }
+          False: { state: icon }
   - type: Wieldable
-  - type: UseDelayOnShoot
   - type: UseDelay
-    delay: 4
+    delay: 1
   - type: GunRequiresWield
   - type: Gun
     minAngle: 0
     maxAngle: 2
-    fireRate: 1
+    fireRate: 0.25
     projectileSpeed: 25
     selectedMode: SemiAuto
     availableModes:
@@ -66,7 +71,7 @@
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/grenade_launcher.ogg
     soundEmpty: null
-  - type: BallisticAmmoProvider # todo: change the sound when a grenade is added
+  - type: BallisticAmmoProvider
     capacity: 1
     proto: Funky37mmLessLethalAmmo
     whitelist:
@@ -80,10 +85,5 @@
       path: "/Audio/_RMC14/Weapons/Guns/Breech/pkd_open_chamber.ogg"
     closeSound:
       path: "/Audio/_RMC14/Weapons/Guns/Breech/pkd_close_chamber.ogg"
-  - type: GenericVisualizer
-    visuals:
-      enum.BreechVisuals.Open:
-        enum.BreechVisuals.Open:
-          True: { state: breach-open }
-          False: { state: icon }
+
 
