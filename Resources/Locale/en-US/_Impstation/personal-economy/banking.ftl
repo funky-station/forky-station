@@ -183,3 +183,6 @@ nanobank-cash-out-balance = Station scrip: {$balance}
 nanobank-cash-out-rate = Rate: {$rate} scrip per speso
 nanobank-cash-out-confirm = Convert
 nanobank-cash-out-preview = Station gets: {$amount} spesos
+
+materials-scrip = scrip
+stack-scrip = scrip

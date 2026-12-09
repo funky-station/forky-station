@@ -108,7 +108,6 @@ stack-rolling-paper = rolling {$amount ->
 
 stack-fulton = fulton
 stack-credit = speso
-stack-scrip = scrip
 stack-plasma = plasma
 stack-biomass = biomass
 stack-pyrotton = pyrotton
