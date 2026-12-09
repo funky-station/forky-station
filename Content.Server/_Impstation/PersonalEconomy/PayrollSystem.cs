@@ -26,7 +26,7 @@ public sealed class PayrollSystem : EntitySystem
 
     private void OnStartup(Entity<StationPayrollComponent> ent, ref ComponentStartup args)
     {
-        if (ent.Comp.Initialized)
+        if (ent.Comp.AccountCreated)
             return;
 
         // the station gets its own account to pay salaries out of
@@ -36,7 +36,7 @@ public sealed class PayrollSystem : EntitySystem
         ent.Comp.StationAccount = account.Comp.AccountNumber;
         ent.Comp.NextPayout = _timing.CurTime + ent.Comp.PayoutInterval;
         ent.Comp.InitialFundTime = _timing.CurTime + ent.Comp.InitialFundDelay;
-        ent.Comp.Initialized = true;
+        ent.Comp.AccountCreated = true;
         Dirty(ent);
     }
 
@@ -47,7 +47,7 @@ public sealed class PayrollSystem : EntitySystem
         var query = EntityQueryEnumerator<StationPayrollComponent>();
         while (query.MoveNext(out var uid, out var payroll))
         {
-            if (!payroll.Initialized)
+            if (!payroll.AccountCreated)
                 continue;
 
             if (!payroll.InitialFunded && _timing.CurTime >= payroll.InitialFundTime)

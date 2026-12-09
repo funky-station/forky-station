@@ -6,7 +6,7 @@ namespace Content.Shared._Impstation.PersonalEconomy;
 /// <summary>
 /// gives jobs a salary. if a job is listed multiple times, it stacks!
 /// </summary>
-[Prototype("paymentSalary")]
+[Prototype]
 public sealed partial class PaymentSalaryPrototype : IPrototype
 {
     [IdDataField]

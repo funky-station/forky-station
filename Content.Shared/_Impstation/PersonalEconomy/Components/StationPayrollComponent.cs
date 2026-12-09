@@ -60,5 +60,5 @@ public sealed partial class StationPayrollComponent : Component
     /// Bool showing if the station account was created or not.
     /// </summary>
     [DataField]
-    public bool Initialized;
+    public bool AccountCreated;
 }
