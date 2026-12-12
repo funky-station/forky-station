@@ -22,7 +22,6 @@
   id: FunkyLieutenantGear
   equipment:
     id: LieutenantWallet
-    eyes: ClothingEyesGlassesSecurity
     ears: ClothingHeadsetSecurity
     pocket2: WeaponPistolMk58
   storage:

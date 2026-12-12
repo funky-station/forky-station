@@ -9,6 +9,8 @@
 - type: startingGear
   id: TechnicalAssistantGear
   equipment:
+    head: ClothingHeadHatHardhatYellow
+    jumpsuit: FuClothingUniformCoverallsEngineeringIntern
     id: TechnicalAssistantWallet
     pocket1: BookEngineersHandbook
     pocket2: !Remove

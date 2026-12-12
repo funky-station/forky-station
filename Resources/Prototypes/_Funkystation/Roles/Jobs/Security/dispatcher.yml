@@ -21,7 +21,6 @@
   id: FunkyDispatcherGear
   equipment:
     id: DispatcherWallet
-    eyes: ClothingEyesGlassesSecurity
     ears: ClothingHeadsetDispatcher
     pocket2: WeaponPistolMk58
   storage:
