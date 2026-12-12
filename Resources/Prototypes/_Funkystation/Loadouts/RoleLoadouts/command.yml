@@ -2,11 +2,11 @@
   id: JobFunkyCorporateLiaison # Should be FunkyJobCorporateLiaison but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
   - GroupTankHarness
+  - FunkyEyewearDefaultUpperClass
   - LawyerJumpsuit
-  - Glasses
-  - FunkyPager
+  - AssistiveItems
   - Survival
   - Trinkets
-  #- LawyerJobTrinkets
+  - FunkyCorporateLiaisonJobTrinkets
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid

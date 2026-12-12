@@ -11,5 +11,5 @@
 - type: startingGear
   id: SecurityOfficerGear
   equipment:
-    eyes: ClothingEyesGlassesSunglasses
+    eyes: !Remove
     id: SecurityWallet

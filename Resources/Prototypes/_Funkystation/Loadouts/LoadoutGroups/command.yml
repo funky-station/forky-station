@@ -1,0 +1,6 @@
+- type: loadoutGroup
+  id: FunkyCorporateLiaisonJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - FunkyCommandWhistle

@@ -1,0 +1,7 @@
+- type: loadout
+  id: ReporterPressFedora
+  effects: !Remove
+
+- type: loadout
+  id: ReporterPressVest
+  effects: !Remove

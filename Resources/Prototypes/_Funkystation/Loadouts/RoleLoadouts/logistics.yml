@@ -3,13 +3,14 @@
   groups:
   - GroupTankHarness
   - FunkyCourierHead
+  - FunkyEyewearDefaultLowerClass
   - FunkyLogisticsNeck
-  - FunkyCourierOuterClothing
   - FunkyCourierUniform
-  - CargoTechnicianBackpack
+  - FunkyCourierOuterClothing
   - FunkyCourierShoes
+  - CargoTechnicianBackpack
   - FunkyPager
-  - Glasses
+  - AssistiveItems
   - Survival
   - Trinkets
   #- FunkyCourierJobTrinkets

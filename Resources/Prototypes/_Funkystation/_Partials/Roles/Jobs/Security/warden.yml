@@ -7,6 +7,6 @@
 - type: startingGear
   id: WardenGear
   equipment:
-    eyes: ClothingEyesGlassesSunglasses
+    eyes: !Remove
     id: WardenWallet
     ears: ClothingHeadsetWarden
