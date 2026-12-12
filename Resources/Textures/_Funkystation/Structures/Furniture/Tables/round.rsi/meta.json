@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "copyright": "Table sprites by Dogman20801 (discord) for Funkystation",
+  "license": "CC-BY-NC-SA-4.0",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "wood"
+    },
+    {
+      "name": "metal"
+    },
+    {
+      "name": "plastic"
+    }
+  ]
+}
