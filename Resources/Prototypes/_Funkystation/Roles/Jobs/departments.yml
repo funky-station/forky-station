@@ -2,9 +2,9 @@
   id: FunkyInternalAffairs
   name: funky-department-InternalAffairs
   description: funky-department-InternalAffairs-description
-  color: "#BDA499"
+  color: "#bda499"
   weight: 10 # important, but not as much as security
   roles:
   - FunkyExecutiveOfficer
-  - FunkyMagistrate
   - FunkyInternalAffairsAgent
+  - FunkyMagistrate

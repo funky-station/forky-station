@@ -43,7 +43,6 @@
 - type: startingGear
   id: FunkyCommandantGear
   equipment:
-    eyes: ClothingEyesGlassesSunglasses
     id: CommandantPDA
     gloves: ClothingHandsGlovesCombat
     ears: ClothingHeadsetAltSecurity

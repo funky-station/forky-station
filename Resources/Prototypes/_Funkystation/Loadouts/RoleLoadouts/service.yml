@@ -3,14 +3,14 @@
   groups:
   - GroupTankHarness
   - FunkyHDHead
+  - FunkyEyewearDefaultUpperClass
   - FunkyHDUniform
-  - FunkyHDGloves
   - FunkyHDOuterClothing
+  - FunkyHDGloves
   - FunkyHDShoes
-  - Glasses
-  - FunkyPager
+  - AssistiveItems
   - Survival
   - Trinkets
-  #- HDJobTrinkets # TODO: Actually, why doesn't HD have the whistle? Should add later
+  - FunkyHospitalityDirectorJobTrinkets
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid

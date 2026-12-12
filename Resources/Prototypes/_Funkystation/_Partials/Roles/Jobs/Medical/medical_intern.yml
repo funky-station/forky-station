@@ -9,6 +9,7 @@
 - type: startingGear
   id: MedicalInternGear
   equipment:
+    head: FuClothingHeadHatInternMedical
     id: MedicalInternWallet
     pocket1: BookMedicalReferenceBook
     pocket2: PouchMedical
