@@ -1,0 +1,51 @@
+- type: !PartialOnly entity
+  id: Lamp
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/Lights/lamp.rsi
+  - type: Item
+    sprite: _Funkystation/Objects/Misc/Lights/lamp.rsi
+  - type: GenericVisualizer
+    visuals:
+      enum.HolidayVisuals.Holiday: !Clear
+        base:
+          festive:
+            sprite: Objects/Misc/Lights/lamp.rsi # no funky-specific festive sprite for these (yet?)
+            state: christmaslamp
+        light:
+          festive:
+            sprite: Objects/Misc/Lights/lamp.rsi # no funky-specific festive sprite for these (yet?)
+            state: christmaslamp-on
+
+- type: !PartialOnly entity
+  id: LampGold
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/Lights/lampgreen.rsi
+  - type: Item
+    sprite: _Funkystation/Objects/Misc/Lights/lampgreen.rsi
+
+- type: !PartialOnly entity
+  name: interrogator lamp
+  id: LampInterrogator
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/Lights/lampint.rsi
+  - type: Item
+    sprite: _Funkystation/Objects/Misc/Lights/lampint.rsi
+
+- type: !PartialOnly entity
+  id: Floodlight
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/Lights/lights.rsi
+  - type: PointLight
+    color: '#ffe0b7'
+
+- type: !PartialOnly entity
+  id: FloodlightBroken
+  components:
+  - type: Item
+    sprite: _Funkystation/Objects/Misc/Lights/lights.rsi
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/Lights/lights.rsi
