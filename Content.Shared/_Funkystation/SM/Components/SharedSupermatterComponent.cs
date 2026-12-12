@@ -312,6 +312,9 @@ public sealed partial class SharedSupermatterComponent : Component
 
     [ViewVariables(VVAccess.ReadOnly)]
     public float IntegrityPercent => MaxIntegrity <= 0f ? 0f : Integrity / MaxIntegrity * 100f;
+
+    [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
+    public GasCharacteristicsType DominantCharacteristic;
 }
 [Serializable, NetSerializable]
 public enum SupermatterState : byte

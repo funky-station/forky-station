@@ -1,9 +1,9 @@
 using System.Linq;
-using Content.Shared._Funkystation.SM.Components;
 using Content.Server.Atmos.EntitySystems;
 using Content.Server.Construction.Components;
 using Content.Server.Singularity.Components;
 using Content.Shared._Funkystation.SM;
+using Content.Shared._Funkystation.SM.Components;
 using Content.Shared._Funkystation.SM.Events;
 using Content.Shared._Funkystation.SM.Prototypes;
 using Content.Shared.Atmos;
@@ -20,7 +20,7 @@ using Robust.Shared.Physics;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 
-namespace Content.Server._Funkystation.SM.EntitySystems;
+namespace Content.Server._Funkystation.Supermatter.EntitySystems;
 
 public sealed partial class SupermatterSystem : SharedSupermatterSystem
 {
@@ -265,6 +265,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         }
 
         sm.LastIntegrity = sm.Integrity;
+        sm.DominantCharacteristic = GetDominantCharacteristic(sm);
 
         switch (sm.Delaminated)
         {

@@ -1,10 +1,10 @@
-using Content.Shared._Funkystation.SM.Components;
 using Content.Server.Explosion.EntitySystems;
 using Content.Shared._Funkystation.SM;
+using Content.Shared._Funkystation.SM.Components;
 using Content.Shared._Funkystation.SM.Events;
 using Robust.Shared.Map;
 
-namespace Content.Server._Funkystation.SM.EntitySystems;
+namespace Content.Server._Funkystation.Supermatter.EntitySystems;
 
 public sealed partial class SupermatterDelamSystem : EntitySystem
 {

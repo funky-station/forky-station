@@ -38,7 +38,7 @@ public sealed class SupermatterConsoleBoundUserInterface : BoundUserInterface
     {
         base.Dispose(disposing);
         if (disposing)
-            _window?.Dispose();
+            _window = null;
     }
 
     private void OnSearchDetachButtonPressed()

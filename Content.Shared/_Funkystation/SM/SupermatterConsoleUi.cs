@@ -1,3 +1,5 @@
+using Content.Shared._Funkystation.SM.Components;
+using Content.Shared.Atmos;
 using Robust.Shared.Serialization;
 
 
@@ -46,11 +48,21 @@ public sealed class SupermatterConsoleBoundUserInterfaceState : BoundUserInterfa
 
     public float InternalEnergyMeV;
 
+    public float Temperature;
+
     public bool Delamming;
 
     /// <summary>Total moles in last absorbed mix (wiki singularity / cascade predicates).</summary>
 
-    public float AbsorbedTotalMoles;
+    public GasMixture AbsorbedGasMixture;
+
+    public float RadOutput;
+
+    public float HeatOutput;
+
+    public float Stability;
+
+    public GasCharacteristicsType DominantCharacteristics;
 
     /// <summary><see cref="DelamType"/> that would win if the crystal delaminated now (wiki priority).</summary>
 
@@ -78,9 +90,19 @@ public sealed class SupermatterConsoleBoundUserInterfaceState : BoundUserInterfa
 
         float internalEnergyMeV,
 
+        float temperature,
+
         bool delamming,
 
-        float absorbedTotalMoles,
+        GasMixture absorbedGasMixture,
+
+        float radOutput,
+
+        float heatOutput,
+
+        float stability,
+
+        GasCharacteristicsType dominantCharacteristics,
 
         byte predictedDelamType,
 
@@ -102,13 +124,25 @@ public sealed class SupermatterConsoleBoundUserInterfaceState : BoundUserInterfa
 
         InternalEnergyMeV = internalEnergyMeV;
 
+        Temperature = temperature;
+
         Delamming = delamming;
 
-        AbsorbedTotalMoles = absorbedTotalMoles;
+        AbsorbedGasMixture = absorbedGasMixture;
+
+        RadOutput = radOutput;
+
+        HeatOutput = heatOutput;
+
+        Stability = stability;
+
+        DominantCharacteristics = dominantCharacteristics;
 
         PredictedDelamType = predictedDelamType;
 
         DelamCountdown = delamCountdown;
+
+
 
     }
 

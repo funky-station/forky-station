@@ -18,10 +18,8 @@ public sealed partial class SupermatterShardSystem : EntitySystem
 
     private void OnStackChanged(EntityUid uid, SupermatterShardComponent shard, StackCountChangedEvent args)
     {
-        Logger.Info($"new count {args.NewCount}, old count {args.OldCount}");
         if (args.NewCount < 100)
             return;
-        Logger.Info($"100? {args.NewCount}, old count {args.OldCount}");
         var coords = Transform(uid).Coordinates;
 
         SpawnAtPosition("Supermatter", coords);

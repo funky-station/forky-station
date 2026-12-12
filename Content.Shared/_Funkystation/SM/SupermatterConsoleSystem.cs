@@ -1,4 +1,5 @@
 using Content.Shared._Funkystation.SM.Components;
+using Content.Shared.Atmos;
 using Content.Shared.Popups;
 using Content.Shared.UserInterface;
 using Robust.Shared.Network;
@@ -164,7 +165,12 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
                 0,
                 0,
                 0,
+                0,
                 false,
+                new GasMixture(),
+                0,
+                0,
+                0,
                 0,
                 0,
                 0));
@@ -198,8 +204,13 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
                 sm.Integrity,
                 sm.MaxIntegrity,
                 sm.Power,
+                sm.LastTemperature,
                 sm.Delamming,
-                sm.LastAbsorbedGas.TotalMoles,
+                sm.LastAbsorbedGas,
+                sm.CurrentRadiation,
+                sm.Enthalpy * sm.JoulesPerEnthalpy,
+                sm.Stability,
+                sm.DominantCharacteristic,
                 (byte)sm.PreferredDelamType,
                 sm.Delamming ? sm.DelamCountdown : 0f));
     }

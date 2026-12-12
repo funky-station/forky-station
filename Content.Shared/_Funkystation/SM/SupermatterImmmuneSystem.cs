@@ -5,7 +5,7 @@ namespace Content.Shared._Funkystation.SM;
 /// <summary>
 /// Handles armor examine for supermatter immunity.
 /// </summary>
-public partial class SupermatterImmmuneSystem : EntitySystem
+public abstract class SupermatterImmmuneSystem : EntitySystem
 {
     public override void Initialize()
     {

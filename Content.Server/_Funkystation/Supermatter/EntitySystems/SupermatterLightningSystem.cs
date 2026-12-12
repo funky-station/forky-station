@@ -7,7 +7,7 @@ using Content.Shared.Power.Components;
 using Content.Shared.Power.EntitySystems;
 using Robust.Shared.Random;
 
-namespace Content.Server._Funkystation.SM.EntitySystems;
+namespace Content.Server._Funkystation.Supermatter.EntitySystems;
 [Access( typeof(SharedSupermatterSystem))]
 public sealed partial class SupermatterLightningSystem : SharedSupermatterLightningSystem
 {
