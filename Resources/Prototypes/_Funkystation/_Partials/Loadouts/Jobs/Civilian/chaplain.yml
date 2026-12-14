@@ -1,0 +1,11 @@
+- type: loadout
+  id: BibleDruid
+  effects: !Remove
+
+- type: loadout
+  id: BibleNanoTrasen
+  effects: !Remove
+
+- type: loadout
+  id: BibleHonk
+  effects: !Remove
