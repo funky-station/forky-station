@@ -19,6 +19,8 @@ public sealed partial class SistrCoreSystem : EntitySystem
     [Dependency] private EntityQuery<StationDataComponent> _stationDataQuery;
     [Dependency] private EntityQuery<StationEventComponent> _stationEventQuery;
 
+    public static readonly LocId SistrLocId = "chat-manager-sender-sistr";
+
     private bool GridHasFunctionalCore(EntityUid grid)
     {
         var query = EntityQueryEnumerator<SistrCoreComponent, TransformComponent>();
@@ -44,26 +46,26 @@ public sealed partial class SistrCoreSystem : EntitySystem
 
     public bool ShouldStationEventBeAnnounced(EntityUid eventUid, bool ending = false)
     {
-        var canAnnounce = true;
+        var sistrRequired = _cfg.GetCVar(SistrCVars.SistrRequired);
+        if (!sistrRequired)
+            return true;
+
         var stationEventComp = _stationEventQuery.Comp(eventUid);
-        if (_cfg.GetCVar(SistrCVars.SistrRequired) && (ending
-                ? stationEventComp.EndAnnouncementSender == "chat-manager-sender-sistr"
-                : stationEventComp.StartAnnouncementSender == "chat-manager-sender-sistr"))
+        if (ending
+                ? stationEventComp.EndAnnouncementSender != SistrLocId
+                : stationEventComp.StartAnnouncementSender != SistrLocId)
+            return true;
+
+        var sistrUp = false;
+        var query = EntityQueryEnumerator<StationEventEligibleComponent>();
+        while (query.MoveNext(out var stationUid, out _))
         {
-            var sistrUp = false;
-            var query = EntityQueryEnumerator<StationEventEligibleComponent>();
-            while (query.MoveNext(out var stationUid, out _))
+            if (StationHasFunctionalCore(stationUid))
             {
-                if (StationHasFunctionalCore(stationUid))
-                {
-                    sistrUp = true;
-                    break;
-                }
+                sistrUp = true;
+                break;
             }
-
-            canAnnounce = sistrUp;
         }
-
-        return canAnnounce;
+        return sistrUp;
     }
 }
