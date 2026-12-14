@@ -23,7 +23,6 @@
   id: FunkyCLGear
   equipment:
     head: ClothingHeadHatBeretCommand
-    eyes: ClothingEyesGlassesSunglasses
     shoes: ClothingShoesBootsLaceup
     id: CLPDA
     ears: ClothingHeadsetCL
