@@ -12,7 +12,6 @@ public sealed class PoSBoundUserInterface : BoundUserInterface
     private readonly ClientBankingSystem _banking;
     private readonly IConfigurationManager _cfg;
     private PoSMenu? _menu;
-    private TipMenu? _tipMenu;
 
     public PoSBoundUserInterface(EntityUid owner, Enum uiKey) : base(owner, uiKey)
     {
@@ -45,13 +44,6 @@ public sealed class PoSBoundUserInterface : BoundUserInterface
     {
         if (message is PosUnlockedMessage)
             ShowSetupBox();
-    }
-
-    protected override void Dispose(bool disposing)
-    {
-        base.Dispose(disposing);
-        if (disposing)
-            _tipMenu?.Close();
     }
 
     private static bool IsSetUp(PoSSystemComponent comp)
@@ -188,16 +180,15 @@ public sealed class PoSBoundUserInterface : BoundUserInterface
     // shows tip on purchase lol
     private void OpenTipMenu(int subtotal)
     {
-        _tipMenu?.Close();
-        _tipMenu = new TipMenu();
-        _tipMenu.SetSubtotal(subtotal);
-        _tipMenu.OnTipChosen += amount =>
+        var tipMenu = this.CreateDisposableControl<TipMenu>();
+        tipMenu.OnClose += Close;
+        tipMenu.SetSubtotal(subtotal);
+        tipMenu.OnTipChosen += amount =>
         {
             if (amount > 0)
                 SendPredictedMessage(new PoSTipMessage(amount));
-            Close();
         };
-        _tipMenu.OpenCentered();
+        tipMenu.OpenCentered();
     }
 
     //todo these should probably be in a helpers file?

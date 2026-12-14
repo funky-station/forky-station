@@ -205,8 +205,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
 
         args.Handled = true;
 
-        var hasCard = TryGetIdBankCard(args.User, out var card) || TryGetHeldCard(args.User, out card);
-        if (!hasCard
+        if (!TryGetHeldCard(args.User, out var card)
             || !TryGetAccount(card.Comp.AccountNumber, out _)
             || !TryGetStationScripAccount(ent, out var stationAccount))
         {
