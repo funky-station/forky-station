@@ -1,0 +1,11 @@
+- type: entity
+  id: BookBase
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BaseGuidebook
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi

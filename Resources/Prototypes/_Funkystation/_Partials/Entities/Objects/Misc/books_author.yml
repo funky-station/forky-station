@@ -1,0 +1,185 @@
+- type: entity
+  id: BookNarsieLegend
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookTruth
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookWorld
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookIanAntarctica
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookSlothClownSSS
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookSlothClownPranks
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookSlothClownMMD
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookStruck
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookSun
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookPossum
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookCafe
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookFeather
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookIanLostWolfPup
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookIanRanch
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookIanOcean
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookIanMountain
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookIanCity
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookIanArctic
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookIanDesert
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookNames
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookEarth
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookAurora
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookTemple
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookWatched
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookMedicalOfficer
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookMorgue
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookRufus
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookMap
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookJourney
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookInspiration
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BookJanitorTale
+  components:
+  - type: Sprite
+    sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi

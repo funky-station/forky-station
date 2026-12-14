@@ -10,7 +10,6 @@
   description: A childrens book based on a dog named Ian and a productive worker named Hoppy.
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base
