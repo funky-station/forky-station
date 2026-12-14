@@ -1,23 +1,14 @@
 ﻿- type: entity
-  parent: Clothing
+  parent: BaseItem
   id: BankCard
   name: bank card
-  description: The little square of plastic that controls your life. No, the other one.
+  description: A card that can be used to access banking funds.
   components:
   - type: Sprite
-    sprite: Objects/Misc/id_cards.rsi
-    layers:
-    - state: default
-    - state: Passenger
-      sprite: Interface/Misc/job_icons.rsi
-      offset: -0.09375, 0.0625 #3 pixels left, 2 pixels up - copied from id cards
-  - type: Clothing
-    slots:
-    - idcard
-    sprite: Objects/Misc/id_cards.rsi
+    sprite: _Funkystation/Objects/Misc/bank_card.rsi
+    state: icon
   - type: Item
     size: Tiny
-    heldPrefix: default
     storedRotation: -90
   - type: BankCard
 
@@ -58,7 +49,7 @@
   parent: BaseComputerAiAccess #ai accessible because it's really funny if the AI convinces someone to let it steal all of their money
   id: ATMMachine
   name: atm machine
-  description: It's called that on purpose now
+  description: A machine that accesses a bank account.
   components:
   - type: Sprite
     sprite: _Impstation/Structures/Machines/atm.rsi
@@ -97,7 +88,7 @@
   parent: BaseComputerAiAccess #ai accessible because it's really funny if someone convinces the AI to let them have all the money
   id: AccountManagementConsole
   name: account management console
-  description: The other other computer that controls your life.
+  description: A device that allows you to manage scrip bank accounts.
   components:
   - type: Sprite
     layers:
@@ -142,7 +133,7 @@
   parent: BaseComputerAiAccess
   id: CurrencyExchangeComputer
   name: currency exchange
-  description: Converts spesos to scrip and back, for a small fee. Mostly small.
+  description: Converts spesos into scrip.
   components:
   - type: Sprite
     layers:
