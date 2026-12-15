@@ -6,7 +6,7 @@
         <RichTextLabel Name="StatusLabel"/>
         <!-- Stats -->
         <GridContainer Columns="2">
-
+            <BoxContainer>
             <Control Margin="0 0 0 22">
                 <controls:SegmentedBarChart
                     Name="GasMixChart"
@@ -14,6 +14,7 @@
                     MinHeight="8"
                     MaxHeight="8"/>
             </Control>
+            </BoxContainer>
             <BoxContainer Name="StatsColumn" Orientation="Vertical">
             <RichTextLabel Name="IntegrityLabel"/>
             <RichTextLabel Name="PowerLabel"/>
