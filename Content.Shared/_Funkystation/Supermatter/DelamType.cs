@@ -1,6 +1,6 @@
 using Robust.Shared.Serialization;
 
-namespace Content.Shared._Funkystation.SM;
+namespace Content.Shared._Funkystation.Supermatter;
 
 /// <summary>
 /// Which catastrophic outcome runs when the crystal delaminates.

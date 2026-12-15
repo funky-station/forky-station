@@ -1,4 +1,4 @@
-using Content.Shared._Funkystation.SM;
+using Content.Shared._Funkystation.Supermatter;
 using Robust.Shared.Configuration;
 
 namespace Content.Shared.CCVar;

@@ -1,8 +1,8 @@
 ﻿using System.Numerics;
 using Content.Server.Anomaly.Components;
 using Content.Server.Atmos.EntitySystems;
-using Content.Shared._Funkystation.SM;
-using Content.Shared._Funkystation.SM.Components;
+using Content.Shared._Funkystation.Supermatter;
+using Content.Shared._Funkystation.Supermatter.Components;
 using Content.Shared.Physics;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Physics;

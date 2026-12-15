@@ -1,16 +1,20 @@
-using Content.Shared._Funkystation.SM.Components;
+using Content.Server.Atmos.EntitySystems;
+using Content.Shared._Funkystation.Supermatter;
+using Content.Shared._Funkystation.Supermatter.Components;
 using Content.Shared.Atmos;
+using Content.Shared.Atmos.Components;
 using Content.Shared.Popups;
 using Content.Shared.UserInterface;
 using Robust.Shared.Network;
 
-namespace Content.Shared._Funkystation.SM;
+namespace Content.Server._Funkystation.Supermatter.EntitySystems;
 
 /// <summary>
 /// Supermatter monitoring console: picks an active crystal on the same grid and pushes read-only BUI state.
 /// </summary>
-public sealed partial class SupermatterConsoleSystem : EntitySystem
+public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleSystem
 {
+    [Dependency] private GasAnalyzerSystem _gasAnalyzerSystem = default!;
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
     [Dependency] private INetManager _netManager = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
@@ -168,6 +172,7 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
                 0,
                 false,
                 new GasMixture(),
+                new GasMixEntry(),
                 0,
                 0,
                 0,
@@ -194,6 +199,7 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
         }
         var net = GetNetEntity(crystal);
 
+        var gasMix = _gasAnalyzerSystem.GenerateGasMixEntry("Supermatter", sm.LastAbsorbedGas);
         _ui.SetUiState(consoleUid,
             SupermatterConsoleUiKey.Key,
             new SupermatterConsoleBoundUserInterfaceState(
@@ -207,6 +213,7 @@ public sealed partial class SupermatterConsoleSystem : EntitySystem
                 sm.LastTemperature,
                 sm.Delamming,
                 sm.LastAbsorbedGas,
+                gasMix,
                 sm.CurrentRadiation,
                 sm.Enthalpy * sm.JoulesPerEnthalpy,
                 sm.Stability,

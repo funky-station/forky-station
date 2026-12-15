@@ -1,11 +1,9 @@
 using Content.Shared._Funkystation.Mobs;
-using Content.Shared._Funkystation.SM.Components;
-using Content.Shared._Funkystation.SM.Events;
+using Content.Shared._Funkystation.Supermatter.Components;
+using Content.Shared._Funkystation.Supermatter.Events;
 using Content.Shared.Administration.Logs;
-using Content.Shared.CCVar;
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.Clothing.Components;
-using Content.Shared.Construction.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.Database;
 using Content.Shared.Ghost.Components;
@@ -32,7 +30,7 @@ using Robust.Shared.Physics.Events;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 
-namespace Content.Shared._Funkystation.SM;
+namespace Content.Shared._Funkystation.Supermatter;
 
 public abstract partial class SharedSupermatterSystem : EntitySystem
 {

@@ -1,7 +1,7 @@
-using Content.Shared._Funkystation.SM.Components;
+using Content.Shared._Funkystation.Supermatter.Components;
 using Content.Shared.Armor;
 
-namespace Content.Shared._Funkystation.SM;
+namespace Content.Shared._Funkystation.Supermatter;
 /// <summary>
 /// Handles armor examine for supermatter immunity.
 /// </summary>

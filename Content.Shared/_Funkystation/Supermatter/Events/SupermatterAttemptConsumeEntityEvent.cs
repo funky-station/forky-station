@@ -1,6 +1,6 @@
-﻿using Content.Shared._Funkystation.SM.Components;
+﻿using Content.Shared._Funkystation.Supermatter.Components;
 
-namespace Content.Shared._Funkystation.SM.Events;
+namespace Content.Shared._Funkystation.Supermatter.Events;
 
 [ByRefEvent]
 public record struct SupermatterAttemptConsumeEntityEvent(EntityUid entity, EntityUid supermatterUid, SharedSupermatterComponent supermatter)

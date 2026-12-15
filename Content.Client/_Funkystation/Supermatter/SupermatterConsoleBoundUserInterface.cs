@@ -1,9 +1,9 @@
-using Content.Shared._Funkystation.SM;
-using Content.Shared._Funkystation.SM.Components;
+using Content.Shared._Funkystation.Supermatter;
+using Content.Shared._Funkystation.Supermatter.Components;
 using JetBrains.Annotations;
 using Robust.Client.UserInterface;
 
-namespace Content.Client._Funkystation.SM;
+namespace Content.Client._Funkystation.Supermatter;
 
 [UsedImplicitly]
 public sealed class SupermatterConsoleBoundUserInterface : BoundUserInterface

@@ -1,7 +1,7 @@
 using Content.Server.Explosion.EntitySystems;
-using Content.Shared._Funkystation.SM;
-using Content.Shared._Funkystation.SM.Components;
-using Content.Shared._Funkystation.SM.Events;
+using Content.Shared._Funkystation.Supermatter;
+using Content.Shared._Funkystation.Supermatter.Components;
+using Content.Shared._Funkystation.Supermatter.Events;
 using Robust.Shared.Map;
 
 namespace Content.Server._Funkystation.Supermatter.EntitySystems;

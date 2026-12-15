@@ -1,5 +1,6 @@
 using Robust.Shared.Random;
-namespace Content.Shared._Funkystation.SM;
+
+namespace Content.Shared._Funkystation.Supermatter;
 
 public abstract partial class SharedSupermatterLightningSystem : EntitySystem
 {

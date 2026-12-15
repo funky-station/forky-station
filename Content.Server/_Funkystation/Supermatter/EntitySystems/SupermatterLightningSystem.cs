@@ -1,8 +1,8 @@
 ﻿using System.Linq;
 using Content.Server.Lightning;
 using Content.Server.Lightning.Components;
-using Content.Shared._Funkystation.SM;
-using Content.Shared._Funkystation.SM.Components;
+using Content.Shared._Funkystation.Supermatter;
+using Content.Shared._Funkystation.Supermatter.Components;
 using Content.Shared.Power.Components;
 using Content.Shared.Power.EntitySystems;
 using Robust.Shared.Random;

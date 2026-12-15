@@ -1,7 +1,6 @@
-using System.Collections.Generic;
 using Content.Shared.Atmos;
 
-namespace Content.Shared._Funkystation.SM;
+namespace Content.Shared._Funkystation.Supermatter;
 
 /// <summary>
 /// Portable test helpers for gas mix contributions. Coefficients match the historical EE integration contract

@@ -1,10 +1,9 @@
-using Content.Shared._Funkystation.SM.Components;
+using Content.Shared._Funkystation.Supermatter.Components;
 using Content.Shared.Atmos;
+using Content.Shared.Atmos.Components;
 using Robust.Shared.Serialization;
 
-
-
-namespace Content.Shared._Funkystation.SM;
+namespace Content.Shared._Funkystation.Supermatter;
 
 
 
@@ -56,6 +55,8 @@ public sealed class SupermatterConsoleBoundUserInterfaceState : BoundUserInterfa
 
     public GasMixture AbsorbedGasMixture;
 
+    public GasMixEntry GasMixEntry;
+
     public float RadOutput;
 
     public float HeatOutput;
@@ -95,6 +96,7 @@ public sealed class SupermatterConsoleBoundUserInterfaceState : BoundUserInterfa
         bool delamming,
 
         GasMixture absorbedGasMixture,
+        GasMixEntry gasMixEntry,
 
         float radOutput,
 
@@ -129,6 +131,8 @@ public sealed class SupermatterConsoleBoundUserInterfaceState : BoundUserInterfa
         Delamming = delamming;
 
         AbsorbedGasMixture = absorbedGasMixture;
+
+        GasMixEntry = gasMixEntry;
 
         RadOutput = radOutput;
 

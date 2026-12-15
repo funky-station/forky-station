@@ -1,4 +1,4 @@
-namespace Content.Shared._Funkystation.SM.Components;
+namespace Content.Shared._Funkystation.Supermatter.Components;
 [RegisterComponent]
 public sealed partial class AshedBySupermatterComponent: Component
 {

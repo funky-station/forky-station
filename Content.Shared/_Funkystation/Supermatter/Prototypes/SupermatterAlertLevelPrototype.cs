@@ -1,7 +1,7 @@
 using Content.Shared.Radio;
 using Robust.Shared.Prototypes;
 
-namespace Content.Shared._Funkystation.SM.Prototypes;
+namespace Content.Shared._Funkystation.Supermatter.Prototypes;
 
 [Prototype]
 public sealed partial class SupermatterAlertLevelPrototype : IPrototype

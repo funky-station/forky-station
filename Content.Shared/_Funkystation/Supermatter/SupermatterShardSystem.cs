@@ -1,7 +1,7 @@
-﻿using Content.Shared._Funkystation.SM.Components;
+﻿using Content.Shared._Funkystation.Supermatter.Components;
 using Content.Shared.Stacks;
 
-namespace Content.Shared._Funkystation.SM;
+namespace Content.Shared._Funkystation.Supermatter;
 
 /// <summary>
 /// Shards are marked with <see cref="SupermatterShardComponent"/> so main-crystal systems (reproduction, anomalies)

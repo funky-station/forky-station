@@ -1,5 +1,5 @@
-﻿using Content.Shared._Funkystation.SM.Events;
-using Content.Shared._Funkystation.SM.Prototypes;
+﻿using Content.Shared._Funkystation.Supermatter.Events;
+using Content.Shared._Funkystation.Supermatter.Prototypes;
 using Content.Shared.Atmos;
 using Content.Shared.Explosion;
 using Robust.Shared.Audio;
@@ -7,12 +7,12 @@ using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 
-namespace Content.Shared._Funkystation.SM.Components;
+namespace Content.Shared._Funkystation.Supermatter.Components;
 
 [RegisterComponent]
 [NetworkedComponent]
 [AutoGenerateComponentState]
-[Access( typeof(SharedSupermatterSystem), typeof(SharedSupermatterLightningSystem), typeof(SharedSupermatterAnomalySystem), typeof(SupermatterConsoleSystem))]
+[Access( typeof(SharedSupermatterSystem), typeof(SharedSupermatterLightningSystem), typeof(SharedSupermatterAnomalySystem), typeof(SharedSupermatterConsoleSystem))]
 public sealed partial class SharedSupermatterComponent : Component
 {
     // --- Core State ---

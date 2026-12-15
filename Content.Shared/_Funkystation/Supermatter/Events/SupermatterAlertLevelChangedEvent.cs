@@ -1,6 +1,6 @@
-using Content.Shared._Funkystation.SM.Prototypes;
+using Content.Shared._Funkystation.Supermatter.Prototypes;
 
-namespace Content.Shared._Funkystation.SM.Events;
+namespace Content.Shared._Funkystation.Supermatter.Events;
 
 [ByRefEvent]
 public readonly record struct SupermatterAlertLevelChangedEvent(SupermatterAlertLevelPrototype oldLevel, SupermatterAlertLevelPrototype newLevel, bool stabilityIncreasing)

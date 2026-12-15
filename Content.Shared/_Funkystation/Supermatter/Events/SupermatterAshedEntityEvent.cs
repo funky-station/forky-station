@@ -1,7 +1,7 @@
-﻿using Content.Shared._Funkystation.SM.Components;
+﻿using Content.Shared._Funkystation.Supermatter.Components;
 using Robust.Shared.Containers;
 
-namespace Content.Shared._Funkystation.SM.Events;
+namespace Content.Shared._Funkystation.Supermatter.Events;
 
 /// <summary>
 /// Event raised on the entity being consumed whenever a supermatter consumes an entity.

@@ -1,4 +1,4 @@
-using Content.Shared._Funkystation.SM;
+using Content.Shared._Funkystation.Supermatter;
 using Content.Shared.Radiation.Systems;
 
 namespace Content.Shared.Radiation.Components;

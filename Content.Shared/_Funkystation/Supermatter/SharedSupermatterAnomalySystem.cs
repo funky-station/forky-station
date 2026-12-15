@@ -1,4 +1,4 @@
-namespace Content.Shared._Funkystation.SM;
+namespace Content.Shared._Funkystation.Supermatter;
 
 public abstract partial class SharedSupermatterAnomalySystem : EntitySystem
 {

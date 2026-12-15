@@ -1,7 +1,7 @@
 using Robust.Shared.GameStates;
 using Robust.Shared.Serialization;
 
-namespace Content.Shared._Funkystation.SM.Components;
+namespace Content.Shared._Funkystation.Supermatter.Components;
 
 /// <summary>
 /// Marks a supermatter monitoring console; server tracks linked crystals on the same grid.
