@@ -2,5 +2,5 @@
   id: WarningWalk
   tags: ["station", "markings"]
   sprite:
-    sprite: _Funkystation/Decals/markings.rsi/warning_walk.rsi
+    sprite: _Funkystation/Decals/markings/warning_walk.rsi
     state: warning_walk
