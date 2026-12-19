@@ -6,6 +6,7 @@
     - Article_1
     - Article_2
     - Article_3
+    - Article_4
     - Article_5
 
   # Article 1
@@ -174,6 +175,13 @@
   id: Article_3_10
   name: guide-entry-nclp-article-3-section-10
   text: "/ServerInfo/_Funkystation/Guidebook/NCLP/Article3/Article3_10.xml"
+
+  # Article 4
+
+- type: guideEntry
+  id: Article_4
+  name: funky-guide-entry-nclp-article-4
+  text: "/ServerInfo/_Funkystation/Guidebook/NCLP/Article4/Article4.xml"
 
   # Article 5
 

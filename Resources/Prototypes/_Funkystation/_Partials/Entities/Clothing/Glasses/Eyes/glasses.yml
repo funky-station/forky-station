@@ -7,7 +7,7 @@
   id: ClothingEyesGlassesSunglasses
   description: A pair of black sunglasses. Despite popular belief, these are designed to protect the eyes from bright sunlight, not military-grade dazzling equipment. # Giving a hint to the player that sunglasses work differently here
   components:
-  - !Remove type: FlashImmunity
+  - type: !Remove FlashImmunity
 
 - type: entity
   id: ClothingEyesGlassesSecurity
@@ -15,5 +15,5 @@
 
 # Reparenting the noir-tech glasses so they aren't sec contraband and don't have sec-HUD vision
 - type: entity
-  parent: [BaseItem, ClothingEyesBase] # I have to remind the engine that this is an item for some reason because if I don't it does weird shit
+  parent: !Clear [ClothingEyesBase]
   id: ClothingEyesGlassesNoir

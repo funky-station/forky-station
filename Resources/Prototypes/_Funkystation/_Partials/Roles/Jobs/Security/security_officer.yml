@@ -6,10 +6,10 @@
     department: Security
     time: 5h
   supervisors: funky-job-supervisors-lieutenant
-  special: !Clear
+  special: !Remove
 
 - type: startingGear
   id: SecurityOfficerGear
   equipment:
-    eyes: ClothingEyesGlassesSunglasses
+    eyes: !Remove
     id: SecurityWallet
