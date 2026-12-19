@@ -1,0 +1,461 @@
+# Clearing and rewriting every single one of these for two reasons
+# 1. Doing it the other way is horrible and tedious
+# 2. These should be reorganized later down the line anyway, which would necessitate redoing them all anyway
+# The only downside is that changes upstream will not be reflected and will have to be added manually here
+# Make sure to comment those changes if they come from Macrocosm, with "# MACRO"
+
+- type: roleLoadout
+  id: JobCaptain
+  groups: !Clear
+  # No GroupTankHarness because they get a back slot with CaptainOuterClothing
+  - CaptainHead
+  - FunkyEyewearDefaultUpperClass
+  - CaptainNeck
+  - CaptainJumpsuit
+  - CaptainOuterClothing
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - CaptainJobTrinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+# Civilian
+- type: roleLoadout
+  id: JobPassenger
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultLowerClass
+  - PassengerFace
+  - PassengerNeck
+  - PassengerJumpsuit
+  - PassengerOuterClothing
+  - PassengerGloves
+  - PassengerShoes
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobBartender
+  groups: !Clear
+  - GroupTankHarness
+  - BartenderHead
+  - FunkyEyewearDefaultLowerClass
+  - BartenderJumpsuit
+  - BartenderOuterClothing
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - BartenderJobTrinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobServiceWorker
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultLowerClass
+  - BartenderJumpsuit
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobChef
+  groups: !Clear
+  - GroupTankHarness
+  - ChefHead
+  - FunkyEyewearDefaultLowerClass
+  - ChefMask
+  - ChefJumpsuit
+  - ChefOuterClothing
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobLibrarian
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultLowerClass
+  - LibrarianJumpsuit
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobLawyer
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
+  - LawyerNeck
+  - LawyerJumpsuit
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobChaplain
+  groups: !Clear
+  - GroupTankHarness
+  - ChaplainHead
+  - FunkyEyewearDefaultMiddleClass
+  - ChaplainMask
+  - ChaplainNeck
+  - ChaplainJumpsuit
+  - ChaplainOuterClothing
+  - FunkyPager
+  - ChaplainBible
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobJanitor
+  groups: !Clear
+  - GroupTankHarness
+  - JanitorHead
+  - FunkyEyewearDefaultLowerClass
+  - JanitorJumpsuit
+  - JanitorOuterClothing
+  - JanitorGloves
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - JanitorJobTrinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobBotanist
+  groups: !Clear
+  - GroupTankHarness
+  - BotanistHead
+  - FunkyEyewearDefaultLowerClass
+  - BotanistJumpsuit
+  - BotanistBackpack
+  - BotanistOuterClothing
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+
+- type: roleLoadout
+  id: JobClown
+  groups: !Clear
+  - GroupTankHarness
+  - ClownHead
+  - FunkyEyewearDefaultLowerClass
+  - ClownJumpsuit
+  - ClownBackpack
+  - ClownOuterClothing
+  - ClownShoes
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalClown
+  - Trinkets
+  - ClownJobTrinkets
+  - GroupBreathToolDecapoidInventoryClown # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobMime
+  groups: !Clear
+  - GroupTankHarness
+  - MimeHead
+  - FunkyEyewearDefaultLowerClass
+  - MimeMask
+  - MimeJumpsuit
+  - MimeOuterClothing
+  - MimeBelt
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupBreathToolDecapoidInventoryMime # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobMusician
+  canCustomizeName: true
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
+  - MusicianJumpsuit
+  - MusicianOuterClothing
+  - FunkyPager
+  - Instruments
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+# Cargo
+- type: roleLoadout
+  id: JobQuartermaster
+  groups: !Clear
+  - GroupTankHarness
+  - QuartermasterHead
+  - FunkyEyewearDefaultUpperClass
+  - QuartermasterNeck # TODO: Kill this with hammers
+  - QuartermasterJumpsuit
+  - QuartermasterOuterClothing
+  - QuartermasterShoes
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - QuartermasterJobTrinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobCargoTechnician
+  groups: !Clear
+  - GroupTankHarness
+  - CargoTechnicianHead
+  - FunkyEyewearDefaultLowerClass
+  - FunkyLogisticsNeck
+  - CargoTechnicianJumpsuit
+  - CargoTechnicianOuterClothing
+  - CargoTechnicianShoes
+  - CargoTechnicianBackpack
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+# Engineering
+- type: roleLoadout
+  id: JobChiefEngineer
+  groups: !Clear
+  - GroupTankHarness
+  - ChiefEngineerHead
+  - ChiefEngineerJumpsuit
+  - ChiefEngineerNeck # TODO: Kill this with hammers
+  - ChiefEngineerOuterClothing
+  - ChiefEngineerShoes
+  - AssistiveItems
+  - SurvivalExtended
+  - Trinkets
+  - ChiefEngineerJobTrinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobTechnicalAssistant
+  groups: !Clear
+  - GroupTankHarness
+  - StationEngineerBackpack
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalExtended
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobStationEngineer
+  groups: !Clear
+  - GroupTankHarness
+  - StationEngineerHead
+  - StationEngineerJumpsuit
+  - StationEngineerOuterClothing
+  - StationEngineerShoes
+  - StationEngineerBackpack
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalExtended
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+# Science
+- type: roleLoadout
+  id: JobResearchDirector
+  groups: !Clear
+  - GroupTankHarness
+  - ResearchDirectorHead
+  - FunkyEyewearDefaultUpperClass
+  - ResearchDirectorNeck # TODO: Kill this with hammers
+  - ResearchDirectorJumpsuit
+  - ResearchDirectorOuterClothing
+  - ScientistGloves
+  - ResearchDirectorShoes
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - ResearchDirectorJobTrinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobScientist
+  groups: !Clear
+  - GroupTankHarness
+  - ScientistHead
+  - FunkyEyewearDefaultMiddleClass
+  - ScientistNeck
+  - ScientistJumpsuit
+  - ScientistOuterClothing
+  - ScientistGloves
+  - ScientistShoes
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobResearchAssistant
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
+  - ResearchAssistantJumpsuit
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+# Security
+- type: roleLoadout
+  id: JobWarden
+  groups: !Clear
+  # No GroupTankHarness because they get a back slot with WardenOuterClothing
+  - WardenHead
+  - FunkyEyewearDefaultUpperClass
+  - FunkySecurityNeck
+  - SecurityJumpsuit
+  - WardenOuterClothing
+  - SecurityShoes
+  - SecurityBelt
+  - SecurityBackpack
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+  - WardenJobTrinkets
+  - GroupSpeciesBreathToolSecurity
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobSecurityOfficer
+  groups: !Clear
+  # No GroupTankHarness because they get a back slot with SecurityOuterClothing
+  - SecurityHead
+  - FunkyEyewearDefaultUpperClass
+  - FunkySecurityNeck
+  - SecurityJumpsuit
+  - SecurityOuterClothing
+  - FunkySecurityGloves
+  - SecurityShoes
+  - SecurityBelt
+  - SecurityBackpack
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+  - SecurityJobTrinkets
+  - GroupSpeciesBreathToolSecurity
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobDetective
+  groups: !Clear
+  # No GroupTankHarness because they get a back slot with DetectiveOuterClothing
+  - DetectiveHead
+  - FunkyEyewearDefaultUpperClass
+  - DetectiveNeck
+  - DetectiveJumpsuit
+  - DetectiveOuterClothing
+  - SecurityShoes
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+  - DetectiveJobTrinkets
+  - GroupSpeciesBreathToolSecurity
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobSecurityCadet
+  groups: !Clear
+  # No GroupTankHarness because they get a back slot with SecurityCadetGear
+  - FunkyEyewearDefaultUpperClass
+  - SecurityCadetJumpsuit
+  - SecurityBackpack
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+  - GroupSpeciesBreathToolSecurity
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+# Wildcards
+- type: roleLoadout
+  id: JobReporter
+  groups: !Clear
+  - GroupTankHarness
+  - ReporterHead
+  - FunkyEyewearDefaultMiddleClass
+  - ReporterJumpsuit
+  - ReporterOuterClothing
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobPsychologist
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
+  - PsychologistJumpsuit
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobTramDriver
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultLowerClass
+  - TramDriverOuterClothing
+  - TramDriverGloves
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid
