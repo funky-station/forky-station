@@ -1,436 +1,436 @@
 - type: document
-  id: DocMemoBartender
-  name: doc-memo-bartender-name
-  description: doc-memo-bartender-desc
-  category: DocCatMemo
+  id: FunkyDocMemoBartender
+  name: funky-doc-memo-bartender-name
+  description: funky-doc-memo-bartender-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: bartender_memo.txt
 
 - type: document
-  id: DocMemoBotanist
-  name: doc-memo-botanist-name
-  description: doc-memo-botanist-desc
-  category: DocCatMemo
+  id: FunkyDocMemoBotanist
+  name: funky-doc-memo-botanist-name
+  description: funky-doc-memo-botanist-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: botanist_memo.txt
 
 - type: document
-  id: DocMemoCaptain
-  name: doc-memo-captain-name
-  description: doc-memo-captain-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCaptain
+  name: funky-doc-memo-captain-name
+  description: funky-doc-memo-captain-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: captain_memo.txt
   access:
   - Captain
 
 - type: document
-  id: DocMemoCargoTechnician
-  name: doc-memo-cargo-technician-name
-  description: doc-memo-cargo-technician-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCargoTechnician
+  name: funky-doc-memo-cargo-technician-name
+  description: funky-doc-memo-cargo-technician-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: cargo_technician_memo.txt
 
 - type: document
-  id: DocMemoCCI
-  name: doc-memo-cci-name
-  description: doc-memo-cci-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCCI
+  name: funky-doc-memo-cci-name
+  description: funky-doc-memo-cci-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: cci_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoCCO
-  name: doc-memo-cco-name
-  description: doc-memo-cco-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCCO
+  name: funky-doc-memo-cco-name
+  description: funky-doc-memo-cco-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: cco_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoCCQO
-  name: doc-memo-ccqo-name
-  description: doc-memo-ccqo-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCCQO
+  name: funky-doc-memo-ccqo-name
+  description: funky-doc-memo-ccqo-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: ccqo_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoCE
-  name: doc-memo-ce-name
-  description: doc-memo-ce-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCE
+  name: funky-doc-memo-ce-name
+  description: funky-doc-memo-ce-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: ce_memo.txt
   access:
   - ChiefEngineer
 
 - type: document
-  id: DocMemoChaplain
-  name: doc-memo-chaplain-name
-  description: doc-memo-chaplain-desc
-  category: DocCatMemo
+  id: FunkyDocMemoChaplain
+  name: funky-doc-memo-chaplain-name
+  description: funky-doc-memo-chaplain-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: chaplain_memo.txt
 
 - type: document
-  id: DocMemoChef
-  name: doc-memo-chef-name
-  description: doc-memo-chef-desc
-  category: DocCatMemo
+  id: FunkyDocMemoChef
+  name: funky-doc-memo-chef-name
+  description: funky-doc-memo-chef-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: chef_memo.txt
 
 - type: document
-  id: DocMemoChemist
-  name: doc-memo-chemist-name
-  description: doc-memo-chemist-desc
-  category: DocCatMemo
+  id: FunkyDocMemoChemist
+  name: funky-doc-memo-chemist-name
+  description: funky-doc-memo-chemist-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: chemist_memo.txt
 
 - type: document
-  id: DocMemoClown
-  name: doc-memo-clown-name
-  description: doc-memo-clown-desc
-  category: DocCatMemo
+  id: FunkyDocMemoClown
+  name: funky-doc-memo-clown-name
+  description: funky-doc-memo-clown-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: clown_memo.txt
 
 - type: document
-  id: DocMemoCommandant
-  name: doc-memo-commandant-name
-  description: doc-memo-commandant-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCommandant
+  name: funky-doc-memo-commandant-name
+  description: funky-doc-memo-commandant-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: commandant_memo.txt
   access:
   - HeadOfSecurity # TODO: Replace this with Commandant when that gets added
 
 - type: document
-  id: DocMemoCL
-  name: doc-memo-cl-name
-  description: doc-memo-cl-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCL
+  name: funky-doc-memo-cl-name
+  description: funky-doc-memo-cl-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: cl_memo.txt
   access:
   - Corporate
 
 - type: document
-  id: DocMemoCMO
-  name: doc-memo-cmo-name
-  description: doc-memo-cmo-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCMO
+  name: funky-doc-memo-cmo-name
+  description: funky-doc-memo-cmo-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: cmo_memo.txt
   access:
   - ChiefMedicalOfficer
 
 - type: document
-  id: DocMemoCourier
-  name: doc-memo-courier-name
-  description: doc-memo-courier-desc
-  category: DocCatMemo
+  id: FunkyDocMemoCourier
+  name: funky-doc-memo-courier-name
+  description: funky-doc-memo-courier-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: courier_memo.txt
 
 - type: document
-  id: DocMemoDeathSquad
-  name: doc-memo-death-squad-name
-  description: doc-memo-death-squad-desc
-  category: DocCatMemo
+  id: FunkyDocMemoDeathSquad
+  name: funky-doc-memo-death-squad-name
+  description: funky-doc-memo-death-squad-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: death_squad_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoDetective
-  name: doc-memo-detective-name
-  description: doc-memo-detective-desc
-  category: DocCatMemo
+  id: FunkyDocMemoDetective
+  name: funky-doc-memo-detective-name
+  description: funky-doc-memo-detective-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: detective_memo.txt
   access:
   - Detective
 
 - type: document
-  id: DocMemoERTChaplain
-  name: doc-memo-ert-chaplain-name
-  description: doc-memo-ert-chaplain-desc
-  category: DocCatMemo
+  id: FunkyDocMemoERTChaplain
+  name: funky-doc-memo-ert-chaplain-name
+  description: funky-doc-memo-ert-chaplain-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: ert_chaplain_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoERTEngineer
-  name: doc-memo-ert-engineer-name
-  description: doc-memo-ert-engineer-desc
-  category: DocCatMemo
+  id: FunkyDocMemoERTEngineer
+  name: funky-doc-memo-ert-engineer-name
+  description: funky-doc-memo-ert-engineer-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: ert_engineer_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoERTJanitor
-  name: doc-memo-ert-janitor-name
-  description: doc-memo-ert-janitor-desc
-  category: DocCatMemo
+  id: FunkyDocMemoERTJanitor
+  name: funky-doc-memo-ert-janitor-name
+  description: funky-doc-memo-ert-janitor-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: ert_janitor_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoERTLeader
-  name: doc-memo-ert-leader-name
-  description: doc-memo-ert-leader-desc
-  category: DocCatMemo
+  id: FunkyDocMemoERTLeader
+  name: funky-doc-memo-ert-leader-name
+  description: funky-doc-memo-ert-leader-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: ert_leader_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoERTMedic
-  name: doc-memo-ert-medic-name
-  description: doc-memo-ert-medic-desc
-  category: DocCatMemo
+  id: FunkyDocMemoERTMedic
+  name: funky-doc-memo-ert-medic-name
+  description: funky-doc-memo-ert-medic-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: ert_medic_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoERTSecurityOfficer
-  name: doc-memo-ert-security-officer-name
-  description: doc-memo-ert-security-officer-desc
-  category: DocCatMemo
+  id: FunkyDocMemoERTSecurityOfficer
+  name: funky-doc-memo-ert-security-officer-name
+  description: funky-doc-memo-ert-security-officer-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: ert_security_officer_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoFitnessInstructor
-  name: doc-memo-fitness-instructor-name
-  description: doc-memo-fitness-instructor-desc
-  category: DocCatMemo
+  id: FunkyDocMemoFitnessInstructor
+  name: funky-doc-memo-fitness-instructor-name
+  description: funky-doc-memo-fitness-instructor-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: fitness_instructor_memo.txt
 
 - type: document
-  id: DocMemoHD
-  name: doc-memo-hd-name
-  description: doc-memo-hd-desc
-  category: DocCatMemo
+  id: FunkyDocMemoHD
+  name: funky-doc-memo-hd-name
+  description: funky-doc-memo-hd-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: hd_memo.txt
   access:
   - HospitalityDirector
 
 - type: document
-  id: DocMemoIAA
-  name: doc-memo-iaa-name
-  description: doc-memo-iaa-desc
-  category: DocCatMemo
+  id: FunkyDocMemoIAA
+  name: funky-doc-memo-iaa-name
+  description: funky-doc-memo-iaa-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: iaa_memo.txt
   access:
   - InternalAffairs
 
 - type: document
-  id: DocMemoJanitor
-  name: doc-memo-janitor-name
-  description: doc-memo-janitor-desc
-  category: DocCatMemo
+  id: FunkyDocMemoJanitor
+  name: funky-doc-memo-janitor-name
+  description: funky-doc-memo-janitor-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: janitor_memo.txt
 
 - type: document
-  id: DocMemoLibrarian
-  name: doc-memo-librarian-name
-  description: doc-memo-librarian-desc
-  category: DocCatMemo
+  id: FunkyDocMemoLibrarian
+  name: funky-doc-memo-librarian-name
+  description: funky-doc-memo-librarian-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: librarian_memo.txt
 
 - type: document
-  id: DocMemoLieutenant
-  name: doc-memo-lieutenant-name
-  description: doc-memo-lieutenant-desc
-  category: DocCatMemo
+  id: FunkyDocMemoLieutenant
+  name: funky-doc-memo-lieutenant-name
+  description: funky-doc-memo-lieutenant-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: lieutenant_memo.txt
   access:
   - Security
 
 - type: document
-  id: DocMemoMagistrate
-  name: doc-memo-magistrate-name
-  description: doc-memo-magistrate-desc
-  category: DocCatMemo
+  id: FunkyDocMemoMagistrate
+  name: funky-doc-memo-magistrate-name
+  description: funky-doc-memo-magistrate-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: magistrate_memo.txt
   access:
   - Magistrate
 
 - type: document
-  id: DocMemoMedicalDoctor
-  name: doc-memo-medical-doctor-name
-  description: doc-memo-medical-doctor-desc
-  category: DocCatMemo
+  id: FunkyDocMemoMedicalDoctor
+  name: funky-doc-memo-medical-doctor-name
+  description: funky-doc-memo-medical-doctor-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: medical_doctor_memo.txt
 
 - type: document
-  id: DocMemoMedicalIntern
-  name: doc-memo-medical-intern-name
-  description: doc-memo-medical-intern-desc
-  category: DocCatMemo
+  id: FunkyDocMemoMedicalIntern
+  name: funky-doc-memo-medical-intern-name
+  description: funky-doc-memo-medical-intern-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: medical_intern_memo.txt
 
 - type: document
-  id: DocMemoMusician
-  name: doc-memo-musician-name
-  description: doc-memo-musician-desc
-  category: DocCatMemo
+  id: FunkyDocMemoMusician
+  name: funky-doc-memo-musician-name
+  description: funky-doc-memo-musician-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: musician_memo.txt
 
 - type: document
-  id: DocMemoNCT
-  name: doc-memo-nct-name
-  description: doc-memo-nct-desc
-  category: DocCatMemo
+  id: FunkyDocMemoNCT
+  name: funky-doc-memo-nct-name
+  description: funky-doc-memo-nct-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: nct_memo.txt
   access:
   - CentralCommand
 
 - type: document
-  id: DocMemoParamedic
-  name: doc-memo-paramedic-name
-  description: doc-memo-paramedic-desc
-  category: DocCatMemo
+  id: FunkyDocMemoParamedic
+  name: funky-doc-memo-paramedic-name
+  description: funky-doc-memo-paramedic-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: paramedic_memo.txt
 
 - type: document
-  id: DocMemoPsychologist
-  name: doc-memo-psychologist-name
-  description: doc-memo-psychologist-desc
-  category: DocCatMemo
+  id: FunkyDocMemoPsychologist
+  name: funky-doc-memo-psychologist-name
+  description: funky-doc-memo-psychologist-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: psychologist_memo.txt
 
 - type: document
-  id: DocMemoQM
-  name: doc-memo-qm-name
-  description: doc-memo-qm-desc
-  category: DocCatMemo
+  id: FunkyDocMemoQM
+  name: funky-doc-memo-qm-name
+  description: funky-doc-memo-qm-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: qm_memo.txt
   access:
   - Quartermaster
 
 - type: document
-  id: DocMemoRD
-  name: doc-memo-rd-name
-  description: doc-memo-rd-desc
-  category: DocCatMemo
+  id: FunkyDocMemoRD
+  name: funky-doc-memo-rd-name
+  description: funky-doc-memo-rd-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: rd_memo.txt
   access:
   - ResearchDirector
 
 - type: document
-  id: DocMemoResearchAssistant
-  name: doc-memo-research-assistant-name
-  description: doc-memo-research-assistant-desc
-  category: DocCatMemo
+  id: FunkyDocMemoResearchAssistant
+  name: funky-doc-memo-research-assistant-name
+  description: funky-doc-memo-research-assistant-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: research_assistant_memo.txt
 
 - type: document
-  id: DocMemoScientist
-  name: doc-memo-scientist-name
-  description: doc-memo-scientist-desc
-  category: DocCatMemo
+  id: FunkyDocMemoScientist
+  name: funky-doc-memo-scientist-name
+  description: funky-doc-memo-scientist-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: scientist_memo.txt
 
 - type: document
-  id: DocMemoSecurityCadet
-  name: doc-memo-security-cadet-name
-  description: doc-memo-security-cadet-desc
-  category: DocCatMemo
+  id: FunkyDocMemoSecurityCadet
+  name: funky-doc-memo-security-cadet-name
+  description: funky-doc-memo-security-cadet-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: security_cadet_memo.txt
   access:
   - Security
 
 - type: document
-  id: DocMemoSecurityOfficer
-  name: doc-memo-security-officer-name
-  description: doc-memo-security-officer-desc
-  category: DocCatMemo
+  id: FunkyDocMemoSecurityOfficer
+  name: funky-doc-memo-security-officer-name
+  description: funky-doc-memo-security-officer-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: security_officer_memo.txt
   access:
   - Security
 
 - type: document
-  id: DocMemoServiceWorker
-  name: doc-memo-service-worker-name
-  description: doc-memo-service-worker-desc
-  category: DocCatMemo
+  id: FunkyDocMemoServiceWorker
+  name: funky-doc-memo-service-worker-name
+  description: funky-doc-memo-service-worker-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: service_worker_memo.txt
 
 - type: document
-  id: DocMemoStationEngineer
-  name: doc-memo-station-engineer-name
-  description: doc-memo-station-engineer-desc
-  category: DocCatMemo
+  id: FunkyDocMemoStationEngineer
+  name: funky-doc-memo-station-engineer-name
+  description: funky-doc-memo-station-engineer-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: station_engineer_memo.txt
 
 - type: document
-  id: DocMemoTechnicalAssistant
-  name: doc-memo-technical-assistant-name
-  description: doc-memo-technical-assistant-desc
-  category: DocCatMemo
+  id: FunkyDocMemoTechnicalAssistant
+  name: funky-doc-memo-technical-assistant-name
+  description: funky-doc-memo-technical-assistant-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: technical_assistant_memo.txt
 
 - type: document
-  id: DocMemoWarden
-  name: doc-memo-warden-name
-  description: doc-memo-warden-desc
-  category: DocCatMemo
+  id: FunkyDocMemoWarden
+  name: funky-doc-memo-warden-name
+  description: funky-doc-memo-warden-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: warden_memo.txt
   access:
   - Armory
 
 - type: document
-  id: DocMemoXO
-  name: doc-memo-xo-name
-  description: doc-memo-xo-desc
-  category: DocCatMemo
+  id: FunkyDocMemoXO
+  name: funky-doc-memo-xo-name
+  description: funky-doc-memo-xo-desc
+  category: FunkyDocCatMemo
   paperPrototype: Paper
   contentFileName: xo_memo.txt
   access:
