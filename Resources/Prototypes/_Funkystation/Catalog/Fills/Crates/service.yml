@@ -56,3 +56,16 @@
     contents:
     - id: LaundryBag
       amount: 7
+
+# Payment Squares
+- type: entity
+  parent: CrateGenericSteel
+  id: CrateServicePaymentSquares
+  name: payment square crate
+  description: Contains a box of unclaimed payment squares.
+  components:
+    - type: EntityTableContainerFill
+      containers:
+        entity_storage: !type:AllSelector
+          children:
+            - id: BoxPaymentSquare

@@ -121,17 +121,16 @@
     board: DocumentPrinterXOCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocCommandPromotion
-    - DocJobTransfer
-    - DocDemotionNotice
-    - DocGeneralComplaint
-    emagDocuments:
-    - DocSyndicateRecruitment
-    managerDocuments:
-    - DocClownAAForm
-    - DocXOMurder
+    - FunkyDocCMD01
+    - FunkyDocCMD02
+    - FunkyDocCMD03
+    #emagDocuments: # Not yet implemented
+    #- DocSyndicateRecruitment
+    #managerDocuments:
+    #- DocClownAAForm
+    #- DocXOMurder
 
-# For public use (no command or otherwise "classified" documents)
+# For public use (no command, sec, or IA documents)
 - type: entity
   parent: BaseDocumentPrinter
   id: DocumentPrinterPublic
@@ -139,11 +138,9 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocBuildingPermit
+    - FunkyDocENG01
+    - FunkyDocRND01
+    - FunkyDocRND02
     # Memoranda - Sorted alphabetically by category
     # ENG memos
     - DocMemoStationEngineer
@@ -171,17 +168,6 @@
     - DocMemoLibrarian
     - DocMemoMusician
     - DocMemoServiceWorker
-    # Putting these at the bottom since they should probably be moved anyway
-    # INT memos - TODO: Add a separate IA printer and move these there
-    - DocMemoIAA
-    - DocMemoMagistrate
-    # ASC memos - TODO: Add a separate ASC printer and move these there
-    - DocMemoCommandant
-    - DocMemoDetective
-    - DocMemoLieutenant
-    - DocMemoSecurityCadet
-    - DocMemoSecurityOfficer
-    - DocMemoWarden
     emagDocuments:
     - DocMemoSyndicate
     - DocSyndicateRecruitment
@@ -196,7 +182,7 @@
     - DocClownAAForm
     - DocXOMurder
 
-# For Command (should have all documents except CC/ASC specific ones)
+# For Command (should have all documents except CC specific ones)
 - type: entity
   parent: BaseDocumentPrinter
   id: DocumentPrinterBridge
@@ -206,16 +192,17 @@
     board: DocumentPrinterBridgeCircuitboard
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
-    - DocCommandPromotion
-    - DocJobTransfer
-    - DocDemotionNotice
-    - DocNda
-    - DocAnomalyLog
-    - DocAutopsy
-    - DocMaterialRequest
-    - DocDepartmentAudit
-    - DocBuildingPermit
+    - FunkyDocCMD01
+    - FunkyDocCMD02
+    - FunkyDocCMD03
+    - FunkyDocCMD04
+    - FunkyDocENG01
+    - FunkyDocIAB01
+    - FunkyDocIAB02
+    - FunkyDocSEC01
+    - FunkyDocSEC02
+    - FunkyDocRND01
+    - FunkyDocRND02
     # Memoranda - Sorted alphabetically by category
     # CMD memos
     - DocMemoCaptain
@@ -290,3 +277,39 @@
     - DocMemoERTMedic
     - DocMemoERTSecurityOfficer
     - DocMemoNCT
+
+# For Internal Affairs (sec and IA documents)
+- type: entity
+  parent: BaseDocumentPrinter
+  id: FunkyDocumentPrinterIA
+  suffix: Internal Affairs
+  components:
+  - type: Machine
+    board: FunkyDocumentPrinterIACircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - FunkyDocIAB01
+    - FunkyDocIAB02
+    - FunkyDocSEC01
+    - FunkyDocSEC02
+    - DocMemoIAA
+    - DocMemoMagistrate
+
+# For Security (just sec documents)
+- type: entity
+  parent: BaseDocumentPrinter
+  id: FunkyDocumentPrinterSecurity
+  suffix: Security
+  components:
+  - type: Machine
+    board: FunkyDocumentPrinterSecurityCircuitboard
+  - type: DocumentPrinter
+    availableDocuments:
+    - FunkyDocSEC01
+    - FunkyDocSEC02
+    - DocMemoCommandant
+    - DocMemoDetective
+    - DocMemoLieutenant
+    - DocMemoSecurityCadet
+    - DocMemoSecurityOfficer
+    - DocMemoWarden
