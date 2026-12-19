@@ -31,6 +31,8 @@ guide-entry-nclp-article-3-section-08 = Service SOP
 guide-entry-nclp-article-3-section-09 = Civilians SOP
 guide-entry-nclp-article-3-section-10 = Addendum: ASC Provisional SOP
 
+funky-guide-entry-nclp-article-4 = Article 4: Union Rights & Regulations
+
 guide-entry-nclp-article-5 = Article 5: Sentencing & Court Guidelines
 guide-entry-nclp-article-5-section-01 = Definitions
 guide-entry-nclp-article-5-section-02 = Sentencing guidelines
