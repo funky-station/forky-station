@@ -128,7 +128,6 @@
     - FunkyDocMemoXO
     emagDocuments:
     - FunkyDocMemoSyndicate
-    - DocSyndicateRecruitment
     managerDocuments:
     - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
     - FunkyDocMemoAssistant # Starts with CIV alphabetically
@@ -178,7 +177,6 @@
     - FunkyDocMemoServiceWorker
     emagDocuments:
     - FunkyDocMemoSyndicate
-    - DocSyndicateRecruitment
     managerDocuments:
     - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
     - FunkyDocMemoAssistant # Starts with CIV alphabetically
@@ -252,7 +250,6 @@
     - FunkyDocMemoServiceWorker
     emagDocuments:
     - FunkyDocMemoSyndicate
-    - DocSyndicateRecruitment
     managerDocuments:
     - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
     - FunkyDocMemoAssistant # Starts with CIV alphabetically
@@ -275,7 +272,7 @@
     - FunkyDocMemoCCQO
     - FunkyDocMemoDeathSquad
     - FunkyDocMemoERTChaplain
-    - FunkyDocMemoERTEnginer
+    - FunkyDocMemoERTEngineer
     - FunkyDocMemoERTJanitor
     - FunkyDocMemoERTLeader
     - FunkyDocMemoERTMedic
@@ -303,7 +300,6 @@
     - FunkyDocMemoMagistrate
     emagDocuments:
     - FunkyDocMemoSyndicate
-    - DocSyndicateRecruitment
     managerDocuments:
     - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
     - FunkyDocMemoAssistant # Starts with CIV alphabetically
@@ -333,7 +329,6 @@
     - FunkyDocMemoWarden
     emagDocuments:
     - FunkyDocMemoSyndicate
-    - DocSyndicateRecruitment
     managerDocuments:
     - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
     - FunkyDocMemoAssistant # Starts with CIV alphabetically

@@ -1,49 +1,49 @@
 ﻿# Revealed only while the manager wire is cut
 
 - type: document
-  id: DocMemoAssistant
-  name: doc-memo-assistant-name
-  description: doc-memo-assistant-desc
-  category: DocCatMemo
+  id: FunkyDocMemoAssistant
+  name: funky-doc-memo-assistant-name
+  description: funky-doc-memo-assistant-desc
+  category: DocCatUnregulatedForms
   paperPrototype: Paper
   contentFileName: assistant_memo.txt
 
 - type: document
-  id: DocMemoAutoma
-  name: doc-memo-automa-name
-  description: doc-memo-automa-desc
+  id: FunkyDocMemoAutoma
+  name: funky-doc-memo-automa-name
+  description: funky-doc-memo-automa-desc
   category: DocCatUnregulatedForms
   paperPrototype: Paper
   contentFileName: automa_memo.txt
 
 - type: document
-  id: DocMemoCommandMaid
-  name: doc-memo-command-maid-name
-  description: doc-memo-command-maid-desc
+  id: FunkyDocMemoCommandMaid
+  name: funky-doc-memo-command-maid-name
+  description: funky-doc-memo-command-maid-desc
   category: DocCatUnregulatedForms
   paperPrototype: Paper
   contentFileName: command_maid_memo.txt
 
 - type: document
-  id: DocMemoMime
-  name: doc-memo-mime-name
-  description: doc-memo-mime-desc
+  id: FunkyDocMemoMime
+  name: funky-doc-memo-mime-name
+  description: funky-doc-memo-mime-desc
   category: DocCatUnregulatedForms
   paperPrototype: Paper
   contentFileName: mime_memo.txt
 
 - type: document
-  id: DocMemoPartyMaker
-  name: doc-memo-party-maker-name
-  description: doc-memo-party-maker-desc
+  id: FunkyDocMemoPartyMaker
+  name: funky-doc-memo-party-maker-name
+  description: funky-doc-memo-party-maker-desc
   category: DocCatUnregulatedForms
   paperPrototype: Paper
   contentFileName: party_maker_memo.txt
 
 - type: document
-  id: DocMemoSecurityClown
-  name: doc-memo-security-clown-name
-  description: doc-memo-security-clown-desc
+  id: FunkyDocMemoSecurityClown
+  name: funky-doc-memo-security-clown-name
+  description: funky-doc-memo-security-clown-desc
   category: DocCatUnregulatedForms
   paperPrototype: Paper
   contentFileName: security_clown_memo.txt
@@ -51,25 +51,10 @@
   - Security
 
 - type: document
-  id: DocMemoUnknown
-  name: doc-memo-unknown-name
-  description: doc-memo-unknown-desc
+  id: FunkyDocMemoUnknown
+  name: funky-doc-memo-unknown-name
+  description: funky-doc-memo-unknown-desc
   category: DocCatUnregulatedForms
   paperPrototype: Paper
   contentFileName: unknown_memo.txt
 
-- type: document
-  id: DocXOMurder
-  name: doc-xo-murder-name
-  description: doc-xo-murder-desc
-  category: DocCatUnregulatedForms
-  paperPrototype: Paper
-  contentFileName: test.txt # TODO: Change this
-
-- type: document
-  id: DocClownAAForm
-  name: doc-clown-aa-form-name
-  description: doc-clown-aa-form-desc
-  category: DocCatUnregulatedForms
-  paperPrototype: Paper
-  contentFileName: todo.txt # TODO: Change this

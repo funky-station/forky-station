@@ -1,17 +1,9 @@
 ﻿# Revealed only when emagged
 
 - type: document
-  id: DocSyndicateRecruitment
-  name: doc-memo-syndicate-name
-  description: doc-memo-syndicate-desc
+  id: FunkyDocMemoSyndicate
+  name: funky-doc-memo-syndicate-name
+  description: funky-doc-memo-syndicate-desc
   category: DocCatContraband
   paperPrototype: Paper
   contentFileName: syndicate_memo.txt
-
-- type: document
-  id: DocSyndicateRecruitment
-  name: doc-syndicate-recruitment-name
-  description: doc-syndicate-recruitment-desc
-  category: DocCatContraband
-  paperPrototype: Paper
-  contentFileName: test.txt # TODO: Change this
