@@ -10,7 +10,6 @@
   description: A short analysis essay on a popular science fiction topic.
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base
