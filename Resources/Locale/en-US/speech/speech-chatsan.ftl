@@ -133,8 +133,10 @@ chatsan-replacement-47 = see ya
 chatsan-word-48 = rn
 chatsan-replacement-48 = right now
 
-chatsan-word-49 = atm
-chatsan-replacement-49 = at the moment
+#funky
+chatsan-word-49 = idk
+chatsan-replacement-49 = I don't know
+#end funky
 
 chatsan-word-50 = istg
 chatsan-replacement-50 = I swear to god
@@ -190,5 +192,4 @@ chatsan-replacement-66 = something
 chatsan-word-67 = allg
 chatsan-replacement-67 = all good
 
-chatsan-word-68 = idk
-chatsan-replacement-68 = i don't know
+

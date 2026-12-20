@@ -1,0 +1,4 @@
+- type: accent
+  id: chatsanitize
+  wordReplacements:
+  - !Remove chatsan-word-68
