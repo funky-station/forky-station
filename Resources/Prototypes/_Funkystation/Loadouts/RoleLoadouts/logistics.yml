@@ -1,0 +1,18 @@
+- type: roleLoadout
+  id: JobFunkyCourier # Should be FunkyJobCourier but the way the game gets roleLoadouts from jobs is hardcoded
+  groups:
+  - GroupTankHarness
+  - FunkyCourierHead
+  - FunkyEyewearDefaultLowerClass
+  - FunkyLogisticsNeck
+  - FunkyCourierUniform
+  - FunkyCourierOuterClothing
+  - FunkyCourierShoes
+  - CargoTechnicianBackpack
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  #- FunkyCourierJobTrinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid

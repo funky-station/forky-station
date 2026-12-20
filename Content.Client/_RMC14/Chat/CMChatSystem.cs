@@ -1,7 +1,4 @@
 ﻿// Persistence: Chat stacking from RMC14 - pull/7587
-
-using System.Linq;
-using Content.Client._Funkystation.UserInterface.Controls;
 using Content.Client.UserInterface.Systems.Chat.Widgets;
 using Content.Shared._RMC14.CCVar;
 using Content.Shared.Chat;
@@ -16,13 +13,6 @@ public sealed partial class CMChatSystem : EntitySystem // Persistence: SharedCM
     [Dependency] private IConfigurationManager _config = default!;
 
     private int _repeatHistory;
-
-    public override void Initialize()
-    {
-        // base.Initialize();
-
-        Subs.CVar(_config, RMCCVars.RMCChatRepeatHistory, v => _repeatHistory = v, true);
-    }
 
     public bool TryRepetition(ChatBox chat, OutputPanel contents, FormattedMessage message, NetEntity sender, string unwrapped, ChatChannel channel, bool repeatCheckSender)
     {
@@ -67,40 +57,9 @@ public sealed partial class CMChatSystem : EntitySystem // Persistence: SharedCM
         return repeated;
     }
 
-    /// <summary>
-    /// Funky - orphan any ghost follow links attached to repeated messages and attach the new link instead
-    /// </summary>
-    /// <param name="chat"></param>
-    /// <param name="control"></param>
-    /// <param name="sender"></param>
-    /// <param name="unwrapped"></param>
-    /// <param name="channel"></param>
-    /// <param name="repeatCheckSender"></param>
-    public void UpdateGhostFollowLink(ChatBox chat, GhostFollowLabel? control, NetEntity sender, string unwrapped, ChatChannel channel, bool repeatCheckSender)
+    protected override void PostInject()
     {
-        foreach (var old in chat.RepeatQueue)
-        {
-            if (!old.Message.Equals(unwrapped) ||
-                old.Channel != channel)
-            {
-                continue;
-            }
-
-            if (repeatCheckSender &&
-                !old.SenderEntity.Equals(sender))
-            {
-                continue;
-            }
-
-            old.GhostFollowLink?.Orphan();
-            old.GhostFollowLink = control;
-            break;
-        }
-    }
-
-    // funky
-    public void AddGhostFollowLink(ChatBox chat, GhostFollowLabel? control)
-    {
-        chat.RepeatQueue.LastOrDefault()?.GhostFollowLink = control;
+        base.PostInject();
+        _config.OnValueChanged(RMCCVars.RMCChatRepeatHistory, v => _repeatHistory = v, true);
     }
 }

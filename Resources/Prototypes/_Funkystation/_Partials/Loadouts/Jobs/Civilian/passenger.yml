@@ -1,0 +1,31 @@
+# Not really sure if any of these should exist on Funky at all. But that's a decision for a later PR.
+
+# Face
+- type: loadout
+  id: PassengerFace
+  effects: !Remove
+
+# Rainbow
+- type: loadout
+  id: RainbowJumpsuit
+  effects: !Remove
+
+# Rainbow Jumpskirt
+- type: loadout
+  id: RainbowJumpskirt
+  effects: !Remove
+
+  # Ancient
+- type: loadout
+  id: AncientJumpsuit
+  effects: !Remove
+
+# Neck
+- type: loadout
+  id: Mantle
+  effects: !Remove
+
+  # Gloves
+- type: loadout
+  id: PassengerGloves
+  effects: !Remove
