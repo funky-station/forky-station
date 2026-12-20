@@ -1,0 +1,15 @@
+- type: gamePreset
+  id: ForkyGreener
+  alias:
+  - Forky
+  - Fucky
+  - ForkyGreener
+  - FunkyGreener
+  name: forkygreener-title
+  showInVote: false # meant for playtests not voting
+  description: forkygreener-description
+  rules:
+  - BasicRoundstartVariation
+  - MeteorSwarmScheduler
+  - SpaceTrafficControlEventScheduler
+  - ForkyGreenerEventScheduler
