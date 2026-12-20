@@ -191,4 +191,4 @@ chatsan-word-67 = allg
 chatsan-replacement-67 = all good
 
 chatsan-word-68 = idk
-chatsan-replacement-66 = I don't know
+chatsan-replacement-68 = i don't know
