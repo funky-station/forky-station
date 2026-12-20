@@ -11,7 +11,7 @@
        !type:String
        pda
   - type: Sprite
-    sprite: Objects/Devices/pda.rsi
+    sprite:  _Funkystation/Objects/Devices/pda.rsi # Funky # use Funky's prites for PDAs instead of Wizden's
     layers:
     - map: [ "enum.PdaVisualLayers.Base" ]
       state: "pda"
@@ -24,7 +24,7 @@
       shader: "unshaded"
       visible: false
   - type: Icon
-    sprite: Objects/Devices/pda.rsi
+    sprite: _Funkystation/Objects/Devices/pda.rsi # Funky # use Funky's prites for PDAs instead of Wizden's
     state: pda
   - type: Pda
     paiSlot:
@@ -135,7 +135,7 @@
   abstract: true
   components:
   - type: Sprite
-    sprite: Objects/Devices/pda.rsi
+    sprite: _Funkystation/Objects/Devices/pda.rsi # Funky # use Funky's prites for PDAs instead of Wizden's
     layers:
     - map: [ "enum.PdaVisualLayers.Base" ]
       state: "pda"
