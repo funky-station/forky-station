@@ -1,0 +1,4 @@
+- type: accent
+  id: chatsanitize
+  wordReplacements:
+    chatsan-word-49: !Remove # Gotta get my paycheck out my AT THE MOMENT machine. What
