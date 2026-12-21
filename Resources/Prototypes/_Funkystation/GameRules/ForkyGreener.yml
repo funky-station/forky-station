@@ -9,7 +9,7 @@
     - !type:NestedSelector
       tableId: CalmPestEventsTable
     - !type:NestedSelector
-      tableId: SpicyPestEventsTable
+      tableId: ForkyGreenerSpicyPestEventsTable
 
 - type: entity
   id: ForkyGreenerEventScheduler # The event scheduler used in forkygreener
@@ -19,3 +19,31 @@
     scheduledGameRules: !type:NestedSelector
       tableId: ForkyGreenerGameRulesTable
 
+- type: entityTable
+  id: ForkyGreenerSpicyPestEventsTable # This is pretty much just SpicyPestsTable without the rat king
+  table: !type:AllSelector
+    children:
+    - id: SnailMigration
+
+- type: entityTable
+  id: ForkyGreenerMeteorSwarmEventsTable # MeteorSwarmEventTable without the silly things such as the rod
+  table: !type:AllSelector
+    children:
+    - !type:NestedSelector
+      tableId: MeteorSwarmDustEventsTable
+    - id: MeteorSwarmSmall
+    - id: MeteorSwarmMedium
+    - id: MeteorSwarmLarge
+
+- type: entity
+  parent: BaseGameRule
+  id: ForkyGreenerMeteorScheduler # This is the scheduler for the ForkyGreenerMeteorSwarmEventsTable
+  components:
+  - type: GameRule
+  - type: BasicStationEventScheduler
+    minimumTimeUntilFirstEvent: 600 # 10 min should be 600
+    minMaxEventTiming:
+      min: 750 # 12.5 min should be 750
+      max: 930 # 17.5 min should be 930
+    scheduledGameRules: !type:NestedSelector
+      tableId: ForkyGreenerMeteorSwarmEventsTable
