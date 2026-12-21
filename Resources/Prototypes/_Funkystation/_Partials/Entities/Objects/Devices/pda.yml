@@ -2,9 +2,9 @@
   id: BasePDA
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Devices/pda.rsi # Funky # use Funky's prites for PDAs instead of Wizden's
+    sprite: _Funkystation/Objects/Devices/pda.rsi
   - type: Icon
-    sprite: _Funkystation/Objects/Devices/pda.rsi # Funky # use Funky's prites for PDAs instead of Wizden's
+    sprite: _Funkystation/Objects/Devices/pda.rsi
   - type: Pda
     bankCardSlot:
       name: bank-card-slot-name
@@ -24,4 +24,4 @@
   id: BaseWidePDA
   components:
   - type: Sprite
-    sprite: _Funkystation/Objects/Devices/pda.rsi # Funky # use Funky's prites for PDAs instead of Wizden's
+    sprite: _Funkystation/Objects/Devices/pda.rsi
