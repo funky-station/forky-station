@@ -1,0 +1,13 @@
+- type: entity
+  id: BookSpaceLaw
+  parent: BaseGuidebook
+  name: corporate law
+  description: A heavy grey book that contains information on corporate law, security procedures, and contraband classifications. It's been beaten up, and the cover is close to falling apart. # Funky description change
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/Books/NCLP.rsi
+    layers: !Clear
+    - state: article2
+  - type: GuideHelp
+    guides: !Clear
+    - Article_2
