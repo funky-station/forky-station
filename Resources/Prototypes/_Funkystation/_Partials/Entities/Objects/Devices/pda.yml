@@ -1,6 +1,10 @@
 - type: entity
   id: BasePDA
   components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Devices/pda.rsi # Funky # use Funky's prites for PDAs instead of Wizden's
+  - type: Icon
+    sprite: _Funkystation/Objects/Devices/pda.rsi # Funky # use Funky's prites for PDAs instead of Wizden's
   - type: Pda
     bankCardSlot:
       name: bank-card-slot-name
@@ -15,3 +19,9 @@
     containers:
       PDA-bank-card: !type:ContainerSlot
         showEnts: false
+
+- type: entity
+  id: BaseWidePDA
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Devices/pda.rsi # Funky # use Funky's prites for PDAs instead of Wizden's
