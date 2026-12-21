@@ -1,0 +1,60 @@
+- type: roleLoadout
+  id: JobFunkyCommandant # Should be FunkyJobCommandant but the way the game gets roleLoadouts from jobs is hardcoded
+  groups:
+  # No GroupTankHarness because they get a back slot with FunkyCommandantOuterClothing
+  - FunkyCommandantHead
+  - FunkyEyewearDefaultUpperClass
+  - FunkyCommandantNeck
+  - FunkyCommandantUniform
+  - FunkyCommandantOuterClothing
+  - SecurityShoes
+  - SecurityBelt
+  - SecurityBackpack
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+  - FunkyCommandantJobTrinkets
+  - GroupSpeciesBreathToolSecurity
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobFunkyDispatcher # Should be FunkyJobDispatcher but the way the game gets roleLoadouts from jobs is hardcoded
+  groups:
+  # No GroupTankHarness because they get a back slot with SecurityOuterClothing
+  - SecurityHead
+  - FunkyEyewearDefaultUpperClass
+  - FunkySecurityNeck
+  - SecurityJumpsuit
+  - SecurityOuterClothing
+  - FunkySecurityGloves
+  - SecurityShoes
+  - SecurityBelt
+  - SecurityBackpack
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+  - SecurityJobTrinkets
+  - GroupSpeciesBreathToolSecurity
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobFunkyLieutenant # Should be FunkyJobLieutenant but the way the game gets roleLoadouts from jobs is hardcoded
+  groups:
+  # No GroupTankHarness because they get a back slot with SecurityOuterClothing
+  - SecurityHead
+  - FunkyEyewearDefaultUpperClass
+  - FunkySecurityNeck
+  - SecurityJumpsuit
+  - SecurityOuterClothing
+  - FunkySecurityGloves
+  - SecurityShoes
+  - SecurityBelt
+  - SecurityBackpack
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+  - SecurityJobTrinkets
+  - GroupSpeciesBreathToolSecurity
+  - GroupBreathToolDecapoid # MACRO: Decapoid

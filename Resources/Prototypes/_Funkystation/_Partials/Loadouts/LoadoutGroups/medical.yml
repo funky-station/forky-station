@@ -1,0 +1,128 @@
+# Generic
+
+- type: loadoutGroup
+  id: MedicalMask
+  name: funky-loadout-group-face
+
+- type: loadoutGroup
+  id: MedicalShoes
+  name: funky-loadout-group-shoes
+  loadouts:
+  - WhiteShoes
+  - MedicalWinterBoots
+
+# Chief Medical Officer
+
+- type: loadoutGroup
+  id: ChiefMedicalOfficerHead
+  name: funky-loadout-group-head
+  loadouts: !Clear
+  - FunkyMedicalScrubcapTeal
+  - FunkyMedicalFaceshield
+
+- type: loadoutGroup
+  id: ChiefMedicalOfficerJumpsuit
+  name: funky-loadout-group-uniform
+  loadouts: !Clear
+  - FunkyMedicalScrubsTeal
+  - FunkyMedicalScrubsTealSleeveless
+  - FunkyCMODress
+  - FunkyCMODressStockings
+  - FunkyCMOJumpsuit
+
+- type: loadoutGroup
+  id: ChiefMedicalOfficerOuterClothing
+  name: funky-loadout-group-outer-clothing
+  loadouts: !Clear
+  - FunkyCMOLabcoat
+  - FunkyCMOWinterLabcoat
+
+- type: loadoutGroup
+  id: ChiefMedicalOfficerShoes
+  name: funky-loadout-group-shoes
+
+# Unused job trinket loadoutGroups go here on the off chance that upstream uncomments and uses them
+# If that happens, partial prototypes will automagically combine them!
+# Otherwise, since they aren't !partialOnly, they will be read as normal prototypes, hence them still having names
+- type: loadoutGroup
+  id: ChiefMedicalOfficerJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - FunkyCommandWhistle
+
+# Medical Doctor
+
+- type: loadoutGroup
+  id: MedicalDoctorHead
+  name: funky-loadout-group-head
+  loadouts: !Clear
+  - FunkyMedicalScrubcapBlack
+  - FunkyMedicalScrubcapBlue
+  - FunkyMedicalScrubcapTeal
+  - FunkyMedicalFaceshield
+
+- type: loadoutGroup
+  id: MedicalDoctorJumpsuit
+  name: funky-loadout-group-uniform
+  loadouts: !Clear
+  - FunkyMedicalScrubsBlue
+  - FunkyMedicalScrubsBlueSleeveless
+  - FunkyMedicalScrubsTeal
+  - FunkyMedicalScrubsTealSleeveless
+  - FunkyMedicalScrubsBlack
+  - FunkyMedicalScrubsBlackSleeveless
+  - FunkyMedicalDoctorDress
+  - FunkyMedicalDoctorDressStockings
+  - FunkyMedicalDoctorJumpsuit
+
+- type: loadoutGroup
+  id: MedicalDoctorOuterClothing
+  name: funky-loadout-group-outer-clothing
+  loadouts: !Clear
+  - FunkyMedicalDoctorLabcoat
+  - FunkyMedicalDoctorWinterLabcoat
+
+# Medical Intern
+
+- type: loadoutGroup
+  id: MedicalInternJumpsuit
+  name: funky-loadout-group-uniform
+  loadouts: !Clear
+  - FunkyMedicalInternDress
+  - FunkyMedicalInternJumpsuit
+
+# Chemist
+
+- type: loadoutGroup
+  id: ChemistJumpsuit
+  name: funky-loadout-group-uniform
+  loadouts: !Clear
+  - FunkyChemistDress
+  - FunkyChemistDressStockings
+  - FunkyChemistJumpsuit
+
+- type: loadoutGroup
+  id: ChemistOuterClothing
+  name: funky-loadout-group-outer-clothing
+  loadouts: !Clear
+  - FunkyChemistLabcoat
+  - FunkyChemistWinterLabcoat
+
+# Paramedic
+
+- type: loadoutGroup
+  id: ParamedicHead
+  name: funky-loadout-group-head
+
+- type: loadoutGroup
+  id: ParamedicJumpsuit
+  name: funky-loadout-group-uniform
+
+- type: loadoutGroup
+  id: ParamedicOuterClothing
+  name: funky-loadout-group-outer-clothing
+
+- type: loadoutGroup
+  id: ParamedicShoes
+  name: funky-loadout-group-shoes
