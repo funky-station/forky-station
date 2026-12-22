@@ -1,0 +1,5 @@
+- type: entity
+  id: FireAxeCabinet
+  components:
+  - type: AccessReader
+    access: !Clear [["Command"], ["Engineering"]]
