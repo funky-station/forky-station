@@ -1,7 +1,7 @@
 - type: !PartialOnly entity
   id: Lamp
   components:
-  - !Remove type: HolidayVisuals # Causes a missing texture error because we don't have a sprite for it in the Funky RSI
+  - type: !Remove HolidayVisuals # Causes a missing texture error because we don't have a sprite for it in the Funky RSI
   - type: Sprite
     sprite: _Funkystation/Objects/Misc/Lights/lamp.rsi
   - type: Item
@@ -21,7 +21,7 @@
 - type: !PartialOnly entity
   id: LampGold
   components:
-  - !Remove type: HolidayVisuals # Texture does render correctly on this one, but in Dusty's words, it's a "fat fucking thing taking all the table space"
+  - type: !Remove HolidayVisuals # Texture does render correctly on this one, but in Dusty's words, it's a "fat fucking thing taking all the table space"
   - type: Sprite
     sprite: _Funkystation/Objects/Misc/Lights/lampgreen.rsi
   - type: Item
