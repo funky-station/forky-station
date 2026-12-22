@@ -1,0 +1,82 @@
+## Role Loadouts
+
+- type: roleLoadout
+  id: JobChiefMedicalOfficer
+  groups: !Clear
+  - GroupTankHarness
+  - ChiefMedicalOfficerHead
+  - FunkyEyewearDefaultUpperClass
+  - MedicalMask
+  - ChiefMedicalOfficerJumpsuit
+  - ChiefMedicalOfficerOuterClothing
+  - ChiefMedicalOfficerShoes
+  - AssistiveItems
+  - SurvivalMedical
+  - Trinkets
+  - ChiefMedicalOfficerJobTrinkets
+  - GroupSpeciesBreathToolMedical
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobMedicalDoctor
+  groups: !Clear
+  - GroupTankHarness
+  - MedicalDoctorHead
+  - FunkyEyewearDefaultMiddleClass
+  - MedicalMask
+  - MedicalDoctorJumpsuit
+  - MedicalDoctorOuterClothing
+  - MedicalShoes
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalMedical
+  - Trinkets
+  - GroupSpeciesBreathToolMedical
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobMedicalIntern
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
+  - MedicalInternJumpsuit
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalMedical
+  - Trinkets
+  - GroupSpeciesBreathToolMedical
+  - GroupBreathToolDecapoid # MACRO: Decapoid
+
+- type: roleLoadout
+  id: JobChemist
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
+  - MedicalMask
+  - ChemistJumpsuit
+  - ChemistOuterClothing
+  - FunkyChemistGloves
+  - FunkyChemistBoots
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalMedical
+  - Trinkets
+  - GroupSpeciesBreathToolMedical
+  - GroupBreathToolDecapoid
+
+- type: roleLoadout
+  id: JobParamedic
+  groups: !Clear
+  - GroupTankHarness
+  - ParamedicHead
+  - FunkyEyewearDefaultMiddleClass
+  - MedicalMask
+  - ParamedicJumpsuit
+  - ParamedicOuterClothing
+  - ParamedicShoes
+  - FunkyPager
+  - AssistiveItems
+  - SurvivalMedical
+  - Trinkets
+  - GroupSpeciesBreathToolMedical
+  - GroupBreathToolDecapoid # MACRO: Decapoid

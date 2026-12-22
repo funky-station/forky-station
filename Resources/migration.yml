@@ -876,10 +876,15 @@ HolofanProjector: null
 # 2026-08-08 - xo & hd lockers
 LockerHeadOfPersonnelFilled: LockerExecutiveOfficerFilled
 
+# 2026-08-11 - BigGlove Resprite
+ClothingHandsGlovesColorYellow: FuClothingHandsGlovesInsuls
+ClothingHandsGlovesColorYellowBudget: FuClothingHandsGlovesInsulsBudget
+
 # 2026-08-10 - removing mindshields
 CrateSecurityTrackingMindshieldImplants: CrateTrackingImplants
 CrateMindShieldImplants: CrateMedical
 MindshieldImplanter: null
+
 
 # TODO: When the RG-2 and its safe are ported over, uncomment the line below and add a timestamp.
 #GunSafeDisabler: GunSafePistolRg2
@@ -983,39 +988,39 @@ CrateEngineeringThruster: CrateSpaceThruster
 BlastDoorXenoborg: BlastDoorXeno
 BlastDoorXenoborgOpen: BlastDoorXenoOpen
 
-# Dark
+### Dark Tiles
 FloorTileItemDarkDiagonalMini: FloorTileItemDark
 FloorTileItemDarkDiagonal: FloorTileItemDark
 FloorTileItemDarkOffset: FloorTileItemDark
-FloorTileItemDarkSlatsContinuous: FloorTileItemDark
+FloorTileItemDarkSlatsContinuous: FloorTileItemDarkVerticalSlatsBordered
 
-# Steel
+### Steel Tiles
 FloorTileItemSteelDiagonalMini: FloorTileItemSteel
 FloorTileItemSteelDiagonal: FloorTileItemSteel
 FloorTileItemSteelOffset: FloorTileItemSteel
 FloorTileItemShowroom: FloorTileItemSteel
-FloorTileItemSteelSlatsContinuous: FloorTileItemSteel
+FloorTileItemSteelSlatsContinuous: FloorTileItemSteelVerticalSlatsBordered
 
-# White
+### White Tiles
 FloorTileItemWhiteDiagonalMini: FloorTileItemWhite
 FloorTileItemWhiteDiagonal: FloorTileItemWhite
 FloorTileItemWhiteOffset: FloorTileItemWhite
-FloorTileItemWhiteSlatsContinuous: FloorTileItemWhite
+FloorTileItemWhiteSlatsContinuous: FloorTileItemWhiteVerticalSlatsBordered
 
-# Misc
+### Misc Tiles
 FloorTileItemUraniumMarble: FloorTileItemDarkMarble
 FloorTileItemPlasmaMarble: FloorTileItemWhiteMarble
 FloorTileItemEighties: FloorTileItemArcadeBlue
 FloorTileItemArcadeBlue2: FloorTileItemArcadeBlue
-FloorTileItemElevatorShaft: null
-FloorTileItemMining: null
-FloorTileItemMiningLight: null
-FloorTileItemMiningDark: null
-FloorTileItemRockVault: null
+FloorTileItemElevatorShaft: FloorTileItemDark
+FloorTileItemMining: FloorTileItemDarkPlastic
+FloorTileItemMiningLight: FloorTileItemDarkPlastic
+FloorTileItemMiningDark: FloorTileItemDarkPlastic
+FloorTileItemRockVault: FloorTileItemSteel
 FloorTileItemBrassReebe: null
 FloorTileItemBrassFilled: null
 FloorBananiumEntity: null
-FloorTileItemMono: null
+FloorTileItemMono: FloorTileItemSteel
 
 # 2026-07-23
 AirAlarmAssemblyXeno: AirAlarmAssembly
@@ -1035,13 +1040,13 @@ Turnstile: EnergyGate
 MetalDoor: SilverDoor
 MiningWindow: ReinforcedWindow
 MiningWindowDiagonal: ReinforcedWindowDiagonal
-FloorTileItemLightAstroGrass: null
-FloorTileItemGrayConcrete: null
-FloorTileItemGrayConcreteMono: null
-FloorTileItemGrayConcreteSmooth: null
-FloorTileItemOldConcrete: null
-FloorTileItemOldConcreteMono: null
-FloorTileItemOldConcreteSmooth: null
+FloorTileItemLightAstroGrass: FloorTileItemAstroGrass
+FloorTileItemGrayConcrete: FloorTileItemConcrete
+FloorTileItemGrayConcreteMono: FloorTileItemConcreteMono
+FloorTileItemGrayConcreteSmooth: FloorTileItemConcreteSmooth
+FloorTileItemOldConcrete: FloorTileItemConcrete
+FloorTileItemOldConcreteMono: FloorTileItemConcreteMono
+FloorTileItemOldConcreteSmooth: FloorTileItemConcreteSmooth
 FloorTileItemIronsandConcrete: null
 FloorTileItemIronsandConcreteMono: null
 FloorTileItemIronsandConcreteSmooth: null
@@ -1093,7 +1098,7 @@ FloorDesertChasm: FloorChasmEntity
 FloorChromiteChasm: FloorChasmEntity
 
 # 2026-08-06
-FloorTileItemHydro: null
+FloorTileItemHydro: FloorTileItemSteel
 WallRiveted: WallMarble
 WallSpawnAsteroidBananium: null
 WallSpawnAsteroidBananiumCrab: null
@@ -1170,5 +1175,39 @@ StatueBananiumClown: StatueOrnateClown
 DrinkNeurotoxinGlass: null
 
 #2026-08-19
-JanitorServiceLight: null
+#JanitorServiceLight: null #commented out due to funky
 
+# 2026-08-31 RMC Pump/Breech Ports
+WeaponSniperMosin: FuWeaponSniperMosin
+WeaponShotgunKammerer: FuWeaponShotgunKammerer
+WeaponShotgunDoubleBarreled: FuWeaponShotgunDoubleBarreled
+WeaponShotgunSawn: FuWeaponShotgunSawn
+WeaponLauncherChinaLake: FuWeaponLauncherChinaLake
+
+# 2026-09-12 Funky RCD/RPD to Chalk
+RPD: ConstructionChalkBox
+RCD: ConstructionChalkBox
+RCDEmpty: ConstructionChalkBox
+RCDRecharging: ConstructionChalkBox
+RCDAmmo: ConstructionChalk
+
+#2026-08-31
+DrinkWaterJug: JugWater
+
+#2026-09-05
+AsimovCircuitBoard: CrewsimovCircuitBoard
+
+# 2026-10-05 Funky - removed a painting
+PaintingSleepyGypsy: null
+
+# 2026-10-30 - removed almost all HUDs
+BoxSecglasses: null
+ClothingEyesEyepatchHudMedical: null
+ClothingEyesEyepatchHudSecurity: null
+ClothingEyesEyepatchHudDiag: null
+ClothingEyesGlassesSecurity: null
+ClothingEyesHudDiagnostic: null
+ClothingEyesHudMedical: null
+ClothingEyesHudSecurity: null
+ClothingEyesHudCommand: null
+ClothingEyesHudMedSec: null

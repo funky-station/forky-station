@@ -1,0 +1,50 @@
+﻿# Eyewear
+
+# Use this for "blue collar" and/or low-wage jobs (e.g. Logistics, Service)
+- type: loadoutGroup
+  id: FunkyEyewearDefaultLowerClass
+  name: funky-loadout-group-eyewear
+  minLimit: 0
+  loadouts:
+  - Glasses
+  - GlassesJamjar
+  - FunkySunglassesCheap
+  - GlassesJensen
+
+# Use this for most "white collar" jobs (e.g. Medical, Science)
+- type: loadoutGroup
+  id: FunkyEyewearDefaultMiddleClass
+  name: funky-loadout-group-eyewear
+  minLimit: 0
+  loadouts:
+  - Glasses
+  - GlassesJamjar
+  - FunkySunglassesCheap
+  - FunkySunglasses
+  - GlassesJensen
+
+# Use this for Command, Security, and IA
+- type: loadoutGroup
+  id: FunkyEyewearDefaultUpperClass
+  name: funky-loadout-group-eyewear
+  minLimit: 0
+  loadouts:
+  - Glasses
+  - GlassesJamjar
+  - FunkySunglasses
+  - GlassesJensen
+
+# Pagers
+
+- type: loadoutGroup
+  id: FunkyPager
+  name: funky-loadout-group-pager
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - FunkyPagerGray
+  - FunkyPagerBeige
+  - FunkyPagerBlue
+  - FunkyPagerTransCyan
+  - FunkyPagerTransPink
+  - FunkyPagerTransYellow

@@ -1,25 +1,11 @@
-# Engineering
-fu-loadout-group-station-engineer-head = Station Engineer head
-fu-loadout-group-station-engineer-uniform = Station Engineer uniform
-
-fu-loadout-group-technical-assistant-head = Technical Assistant head
-fu-loadout-group-technical-assistant-uniform = Technical Assistant uniform
-
-#Medical
-fu-loadout-group-medical-doctor-head = Medical doctor head
-fu-loadout-group-medical-doctor-outerclothing = Medical Doctor outer clothing
-fu-loadout-group-medical-doctor-uniform = Medical Doctor uniform
-
-
-fu-loadout-group-chemist-outerclothing = Chemist outer clothing
-fu-loadout-group-chemist-uniform = Chemist uniform
-fu-loadout-group-chemist-gloves = Chemist gloves
-fu-loadout-group-chemist-boots = Chemist boots
-
-
-fu-loadout-group-cmo-head = Chief Medical Officer's head
-fu-loadout-group-cmo-outerclothing = Chief Medical Officer's outer clothing
-fu-loadout-group-cmo-uniform = Chief Medical Officer's uniform
-
-fu-loadout-group-medical-intern-head = Medical Intern head
-fu-loadout-group-medical-intern-uniform = Medical Intern uniform
+funky-loadout-group-head = Head
+funky-loadout-group-eyewear = Eyewear
+funky-loadout-group-face = Face
+funky-loadout-group-neckwear = Neckwear
+funky-loadout-group-uniform = Uniform
+funky-loadout-group-outer-clothing = Outer clothing
+funky-loadout-group-gloves = Gloves
+funky-loadout-group-shoes = Shoes
+funky-loadout-group-belt = Belt
+funky-loadout-group-bag = Bag
+funky-loadout-group-pager = Pager

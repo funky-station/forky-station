@@ -16,6 +16,9 @@
   - type: UseDelay
     delay: 0.5
   - type: Appearance
+  - type: Tag #funky start
+    tags:
+    - SharpsTrash #funky end
 
 - type: entity
   abstract: true
@@ -67,6 +70,7 @@
   - type: Tag
     tags:
     - HighRiskItem
+    - SharpsTrash #funky change
   - type: StealTarget
     stealGroup: Hypospray
   - type: SolutionContainerVisuals
@@ -125,7 +129,7 @@
   description: A sterile injector for convenient administration of drugs to patients.
   components:
   - type: Sprite
-    sprite: Objects/Specific/Medical/jetinjector.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/jetinjector.rsi # Funky
     layers:
     - state: jetinjector_base
       map: [ "enum.SolutionContainerLayers.Base" ]
@@ -133,7 +137,7 @@
       map: [ "enum.SolutionContainerLayers.Fill" ]
       visible: false
   - type: Item
-    sprite: Objects/Specific/Medical/jetinjector.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/jetinjector.rsi # Funky
   - type: UseDelay
     delay: 1.5
   - type: Solution
@@ -158,7 +162,7 @@
   description: A pristine, fashionable, high quality injector. Allows for a faster injection, with a slightly larger capacity.
   components:
   - type: Sprite
-    sprite: Objects/Specific/Medical/advanced_jetinjector.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/advanced_jetinjector.rsi # Funky
     layers:
     - state: jetinjector_base
       map: [ "enum.SolutionContainerLayers.Base" ]
@@ -166,7 +170,7 @@
       map: [ "enum.SolutionContainerLayers.Fill" ]
       visible: false
   - type: Item
-    sprite: Objects/Specific/Medical/advanced_jetinjector.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/advanced_jetinjector.rsi # Funky
   - type: SolutionContainerVisuals
     maxFillLevels: 4
   - type: Injector
@@ -195,12 +199,12 @@
   description: A single-dose, non-refillable medipen.
   components:
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: firstaid
       map: ["enum.SolutionContainerLayers.Fill"]
   - type: Item
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     inhandVisuals:
       left:
       - state: base-needle-inhand-left
@@ -239,7 +243,7 @@
   description: A single-dose, non-refillable medipen containing epinephrine and tranexamic acid, used to temporarily stabilize patients in critical condition and buy time for them to recieve proper medical treatment. Beware of overdose.
   components:
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: medipen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -259,7 +263,7 @@
   parent: ChemicalMedipen
   id: AntiPoisonMedipen
   name: poison auto-injector
-  description: A single-dose, non-refillable medipen containing ultravasculine and epinephrine, used to quickly and easily treat toxin poisoning.
+  description: A single-dose, non-refillable medipen containing stellibinin and epinephrine, used to quickly and easily treat poisoning.
   components:
   - type: Item
     inhandVisuals:
@@ -274,7 +278,7 @@
         color: "#573d9e"
       - state: base-colorB-inhand-right
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: penacid
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -285,7 +289,7 @@
   - type: Solution
     solution:
       reagents:
-      - ReagentId: Ultravasculine
+      - ReagentId: Stellibinin
         Quantity: 15
       - ReagentId: Epinephrine
         Quantity: 5
@@ -309,7 +313,7 @@
         color: "#c73333"
       - state: base-colorB-inhand-right
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: bicpen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -344,7 +348,7 @@
         color: "#427485"
       - state: base-colorB-inhand-right
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: dermpen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -379,7 +383,7 @@
         color: "#e3832f"
       - state: base-colorB-inhand-right
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: arithpen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -414,7 +418,7 @@
         color: "#c7be5d"
       - state: base-colorB-inhand-right
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: punctpen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -451,7 +455,7 @@
         color: "#c7a45d"
       - state: base-colorB-inhand-right
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: pyrapen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -486,7 +490,7 @@
         color: "#5d81c7"
       - state: base-colorB-inhand-right
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: dexpen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -521,7 +525,7 @@
         color: "#a84597"
       - state: base-colorB-inhand-right
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: hypovolemic
       map: [ "enum.SolutionContainerLayers.Fill" ]
@@ -563,7 +567,7 @@
       - state: base-colorB-inhand-right
         color: "#c62933"
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: stimpen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -600,7 +604,7 @@
       - state: base-colorB-inhand-right
         color: "#c62933"
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: microstimpen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -635,7 +639,7 @@
         color: "#5bcaca"
       - state: base-colorB-inhand-right
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: morphen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -707,7 +711,7 @@
   description: A non-refillable medipen containing a dose of weh.
   components:
   - type: Sprite
-    sprite: Objects/Specific/Medical/medipen.rsi
+    sprite: _Funkystation/Objects/Specific/Medical/medipen.rsi # Funky
     layers:
     - state: medipen
       map: [ "enum.SolutionContainerLayers.Fill" ]

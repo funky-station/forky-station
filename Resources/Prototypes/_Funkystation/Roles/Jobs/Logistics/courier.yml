@@ -1,0 +1,39 @@
+- type: job
+  id: FunkyCourier
+  name: funky-job-name-courier
+  description: funky-job-description-courier
+  playTimeTracker: FunkyJobCourier
+  startingGear: FunkyCourierGear
+  icon: "FunkyJobIconCourier"
+  supervisors: job-supervisors-qm
+  access:
+  - Cargo
+  - Maintenance
+  extendedAccess:
+  - Hydroponics # Funky - Botanist is now in Logistics
+  - Salvage
+  special:
+  - !type:GiveItemOnHolidaySpecial
+    holiday: BoxingDay
+    prototype: BoxCardboard
+
+- type: startingGear
+  id: FunkyCourierGear
+  equipment:
+    id: CourierWallet
+    ears: ClothingHeadsetCargo
+    pocket1: AppraisalTool
+    #storage:
+    #back:
+    #- Stuff
+
+- type: chameleonOutfit
+  id: FunkyCourierChameleonOutfit
+  job: FunkyCourier
+  equipment:
+    head: FuClothingHeadHatCourier
+    eyes: ClothingEyesGlassesCheapSunglasses
+    mask: ClothingMaskBreath
+    outerClothing: FuClothingOuterCoatWindbreakerCourier
+    neck: ClothingNeckScarfStripedBrown
+    gloves: ClothingHandsGlovesFingerless

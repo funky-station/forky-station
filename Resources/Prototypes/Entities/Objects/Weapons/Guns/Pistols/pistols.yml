@@ -264,6 +264,7 @@
     damage:
       types:
         Blunt: 6
+  - type: SerialNumber #funky
 
 - type: entity
   name: N1984

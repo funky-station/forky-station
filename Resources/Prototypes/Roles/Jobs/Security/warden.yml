@@ -12,7 +12,7 @@
       time: 10h
   startingGear: WardenGear
   icon: "JobIconWarden"
-  supervisors: job-supervisors-commandant #funky
+  supervisors: job-supervisors-hos
   access:
   - Security
   - Brig
@@ -23,9 +23,9 @@
   - Cryogenics
   - GenpopEnter
   - GenpopLeave
-  #special:
-  #- !type:AddImplantSpecial
-  #  implants: [ MindShieldImplant ] # Funky - Removed mindshields
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
 
 - type: startingGear
   id: WardenGear

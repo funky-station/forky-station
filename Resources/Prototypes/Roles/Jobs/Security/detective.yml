@@ -9,7 +9,7 @@
     time: 5h
   startingGear: DetectiveGear
   icon: "JobIconDetective"
-  supervisors: job-supervisors-commandant #funky
+  supervisors: job-supervisors-hos
   access:
   - Security
   - Brig
@@ -17,9 +17,9 @@
   - Detective
   - Cryogenics
   - External
-  #special:
-  #- !type:AddImplantSpecial
-  #  implants: [ MindShieldImplant ] # Funky - Removed mindshields
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
 
 - type: startingGear
   id: DetectiveGear

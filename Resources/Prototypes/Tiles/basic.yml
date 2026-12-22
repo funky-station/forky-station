@@ -116,16 +116,15 @@
   name: tiles-plastic-floor
   sprite: /Textures/_Funkystation/Tiles/plastic.png # Funky
   variants: 4
-  itemDrop: FloorTileItemSteel
+  itemDrop: FloorTileItemPlastic
 
 - type: tile
   id: FloorSteelDamaged
   parent: BaseStationTile
   name: tiles-steel-floor
-  sprite: /Textures/_Funkystation/Tiles/steel_damaged.png # Funky
-  variants: 5
+  sprite: /Textures/_Funkystation/Tiles/steel-damaged.png # Funky
+  variants: 4
   placementVariants:
-  - 1.0
   - 1.0
   - 1.0
   - 1.0
@@ -215,7 +214,7 @@
   variants: 4
   footstepSounds:
     collection: FootstepTile
-  itemDrop: FloorTileItemWhite
+  itemDrop: FloorTileItemWhitePlastic
 
 #Funky start - More white floors
 - type: tile
@@ -332,7 +331,7 @@
   variants: 4
   footstepSounds:
     collection: FootstepTile
-  itemDrop: FloorTileItemDark
+  itemDrop: FloorTileItemDarkPlastic
 
 - type: tile
   id: FloorTechMaintDark
