@@ -1211,3 +1211,6 @@ ClothingEyesHudMedical: null
 ClothingEyesHudSecurity: null
 ClothingEyesHudCommand: null
 ClothingEyesHudMedSec: null
+
+# 2026-12-6 - replaced old maints lockers
+ClosetMaintenanceFilledRandom: ClosetMaintenanceThematic

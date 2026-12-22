@@ -39,7 +39,7 @@
     - !type:GroupSelector
       weight: 100
       children:
-      - id: ClosetMaintenanceFilledRandom
+      - id: ClosetMaintenanceThematic
         weight: 1
 
 - type: entityTable
@@ -65,7 +65,7 @@
     - !type:GroupSelector
       weight: 100
       children:
-      - id: ClosetMaintenanceFilledRandom
+      - id: ClosetMaintenanceThematic
         weight: 20
       - id: LockerElectricalSuppliesFilled
         weight: 3
