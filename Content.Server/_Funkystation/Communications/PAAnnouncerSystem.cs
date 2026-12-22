@@ -46,26 +46,28 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
     private const float MaxAudioDistance = SharedChatSystem.VoiceRange;
     private const float ChatMessageRange = SharedChatSystem.VoiceRange;
 
+    private bool _paEnabled;
+    private bool _paExclusive;
+
     public override void Initialize()
     {
         base.Initialize();
-        Subs.CVar(_cfg, PAAnnouncementCVars.PAEnabled, OnAnnouncementsCvarChanged, true);
+        Subs.CVar(_cfg, PAAnnouncementCVars.PAEnabled, OnEnabledCvarChanged, true);
+        Subs.CVar(_cfg, PAAnnouncementCVars.PAExclusiveAnnouncements, v => _paExclusive = v, true);
     }
 
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
 
-        if (!_cfg.GetCVar(PAAnnouncementCVars.PAEnabled))
+        if (!_paEnabled)
             return;
-
-        var paExclusive = _cfg.GetCVar(PAAnnouncementCVars.PAExclusiveAnnouncements);
 
         var alreadyReceived = Filter.Empty();
         var recipients = Filter.Empty();
 
         // make sure all ghosts hear the announcement (only once, though)
-        if (paExclusive)
+        if (_paExclusive)
             recipients = Filter.Broadcast().RemoveWhereAttachedEntity(uid => !_ghostHearingQuery.HasComp(uid));
 
         var announcers = EntityQueryEnumerator<PAAnnouncerComponent>();
@@ -84,7 +86,7 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
 
             // we wanna make sure that if someone hears multiple PA speakers, the chat window only displays one message
             // so we get recipients near the PA and then remove any that have already heard the message
-            if (paExclusive)
+            if (_paExclusive)
             {
                 var coords = _xform.GetMapCoordinates(Transform(uid));
                 recipients = recipients.AddInRange(coords, ChatMessageRange)
@@ -96,7 +98,7 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
             // the lengths we have to go to for custom message formatting!!
             _chat.TrySendInGameICMessage(uid, line, InGameICChatType.Speak, ChatTransmitRange.HideChat, nameOverride: author, checkRadioPrefix: false);
 
-            if (paExclusive)
+            if (_paExclusive)
                 _chatManager.ChatMessageToManyFiltered(recipients, ChatChannel.Radio, line, wrappedLine, uid, false, true, color);
         }
     }
@@ -147,8 +149,9 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
 
     // if pa announcements get disabled in the middle of an announcement being broadcast, we don't want the unsent
     // messages to remain banked up
-    private void OnAnnouncementsCvarChanged(bool value)
+    private void OnEnabledCvarChanged(bool value)
     {
+        _paEnabled = value;
         if (!value)
         {
             var announcers = EntityQueryEnumerator<PAAnnouncerComponent>();
