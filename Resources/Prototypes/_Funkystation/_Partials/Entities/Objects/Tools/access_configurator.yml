@@ -1,0 +1,31 @@
+- type: entity
+  id: AccessConfigurator
+  components:
+  - type: AccessOverrider
+    accessLevels:
+    - !Remove Atmospherics
+    - !Remove HeadOfPersonnel
+    - !Remove Salvage
+    - Corporate
+    - ExecutiveOfficer
+    - HospitalityDirector
+    - InternalAffairs
+    - Library
+    - Magistrate
+    - Newsroom
+
+- type: entity
+  id: AccessConfiguratorUniversal
+  components:
+  - type: AccessOverrider
+    accessLevels:
+    - !Remove Atmospherics
+    - !Remove HeadOfPersonnel
+    - !Remove Salvage
+    - Corporate
+    - ExecutiveOfficer
+    - HospitalityDirector
+    - InternalAffairs
+    - Library
+    - Magistrate
+    - Newsroom
