@@ -74,10 +74,22 @@
   id: LaundryBag
 
 - type: Tag
+  id: SharpsTrash
+
+- type: Tag
   id: Molotov
-  
+
 - type: Tag
   id: PASpeakerElectronics
-  
+
 - type: Tag
   id: ConstructionChalk
+
+- type: Tag
+  id: Pouch
+  
+- type: Tag 
+  id: PatdownConcealed # item is invisible to a patdown search
+
+- type: Tag
+  id: Nightstick # security belt storage
