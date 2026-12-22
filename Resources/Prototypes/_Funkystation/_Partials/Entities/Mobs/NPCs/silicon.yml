@@ -1,0 +1,5 @@
+- type: entity
+  id: MobHonkBot
+  components:
+    - type: Sprite
+      sprite: _Funkystation/Mobs/Silicon/Bots/honkbot.rsi

@@ -1,0 +1,12 @@
+# ERT Engineer Memo
+[color=#1b67a5]╔══════════════════════════════════════
+║ [color=#0000]░░[/color][color=#3c9751]▄▀[/color][color=#0000]░░[/color]   [head=2]NANOTRASEN[/head]
+║ [color=#0000]░[/color][color=#3c9751]▄█▄▄▀[/color]   [color=#e4a258][head=3]NCC Standard Memo Template[/head][/color]
+║ [color=#3c9751]██▀[/color][color=#0000]░░░[/color]   [head=3]From:[/head] [signature], ERT Engineer.
+╟──────────────────────────────────────
+║ [italic]"Tech support when and where you need it most!"[/italic]
+╚══════════════════════════════════════[/color]
+
+    [form]
+
+    [form]

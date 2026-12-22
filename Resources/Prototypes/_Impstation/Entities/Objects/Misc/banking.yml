@@ -83,6 +83,11 @@
         whitelist:
           components:
           - BankCard
+  - type: ContainerContainer
+    containers:
+      board: !type:Container
+      hidden_slot: !type:ContainerSlot
+      card_slot: !type:ContainerSlot
 
 - type: entity
   parent: BaseComputerAiAccess #ai accessible because it's really funny if someone convinces the AI to let them have all the money
@@ -128,6 +133,11 @@
         whitelist:
           components:
           - BankCard
+  - type: ContainerContainer
+    containers:
+      board: !type:Container
+      hidden_slot: !type:ContainerSlot
+      card_slot: !type:ContainerSlot
 
 - type: entity
   parent: BaseComputerAiAccess
@@ -170,6 +180,11 @@
         whitelist:
           components:
           - Cash
+  - type: ContainerContainer
+    containers:
+      board: !type:Container
+      hidden_slot: !type:ContainerSlot
+      cash_slot: !type:ContainerSlot
 
 - type: entity
   parent: BaseItem

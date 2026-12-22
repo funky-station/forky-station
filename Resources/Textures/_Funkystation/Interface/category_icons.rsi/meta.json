@@ -1,7 +1,7 @@
 {
   "version": 1,
   "license": "CC-BY-SA-4.0",
-  "copyright": "sproten by zergologist (Discord) for Funky Station",
+  "copyright": "memo by @pirakaplant (@GitHub), all others sproten by zergologist (Discord) for Funky Station",
   "size": {
     "x": 16,
     "y": 16
@@ -24,6 +24,9 @@
     },
     {
         "name": "medical"
+    },
+    {
+        "name": "memo"
     },
     {
         "name": "misc"
