@@ -121,16 +121,6 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
                 return;
         }
 
-        // note that if multiple announcements come in quick succession, the announcement sound will play without waiting
-        // for the next announcement or anything like that.
-        if (args.PlaySound && !ent.Comp.Quiet)
-        {
-            var sound = args.AnnouncementSound ?? ent.Comp.AnnouncementSound;
-            if (sound == null)
-                _announcer.TryGetAnnouncerSound(SharedChatSystem.DefaultAnnouncementSound, out sound);
-            _audio.PlayPvs(sound, ent, AudioParams.Default.WithVolume(VolumeModifier).WithMaxDistance(MaxAudioDistance));
-        }
-
         if (args.Source != null)
         {
             var nameEv = new TransformSpeakerNameEvent(args.Source.Value, Name(args.Source.Value));
@@ -156,6 +146,16 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
         {
             ent.Comp.QueuedMessages.Enqueue((line, name, args.ColorOverride, ent.Comp.NextAnnounceTime));
             ent.Comp.NextAnnounceTime += TimeSpan.FromSeconds(MessageDelay);
+        }
+
+        // note that if multiple announcements come in quick succession, the announcement sound will play without waiting
+        // for the next announcement or anything like that.
+        if (args.PlaySound && !ent.Comp.Quiet)
+        {
+            var sound = args.AnnouncementSound ?? ent.Comp.AnnouncementSound;
+            if (sound == null)
+                _announcer.TryGetAnnouncerSound(SharedChatSystem.DefaultAnnouncementSound, out sound);
+            _audio.PlayPvs(sound, ent, AudioParams.Default.WithVolume(VolumeModifier).WithMaxDistance(MaxAudioDistance));
         }
     }
 
