@@ -6,6 +6,7 @@ using Content.Shared._Funkystation.CCVar;
 using Content.Shared._Funkystation.Communications;
 using Content.Shared.Chat;
 using Content.Shared.Ghost.Components;
+using Content.Shared.Popups;
 using Content.Shared.Power;
 using Content.Shared.Power.EntitySystems;
 using Robust.Server.Audio;
@@ -35,6 +36,7 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
     [Dependency] private AnnouncerManager _announcer = null!;
     [Dependency] private TransformSystem _xform = null!;
     [Dependency] private SharedPowerReceiverSystem _power = null!;
+    [Dependency] private SharedPopupSystem _popup = null!;
 
     [Dependency] private EntityQuery<GhostHearingComponent> _ghostHearingQuery;
 
@@ -48,19 +50,22 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
 
     private bool _paEnabled;
     private bool _paExclusive;
+    private bool _paSpeechBubbles;
 
     public override void Initialize()
     {
         base.Initialize();
         Subs.CVar(_cfg, PAAnnouncementCVars.PAEnabled, OnEnabledCvarChanged, true);
         Subs.CVar(_cfg, PAAnnouncementCVars.PAExclusiveAnnouncements, v => _paExclusive = v, true);
+        Subs.CVar(_cfg, PAAnnouncementCVars.PASpeechBubbles, v => _paSpeechBubbles = v, true);
     }
 
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
 
-        if (!_paEnabled)
+        // if the PA speakers aren't set to emit announcements OR speak at all, there's nothing to be done
+        if (!_paEnabled || (!_paExclusive && !_paSpeechBubbles))
             return;
 
         var alreadyReceived = Filter.Empty();
@@ -95,8 +100,8 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
             }
 
 
-            // the lengths we have to go to for custom message formatting!!
-            _chat.TrySendInGameICMessage(uid, line, InGameICChatType.Speak, ChatTransmitRange.HideChat, nameOverride: author, checkRadioPrefix: false);
+            if (_paSpeechBubbles)
+                _chat.TrySendInGameICMessage(uid, line, InGameICChatType.Speak, ChatTransmitRange.HideChat, nameOverride: author, checkRadioPrefix: false);
 
             if (_paExclusive)
                 _chatManager.ChatMessageToManyFiltered(recipients, ChatChannel.Radio, line, wrappedLine, uid, false, true, color);
@@ -106,8 +111,25 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
     [SubscribeLocalEvent]
     private void OnAnnouncementReceived(Entity<PAAnnouncerComponent> ent, ref PAAnnouncementEvent args)
     {
-        if (!_timing.IsFirstTimePredicted || !ent.Comp.Enabled)
+        if (!_timing.IsFirstTimePredicted || !_paEnabled || !ent.Comp.Enabled) // is cvar check redundant
             return;
+
+        if (!_paSpeechBubbles)
+        {
+            _popup.PopupEntity("The PA speaker starts broadcasting an announcement.", ent); // todo: loc string and such
+            if (!_paExclusive) // if the PA speaker shouldn't be emitting announcements, there is nothing left to be done
+                return;
+        }
+
+        // note that if multiple announcements come in quick succession, the announcement sound will play without waiting
+        // for the next announcement or anything like that.
+        if (args.PlaySound && !ent.Comp.Quiet)
+        {
+            var sound = args.AnnouncementSound ?? ent.Comp.AnnouncementSound;
+            if (sound == null)
+                _announcer.TryGetAnnouncerSound(SharedChatSystem.DefaultAnnouncementSound, out sound);
+            _audio.PlayPvs(sound, ent, AudioParams.Default.WithVolume(VolumeModifier).WithMaxDistance(MaxAudioDistance));
+        }
 
         if (args.Source != null)
         {
@@ -134,16 +156,6 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
         {
             ent.Comp.QueuedMessages.Enqueue((line, name, args.ColorOverride, ent.Comp.NextAnnounceTime));
             ent.Comp.NextAnnounceTime += TimeSpan.FromSeconds(MessageDelay);
-        }
-
-        // note that if multiple announcements come in quick succession, the announcement sound will play without waiting
-        // for the next announcement or anything like that.
-        if (args.PlaySound && !ent.Comp.Quiet)
-        {
-            var sound = args.AnnouncementSound ?? ent.Comp.AnnouncementSound;
-            if (sound == null)
-                _announcer.TryGetAnnouncerSound(SharedChatSystem.DefaultAnnouncementSound, out sound);
-            _audio.PlayPvs(sound, ent, AudioParams.Default.WithVolume(VolumeModifier).WithMaxDistance(MaxAudioDistance));
         }
     }
 
