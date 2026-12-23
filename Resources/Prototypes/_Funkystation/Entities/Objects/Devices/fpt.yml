@@ -1,0 +1,56 @@
+- type: entity
+  parent: BaseItem
+  id: FunkyFPTPrinter
+  name: FPT printer
+  description: NanoTrasen issued device used to print and administrate financial penalty tickets. Of course, you get a cut.
+  components:
+  - type: Sprite
+    sprite: _Impstation/Objects/Economy/pay-square.rsi
+    state: icon
+  - type: Item
+    sprite: _Impstation/Objects/Economy/pay-square.rsi
+  - type: ActivatableUI
+    key: enum.FptPrinterUiKey.Key
+    inHandsOnly: true
+    singleUser: true
+  - type: UserInterface
+    interfaces:
+      enum.FptPrinterUiKey.Key:
+        type: FptPrinterBoundUserInterface
+  - type: FptPrinter
+  - type: SerialNumber
+    canBeRemoved: false
+
+- type: entity
+  abstract: true
+  parent: Paper
+  id: FunkyBasePaperFPT
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/bureaucracy.rsi
+    layers:
+    - state: paper_receipt
+    - state: paper_receipt_words
+      map: ["enum.PaperVisualLayers.Writing"]
+      visible: false
+    - state: paper_stamp-generic
+      map: ["enum.PaperVisualLayers.Stamp"]
+      visible: false
+  - type: PaperVisuals
+    backgroundImagePath: "/Textures/Interface/Paper/paper_background_perforated.svg.96dpi.png"
+    backgroundImageTile: true
+    backgroundPatchMargin: 0.0, 6.0, 0.0, 6.0
+    contentMargin: 12.0, 6.0, 12.0, 6.0
+    maxWritableArea: 240.0, 0.0
+
+- type: entity
+  parent: FunkyBasePaperFPT
+  id: FunkyPaperFPTTicket
+  name: financial penalty ticket
+  description: Bad news on a small slip.
+
+- type: entity
+  parent: FunkyBasePaperFPT
+  id: FunkyPaperFPTReceipt
+  name: earnings receipt
+  description: Bad news for someone, good news for you!

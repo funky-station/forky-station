@@ -16,3 +16,6 @@
   equipment:
     eyes: !Remove
     id: SecurityCadetWallet
+  storage:
+    back:
+    - FunkyFPTPrinter

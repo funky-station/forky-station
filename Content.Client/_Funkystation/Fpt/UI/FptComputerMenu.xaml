@@ -1,0 +1,17 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc 'funky-fpt-ui-computer-title'}"
+                      MinSize="480 500"
+                      SetSize="480 500">
+    <BoxContainer Orientation="Vertical">
+        <Label Name="OfflineLabel" Text="{Loc 'funky-fpt-offline'}" Align="Center" Modulate="Red" Visible="False" />
+        <ScrollContainer VerticalExpand="True" HScrollEnabled="False" Margin="10">
+            <BoxContainer Name="EntryList" Orientation="Vertical" />
+        </ScrollContainer>
+        <PanelContainer StyleClasses="LowDivider" />
+        <BoxContainer Orientation="Horizontal" Margin="10 4">
+            <Label Text="{Loc 'funky-fpt-ui-footer'}" StyleClasses="WindowFooterText" HorizontalExpand="True" />
+            <TextureRect StyleClasses="NTLogoDark" Stretch="KeepAspectCentered" SetSize="16 16" />
+        </BoxContainer>
+    </BoxContainer>
+</controls:FancyWindow>

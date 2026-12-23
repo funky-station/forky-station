@@ -30,6 +30,7 @@
     id: IAAWallet
     ears: ClothingHeadsetInternalAffairs
     outerClothing: ClothingOuterCoatTrench
+    pocket1: FunkyFPTPrinter
     pocket2: PouchGeneric
 
 - type: chameleonOutfit
