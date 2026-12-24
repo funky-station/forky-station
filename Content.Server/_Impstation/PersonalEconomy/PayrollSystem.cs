@@ -21,10 +21,10 @@ public sealed partial class PayrollSystem : EntitySystem
     {
         base.Initialize();
 
-        SubscribeLocalEvent<StationPayrollComponent, ComponentStartup>(OnStartup);
+        SubscribeLocalEvent<StationPayrollComponent, MapInitEvent>(OnMapInit);
     }
 
-    private void OnStartup(Entity<StationPayrollComponent> ent, ref ComponentStartup args)
+    private void OnMapInit(Entity<StationPayrollComponent> ent, ref MapInitEvent args)
     {
         if (ent.Comp.AccountCreated)
             return;
@@ -47,7 +47,7 @@ public sealed partial class PayrollSystem : EntitySystem
         var query = EntityQueryEnumerator<StationPayrollComponent>();
         while (query.MoveNext(out var uid, out var payroll))
         {
-            if (!payroll.AccountCreated)
+            if (LifeStage(uid) < EntityLifeStage.MapInitialized || !payroll.AccountCreated)
                 continue;
 
             if (!payroll.InitialFunded && _timing.CurTime >= payroll.InitialFundTime)

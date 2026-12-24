@@ -1,6 +1,8 @@
 - type: job
   id: Librarian
   supervisors: funky-job-supervisors-hd
+  access:
+  - Library
 
 - type: startingGear
   id: LibrarianGear

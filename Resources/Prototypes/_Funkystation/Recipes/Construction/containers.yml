@@ -1,11 +1,11 @@
 - type: construction
-  name: construction-recipe-sharps-bin-name
-  id: SharpsBin
-  graph: SharpsBinGraph
+  name: funky-construction-recipe-sharps-bin-name
+  id: FunkySharpsBin
+  graph: FunkySharpsBinGraph
   startNode: start
   targetNode: bin
   category: construction-category-furniture
-  description: construction-recipe-sharps-bin-desc
+  description: funky-construction-recipe-sharps-bin-desc
   objectType: Structure
   placementMode: SnapgridCenter
   canBuildInImpassable: true
