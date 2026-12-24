@@ -1,5 +1,5 @@
 - type: entity
-  id: WallmountBin
+  id: FunkyWallmountBin
   parent: [ BaseWallmount ,BaseStorageItem, BaseBagOpenClose ]
   abstract: true
   components:
@@ -49,8 +49,8 @@
   - type: DnaSubstanceTrace
 
 - type: entity
-  id: WallmountBinLockable
-  parent: WallmountBin
+  id: FunkyWallmountBinLockable
+  parent: FunkyWallmountBin
   abstract: true
   components:
   - type: GenericVisualizer
@@ -70,8 +70,8 @@
   - type: AccessReader
 
 - type: entity
-  id: SharpsBin
-  parent: WallmountBinLockable
+  id: FunkySharpsBin
+  parent: FunkyWallmountBinLockable
   name: sharps bin
   description: Dispose of those needles in their appropriate place. Safely mounted to a wall.
   components:
@@ -96,7 +96,7 @@
       tags:
       - SharpsTrash
   - type: Construction
-    graph: SharpsBinGraph
+    graph: FunkySharpsBinGraph
     node: bin
   - type: AccessReader
     access: [ [ "Medical" ], [ "Janitor" ] ]
