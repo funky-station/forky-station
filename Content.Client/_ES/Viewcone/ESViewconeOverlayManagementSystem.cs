@@ -38,7 +38,10 @@ public sealed partial class ESViewconeOverlayManagementSystem : EntitySystem
     // we can abuse the fact that the overlays will always draw sequentially in the order we expect, and
     // one wont start rendering in the middle of rendering another
     [Access(typeof(ESViewconeSetAlphaOverlay), typeof(ESViewconeResetAlphaOverlay))]
-    public List<(Entity<SpriteComponent> ent, float baseAlpha)> CachedBaseAlphas = new(128);
+    // Funky
+    // Why: ESViewconeResetAlphaOverlay previously used the baseAlpha to restore the visibility
+    // of an entity, which broke chameleon projectors. We now store the initial visibility too.
+    public List<(Entity<SpriteComponent> ent, float baseAlpha, bool visible)> CachedBaseAlphas = new(128);
 
     public override void Initialize()
     {

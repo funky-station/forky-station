@@ -30,10 +30,10 @@ public sealed partial class ESViewconeResetAlphaOverlay : Overlay
 
     protected override void Draw(in OverlayDrawArgs args)
     {
-        foreach (var (ent, baseAlpha) in _cone.CachedBaseAlphas)
+        foreach (var (ent, baseAlpha, isVisible) in _cone.CachedBaseAlphas)
         {
             _sprite.SetColor(ent!, ent.Comp.Color.WithAlpha(baseAlpha));
-            _sprite.SetVisible(ent!, baseAlpha > 0f);
+            _sprite.SetVisible(ent!, isVisible); // Funky
         }
 
         _cone.CachedBaseAlphas.Clear();

@@ -13,6 +13,7 @@ using Robust.Shared.Network;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Manager;
 using System.Diagnostics.CodeAnalysis;
+using Content.Shared._ES.Viewcone.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.Item.ItemToggle;
 using Content.Shared.Item.ItemToggle.Components;
@@ -261,6 +262,8 @@ public abstract partial class SharedChameleonProjectorSystem : EntitySystem
 
         // item disguises can be picked up to be revealed, also makes sure their examine size is correct
         CopyComp<ItemComponent>((disguise, comp));
+        // Funky: needed to hide players chameleoned as items when they are outside a viewcone
+        CopyComp<ESViewconeOccludableComponent>((disguise, comp));
 
         _appearance.CopyData(entity, disguise);
     }
