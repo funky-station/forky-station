@@ -901,6 +901,7 @@
   - type: Battery
     maxCharge: 480
     startingCharge: 480
+  - type: SerialNumber #funky    
 
 - type: entity
   name: energy magnum
@@ -945,6 +946,7 @@
   - type: BatterySelfRecharger
     autoRechargeRate: 48
     autoRechargePauseTime: 10
+  - type: SerialNumber #funky    
 
 - type: entity
   name: temperature gun
