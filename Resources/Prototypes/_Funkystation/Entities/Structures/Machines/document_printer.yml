@@ -124,11 +124,18 @@
     - FunkyDocCMD01
     - FunkyDocCMD02
     - FunkyDocCMD03
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder
+    # Memoranda - Still useful for the XO?
+    - FunkyDocMemoXO
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
+    - FunkyDocMemoAssistant # Starts with CIV alphabetically
+    - FunkyDocMemoCommandMaid # Starts with CMD alphabetically
+    - FunkyDocMemoSecurityClown # Starts with DOC alphabetically
+    - FunkyDocMemoAutoma # Starts with SIL alphabetically
+    - FunkyDocMemoMime # Starts with SRV alphabetically
+    - FunkyDocMemoPartyMaker # Starts with SRV alphabetically
 
 # For public use (no command, sec, or IA documents)
 - type: entity
@@ -141,11 +148,43 @@
     - FunkyDocENG01
     - FunkyDocRND01
     - FunkyDocRND02
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder
+    # Memoranda - Sorted alphabetically by category
+    # ENG memos
+    - FunkyDocMemoStationEngineer
+    - FunkyDocMemoTechnicalAssistant
+    # LOG memos
+    - FunkyDocMemoBotanist
+    - FunkyDocMemoCargoTechnician
+    - FunkyDocMemoCourier
+    # MED memos
+    - FunkyDocMemoChemist
+    - FunkyDocMemoMedicalDoctor
+    - FunkyDocMemoMedicalIntern
+    - FunkyDocMemoParamedic
+    - FunkyDocMemoPsychologist
+    # RND memos
+    - FunkyDocMemoResearchAssistant
+    - FunkyDocMemoScientist
+    # SRV memos
+    - FunkyDocMemoBartender
+    - FunkyDocMemoChaplain
+    - FunkyDocMemoChef
+    - FunkyDocMemoClown
+    - FunkyDocMemoFitnessInstructor
+    - FunkyDocMemoJanitor
+    - FunkyDocMemoLibrarian
+    - FunkyDocMemoMusician
+    - FunkyDocMemoServiceWorker
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
+    - FunkyDocMemoAssistant # Starts with CIV alphabetically
+    - FunkyDocMemoCommandMaid # Starts with CMD alphabetically
+    - FunkyDocMemoSecurityClown # Starts with DOC alphabetically
+    - FunkyDocMemoAutoma # Starts with SIL alphabetically
+    - FunkyDocMemoMime # Starts with SRV alphabetically
+    - FunkyDocMemoPartyMaker # Starts with SRV alphabetically
 
 # For Command (should have all documents except CC specific ones)
 - type: entity
@@ -168,11 +207,56 @@
     - FunkyDocSEC02
     - FunkyDocRND01
     - FunkyDocRND02
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder
+    # Memoranda - Sorted alphabetically by category
+    # CMD memos
+    - FunkyDocMemoCaptain
+    - FunkyDocMemoCE
+    - FunkyDocMemoCL
+    - FunkyDocMemoCMO
+    - FunkyDocMemoHD
+    - FunkyDocMemoQM
+    - FunkyDocMemoRD
+    - FunkyDocMemoXO
+    # ENG memos
+    - FunkyDocMemoStationEngineer
+    - FunkyDocMemoTechnicalAssistant
+    # INT memos
+    - FunkyDocMemoIAA
+    - FunkyDocMemoMagistrate
+    # LOG memos
+    - FunkyDocMemoBotanist
+    - FunkyDocMemoCargoTechnician
+    - FunkyDocMemoCourier
+    # MED memos
+    - FunkyDocMemoChemist
+    - FunkyDocMemoMedicalDoctor
+    - FunkyDocMemoMedicalIntern
+    - FunkyDocMemoParamedic
+    - FunkyDocMemoPsychologist
+    # NCC memos
+    - FunkyDocMemoNCT # This one can go in the bridge printer because the NCT is a job actually expected to be on the station
+    # RND memos
+    - FunkyDocMemoResearchAssistant
+    - FunkyDocMemoScientist
+    # SRV memos
+    - FunkyDocMemoBartender
+    - FunkyDocMemoChaplain
+    - FunkyDocMemoChef
+    - FunkyDocMemoClown
+    - FunkyDocMemoFitnessInstructor
+    - FunkyDocMemoJanitor
+    - FunkyDocMemoLibrarian
+    - FunkyDocMemoMusician
+    - FunkyDocMemoServiceWorker
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
+    - FunkyDocMemoAssistant # Starts with CIV alphabetically
+    - FunkyDocMemoCommandMaid # Starts with CMD alphabetically
+    - FunkyDocMemoAutoma # Starts with SIL alphabetically
+    - FunkyDocMemoMime # Starts with SRV alphabetically
+    - FunkyDocMemoPartyMaker # Starts with SRV alphabetically
 
 # for CentComm, should only have CC documents (To be mapped in CC, used by admins and CCIs)
 - type: entity
@@ -182,7 +266,19 @@
   components:
   - type: DocumentPrinter
     availableDocuments:
-    - DocGeneralComplaint
+    # Memoranda
+    - FunkyDocMemoCCI
+    - FunkyDocMemoCCO
+    - FunkyDocMemoCCQO
+    - FunkyDocMemoDeathSquad
+    - FunkyDocMemoERTChaplain
+    - FunkyDocMemoERTEngineer
+    - FunkyDocMemoERTJanitor
+    - FunkyDocMemoERTLeader
+    - FunkyDocMemoERTMedic
+    - FunkyDocMemoERTSecurityOfficer
+    - FunkyDocMemoNCT
+    # Non-admins should not be accessing this, so no need for easter egg documents
 
 # For Internal Affairs (sec and IA documents)
 - type: entity
@@ -198,11 +294,20 @@
     - FunkyDocIAB02
     - FunkyDocSEC01
     - FunkyDocSEC02
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder
+    # Memoranda - Sorted alphabetically by category
+    # INT memos
+    - FunkyDocMemoIAA
+    - FunkyDocMemoMagistrate
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
+    - FunkyDocMemoAssistant # Starts with CIV alphabetically
+    - FunkyDocMemoCommandMaid # Starts with CMD alphabetically
+    - FunkyDocMemoSecurityClown # Starts with DOC alphabetically
+    - FunkyDocMemoAutoma # Starts with SIL alphabetically
+    - FunkyDocMemoMime # Starts with SRV alphabetically
+    - FunkyDocMemoPartyMaker # Starts with SRV alphabetically
 
 # For Security (just sec documents)
 - type: entity
@@ -216,8 +321,19 @@
     availableDocuments:
     - FunkyDocSEC01
     - FunkyDocSEC02
-    #emagDocuments: # Not yet implemented
-    #- DocSyndicateRecruitment
-    #managerDocuments:
-    #- DocClownAAForm
-    #- DocXOMurder
+    - FunkyDocMemoCommandant
+    - FunkyDocMemoDetective
+    - FunkyDocMemoLieutenant
+    - FunkyDocMemoSecurityCadet
+    - FunkyDocMemoSecurityOfficer
+    - FunkyDocMemoWarden
+    emagDocuments:
+    - FunkyDocMemoSyndicate
+    managerDocuments:
+    - FunkyDocMemoUnknown # This is probably like a corrupted master doc so it would make sense for this to be at the top
+    - FunkyDocMemoAssistant # Starts with CIV alphabetically
+    - FunkyDocMemoCommandMaid # Starts with CMD alphabetically
+    - FunkyDocMemoSecurityClown # Starts with DOC alphabetically
+    - FunkyDocMemoAutoma # Starts with SIL alphabetically
+    - FunkyDocMemoMime # Starts with SRV alphabetically
+    - FunkyDocMemoPartyMaker # Starts with SRV alphabetically

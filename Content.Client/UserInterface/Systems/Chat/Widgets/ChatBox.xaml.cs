@@ -73,7 +73,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
 
         var color = msg.MessageColorOverride ?? msg.Channel.TextColor();
 
-        AddLine(msg.WrappedMessage, color, msg.SenderEntity, msg.Message, msg.Channel, msg.RepeatCheckSender); // Persistence: Chat stacking from RMC14 - pull/7587
+        AddLine(msg.WrappedMessage, color, msg.SenderEntity, msg.SenderKey, msg.Message, msg.Channel, msg.RepeatCheckSender); // Persistence: Chat stacking from RMC14 - pull/7587
     }
 
     private void OnHighlightsUpdated(string highlights)
@@ -117,7 +117,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
         _controller.UpdateHighlights(highlighs);
     }
 
-    public void AddLine(string message, Color color, NetEntity sender, string unwrapped, ChatChannel channel, bool repeatCheckSender) // Persistence: Chat stacking from RMC14 - pull/7587
+    public void AddLine(string message, Color color, NetEntity sender, int? senderKey, string unwrapped, ChatChannel channel, bool repeatCheckSender) // Persistence: Chat stacking from RMC14 - pull/7587
     {
         var formatted = new FormattedMessage(3);
         formatted.PushColor(color);
@@ -125,7 +125,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
         formatted.Pop();
 
         // Persistence: Chat stacking from RMC14 - pull/7587
-        if (_cmChatSystem.TryRepetition(this, Contents, formatted, sender, unwrapped, channel, repeatCheckSender))
+        if (_cmChatSystem.TryRepetition(this, Contents, formatted, sender, senderKey, unwrapped, channel, repeatCheckSender))
             return;
 
         Contents.AddMessage(formatted, tagsAllowed: null);

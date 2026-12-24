@@ -39,12 +39,11 @@ public sealed partial class IdCardConsoleComponent : Component
 
     // Put this on shared so we just send the state once in PVS range rather than every time the UI updates.
     // TODO: Move these to the YAML prototype or something because holy shit
-    // edited to include funky accesses
     [DataField, AutoNetworkedField]
     public List<ProtoId<AccessLevelPrototype>> AccessLevels = new()
     {
         "Armory",
-        "Atmospherics",
+        //"Atmospherics", - Funky
         "Bar",
         "Brig",
         "Detective",
@@ -55,29 +54,30 @@ public sealed partial class IdCardConsoleComponent : Component
         "ChiefEngineer",
         "ChiefMedicalOfficer",
         "Command",
-        "Corporate",
+        "Corporate", // Funky
         "Cryogenics",
         "Engineering",
-        "ExecutiveOfficer",
+        "ExecutiveOfficer", // Funky
         "External",
         "GenpopEnter",
         "GenpopLeave",
+        // "HeadOfPersonnel" - Funky
         "HeadOfSecurity",
-        "HospitalityDirector",
+        "HospitalityDirector", // Funky
         "Hydroponics",
-        "InternalAffairs",
+        "InternalAffairs", // Funky
         "Janitor",
         "Kitchen",
         "Lawyer",
-        "Library",
-        "Magistrate",
+        "Library", // Funky
+        "Magistrate", // Funky
         "Maintenance",
         "Medical",
-        "Newsroom",
+        "Newsroom", // Funky
         "Quartermaster",
         "Research",
         "ResearchDirector",
-        "Salvage",
+        "Salvage", // TODO: Remove this in a proper access cleanup, as this would be player-facing
         "Security",
         "Service",
         "Theatre",
