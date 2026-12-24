@@ -28,10 +28,6 @@
     containers:
       ballistic-ammo: !type:Container
         ents: []
-  - type: DamageOtherOnHit #funky
-    damage:
-      types:
-        Blunt: 2
 
 - type: entity
   parent: BaseSpeedLoaderCap

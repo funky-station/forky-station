@@ -104,18 +104,6 @@
       gun_chamber: !type:ContainerSlot
   - type: StaticPrice
     price: 1000
-  - type: MeleeWeapon #funky
-    damage:
-      types:
-        Blunt: 8
-    soundHit:
-      collection: MetalThud
-  - type: AltFireMelee #funky
-    attackType: Light
-  - type: DamageOtherOnHit #funky
-    damage:
-      types:
-        Blunt: 6
 
 - type: entity
   name: echis
@@ -152,18 +140,6 @@
     autoRefillRate: 2s
     affectedByEmp: true
   - type: AmmoCounter
-  - type: MeleeWeapon #funky
-    damage:
-      types:
-        Blunt: 8
-    soundHit:
-      collection: MetalThud
-  - type: AltFireMelee #funky
-    attackType: Light
-  - type: DamageOtherOnHit #funky
-    damage:
-      types:
-        Blunt: 6
 
 - type: entity
   name: cobra
@@ -214,18 +190,6 @@
       gun_chamber: !type:ContainerSlot
   - type: StaticPrice
     price: 1500
-  - type: MeleeWeapon #funky
-    damage:
-      types:
-        Blunt: 8
-    soundHit:
-      collection: MetalThud
-  - type: AltFireMelee #funky
-    attackType: Light
-  - type: DamageOtherOnHit #funky
-    damage:
-      types:
-        Blunt: 6
 
 - type: entity
   name: mk 58
@@ -252,18 +216,6 @@
       path: /Audio/Weapons/Guns/Gunshots/mk58.ogg
   - type: StealTarget
     stealGroup: OfficerHandgun
-  - type: MeleeWeapon #funky
-    damage:
-      types:
-        Blunt: 8
-    soundHit:
-      collection: MetalThud
-  - type: AltFireMelee #funky
-    attackType: Light
-  - type: DamageOtherOnHit #funky
-    damage:
-      types:
-        Blunt: 6
   - type: SerialNumber #funky
 
 - type: entity
@@ -309,15 +261,3 @@
         whitelist:
           tags:
             - CartridgeMagnum
-  - type: MeleeWeapon #funky
-    damage:
-      types:
-        Blunt: 10 #hitting someone with a deagle probably hurts more than a glock
-    soundHit:
-      collection: MetalThud
-  - type: AltFireMelee #funky
-    attackType: Light
-  - type: DamageOtherOnHit #funky
-    damage:
-      types:
-        Blunt: 8
