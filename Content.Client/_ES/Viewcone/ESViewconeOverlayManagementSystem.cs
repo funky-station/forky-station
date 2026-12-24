@@ -41,7 +41,7 @@ public sealed partial class ESViewconeOverlayManagementSystem : EntitySystem
     // Funky
     // Why: ESViewconeResetAlphaOverlay previously used the baseAlpha to restore the visibility
     // of an entity, which broke chameleon projectors. We now store the initial visibility too.
-    public List<(Entity<SpriteComponent> ent, float baseAlpha, bool visible)> CachedBaseAlphas = new(128);
+    public List<(Entity<SpriteComponent> ent, float baseAlpha, bool baseVisibility)> CachedBaseAlphas = new(128);
 
     public override void Initialize()
     {
