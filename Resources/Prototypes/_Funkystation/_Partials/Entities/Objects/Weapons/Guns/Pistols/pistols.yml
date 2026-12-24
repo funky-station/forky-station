@@ -1,0 +1,83 @@
+- type: entity
+  id: WeaponPistolViper
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 8
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 6
+
+- type: entity
+  id: WeaponPistolEchis
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 8
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 6
+
+- type: entity
+  id: WeaponPistolCobra
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 8
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 6
+
+- type: entity
+  name: mk 58
+  parent: [BaseWeaponPistol, BaseSecurityContraband]
+  id: WeaponPistolMk58
+  description: Designed by Nanotrasen’s Small Arms Division, the Mk58 is a conventional semi-automatic pistol with a simple recoil-operated action and excellent reliability. The standard sidearm of Nanotrasen’s station security and emergency response teams. Feeds from .35 pistol magazines.
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 8
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 6
+  - type: SerialNumber #funky #something something can someone else move serial numbers to the other weapons to these partials i just midway realized i could just. not delete them here. #this is why i need to be beat with hammers actually
+
+- type: entity
+  id: WeaponPistolN1984
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 10 #hitting someone with a deagle probably hurts more than a glock
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 8

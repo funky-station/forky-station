@@ -1,0 +1,116 @@
+- type: entity
+  id: WeaponLauncherChinaLake
+  suffix: Deprecated # Funky - Use FuWeaponLauncherChinaLake instead.
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Heavy
+  - type: IncreaseDamageOnWield #funky
+    damage:
+      types:
+        Blunt: 10
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 12
+
+- type: entity
+  id: WeaponLauncherHydra
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Heavy
+  - type: IncreaseDamageOnWield #funky
+    damage:
+      types:
+        Blunt: 10
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 12
+
+- type: entity
+  id: WeaponLauncherRocket #i really want this to exist in the game somehow....
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Heavy
+  - type: IncreaseDamageOnWield #funky
+    damage:
+      types:
+        Blunt: 10
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 12
+
+- type: entity
+  id: WeaponLauncherMultipleRocket
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Heavy
+  - type: IncreaseDamageOnWield #funky
+    damage:
+      types:
+        Blunt: 10
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 12
+
+- type: entity
+  id: WeaponLauncherPirateCannon
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Heavy
+  - type: IncreaseDamageOnWield #funky
+    damage:
+      types:
+        Blunt: 10
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 12
+
+- type: entity
+  id: WeaponGrapplingGun
+  components:
+  - type: MeleeWeapon #funky #hope this doesn't make thieves able to bash BUT i think this should be neat.
+    damage:
+      types:
+        Blunt: 8
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 6
