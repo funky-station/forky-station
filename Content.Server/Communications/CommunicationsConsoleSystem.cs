@@ -166,6 +166,10 @@ namespace Content.Server.Communications
             if (_emergency.EmergencyShuttleArrived || !_roundEndSystem.CanCallOrRecall())
                 return false;
 
+            // funky, no evac from comms console, that's the captain's problem now :godo:
+            if (_cfg.GetCVar(ScuttleCVars.Enabled))
+                return false;
+
             // Ensure that we can communicate with the shuttle (either call or recall)
             if (!comp.CanShuttle)
                 return false;

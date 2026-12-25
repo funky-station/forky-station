@@ -1,0 +1,23 @@
+- type: entity
+  id: FunkyPodLaunchButton
+  name: pod launch button
+  description: Anyone still outside can file a complaint.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Transform
+    anchored: true
+  - type: Clickable
+  - type: InteractionOutline
+  - type: WallMount
+    arc: 175
+  - type: Sprite
+    offset: 0, -0.25
+    drawdepth: WallMountedItems
+    sprite: Structures/Wallmounts/switch.rsi
+    layers:
+    - state: base
+    - state: button
+  - type: AccessReader
+    access: [["Command"]]
+  - type: PodLaunchButton
