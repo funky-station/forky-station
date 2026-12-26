@@ -1,0 +1,20 @@
+- type: vendingMachineInventory
+  id: GetmoreChocolateCorpInventory
+  startingInventory:
+    FoodSnackRaisins: 3
+    FoodSnackCookies: 2
+    FoodSnackCookiesVanilla: 2
+    FoodSnackChipsFingers: 3
+    FoodSnackChipsSmall: 2
+    FoodSnackChocolate: 3
+    FoodSnackChocolateBerry: 2
+    FoodSnackChocolateCaramel: 2
+    FoodSnackChipsTubeRed: 3
+    FoodSnackChipsTubeGreen: 3
+    FoodSnackChocoBuds: 3
+    FoodSnackPistachios: 3
+    FoodSnackSus: 3
+    FoodSnackSemki: 3
+  contrabandInventory:
+    FoodSnackSwirlLollipop: 2
+    FoodSnackSyndi: 3

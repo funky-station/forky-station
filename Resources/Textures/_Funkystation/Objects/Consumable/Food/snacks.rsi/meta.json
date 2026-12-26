@@ -3,6 +3,7 @@
   "license": "CC-BY-SA-3.0",
   "copyright": "gorilla crunch box sprites made by fr0goo (github)",
   "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, chinese from paradise, ticket by peptide, cnds-trash based on boritos-trash and syndicakes modified by potato1234x, ramen from https://github.com/discordia-space/CEV-Eris/raw/f7aa28fd4b4d0386c3393d829681ebca526f1d2d/icons/obj/drinks.dmi. Some inhands by Orsoniks.",
+  "copyright": "Made by Royal_X5 for Funky Station",
   "size": {
     "x": 32,
     "y": 32
@@ -16,6 +17,24 @@
     },
     {
       "name": "ramen"
+    },
+    {
+      "name": "friend-closed"
+    },
+    {
+      "name": "friend-bar"
+    },
+    {
+      "name": "friend-left"
+    },
+    {
+      "name": "friend-right"
+    },
+    {
+      "name": "friend-left-trash"
+    },
+    {
+      "name": "friend-right-trash"
     },
     {
       "name": "ramen-inhand-right",
@@ -89,9 +108,27 @@
     {
       "name": "chinese4"
     },
+      {
+          "name": "chipstube-green"
+      },
+      {
+          "name": "chipstube-red"
+      },
+      {
+          "name": "chipstube-red-trash"
+      },
+      {
+          "name": "chipstube-green-trash"
+      },
     {
       "name": "chips"
     },
+      {
+          "name": "chips-yellow"
+      },
+      {
+          "name": "chips-green"
+      },
     {
       "name": "chips-inhand-right",
       "directions": 4
@@ -101,17 +138,57 @@
       "directions": 4
     },
     {
-      "name": "chips-trash"
+          "name": "chips-yellow-inhand-right",
+          "directions": 4
     },
     {
+          "name": "chips-yellow-inhand-left",
+          "directions": 4
+    },
+    {
+          "name": "chips-green-inhand-right",
+          "directions": 4
+    },
+    {
+          "name": "chips-green-inhand-left",
+          "directions": 4
+    },
+    {
+      "name": "chips-trash"
+    },
+      {
+          "name": "chips-green-trash"
+      },
+      {
+          "name": "chips-yellow-trash"
+      },
+    {
       "name": "chocolatebar"
+    },
+    {
+      "name": "chocolatebar-berry"
+    },
+    {
+      "name": "chocolatebar-caramel"
     },
     {
       "name": "chocolatebar-open"
     },
     {
+      "name": "chocolatebar-berry-open"
+    },
+    {
+      "name": "chocolatebar-caramel-open"
+    },
+    {
       "name": "chocolatebar-trash"
     },
+      {
+          "name": "chocolatebar-berry-trash"
+      },
+      {
+          "name": "chocolatebar-caramel-trash"
+      },
     {
       "name": "chocolatebar-inhand-right",
       "directions": 4
@@ -128,9 +205,48 @@
       "name": "chocolatebar-open-inhand-left",
       "directions": 4
     },
+      {
+          "name": "pizza-pack"
+      },
+      {
+          "name": "pizza"
+      },
+      {
+          "name": "pizza-trash"
+      },
+      {
+          "name": "pizza-deluxe-pack"
+      },
+      {
+          "name": "pizza-deluxe-trash"
+      },
+      {
+          "name": "pizza-vegetable-pack"
+      },
+      {
+          "name": "pizza-vegetable"
+      },
+      {
+          "name": "pizza-vegetable-trash"
+      },
+      {
+          "name": "cookies"
+      },
+      {
+          "name": "cookies-blue"
+      },
+      {
+          "name": "cookies-trash"
+      },
+      {
+          "name": "cookies-blue-trash"
+      },
     {
       "name": "cnds"
     },
+      {
+          "name": "chocobuds"
+      },
     {
       "name": "cnds-inhand-right",
       "directions": 4
@@ -139,6 +255,9 @@
       "name": "cnds-inhand-left",
       "directions": 4
     },
+      {
+          "name": "chocobuds-trash"
+      },
     {
       "name": "cnds-trash"
     },
@@ -156,6 +275,9 @@
     {
       "name": "energybar"
     },
+      {
+          "name": "energybar-blue"
+      },
     {
       "name": "energybar-inhand-right",
       "directions": 4
@@ -178,6 +300,9 @@
     {
       "name": "energybar-trash"
     },
+      {
+          "name": "energybar-blue-trash"
+      },
     {
       "name": "mre-brownie"
     },
