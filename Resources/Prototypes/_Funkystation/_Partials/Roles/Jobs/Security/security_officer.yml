@@ -13,3 +13,6 @@
   equipment:
     eyes: !Remove
     id: SecurityWallet
+  storage:
+    back:
+    - FunkyFPTPrinter

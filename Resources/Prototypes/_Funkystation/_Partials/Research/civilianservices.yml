@@ -1,0 +1,5 @@
+- type: technology
+  id: AudioVisualCommunication
+  recipeUnlocks:
+  - FunkyFPTServerCircuitboard
+  - FunkyFPTComputerCircuitboard

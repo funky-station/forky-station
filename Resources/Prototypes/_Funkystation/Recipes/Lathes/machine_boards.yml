@@ -25,9 +25,20 @@
   parent: BaseCircuitboardRecipe
   id: PaperShredderCircuitboard
   result: PaperShredderCircuitboard
-  
+
 # Pager server
 - type: latheRecipe
   parent: [ BaseCircuitboardRecipe, BaseEngineeringMachineRecipeCategory ]
   id: PagerServerCircuitboard
   result: PagerServerCircuitboard
+
+# FPT
+- type: latheRecipe
+  parent: [ BaseCircuitboardRecipe, BaseEngineeringMachineRecipeCategory ]
+  id: FunkyFPTServerCircuitboard
+  result: FunkyFPTServerCircuitboard
+
+- type: latheRecipe
+  parent: [ BaseCircuitboardRecipe, BaseEngineeringMachineRecipeCategory ]
+  id: FunkyFPTComputerCircuitboard
+  result: FunkyFPTComputerCircuitboard
