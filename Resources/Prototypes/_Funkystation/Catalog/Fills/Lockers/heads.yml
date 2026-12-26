@@ -10,6 +10,7 @@
     - id: BoxPDA
     - id: ClothingHeadsetCommand
     - id: ClothingNeckGoldmedal
+    - id: FunkyLockerMasterKey
     - id: XOIDCard
 
 - type: entity

@@ -1,0 +1,90 @@
+- type: entity
+  parent: BaseStructure
+  id: FunkyLockerBank
+  name: crew lockers
+  description: A row of lockers for the station crew to store their belongings.
+  components:
+  - type: Transform
+    anchored: true
+    noRot: true
+  - type: InteractionOutline
+  - type: Sprite
+    noRot: true
+    sprite: _Funkystation/Structures/Storage/locker_bank.rsi
+    state: lockerbank
+    offset: 0.5, 0.25
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.43,-0.48,1.43,0.48"
+        density: 200
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: UserInterface
+    interfaces:
+      enum.LockerBankUiKey.Key:
+        type: LockerBankBoundUserInterface
+  - type: LockerBank
+
+- type: entity
+  parent: FunkyLockerBank
+  id: FunkyLockerBankCommand
+  name: executive lockers
+  description: A row of lockers for the top dogs.
+  suffix: Command
+  components:
+  - type: ReservedFor
+    department: Command
+  - type: Sprite
+    noRot: true
+    sprite: _Funkystation/Structures/Storage/locker_bank.rsi
+    state: executive
+    offset: 0.5, 0.25
+
+- type: entity
+  parent: FunkyLockerBank
+  id: FunkyLockerBankAegis
+  name: AEGIS lockers
+  description: A row of lockers for the strong.
+  suffix: Security
+  components:
+  - type: ReservedFor
+    department: Security
+  - type: Sprite
+    noRot: true
+    sprite: _Funkystation/Structures/Storage/locker_bank.rsi
+    state: aegis
+    offset: 0.5, 0.25
+
+- type: entity
+  id: FunkyLockerCompartment
+  name: locker
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Storage
+    maxItemSize: Ginormous
+    clickInsert: false
+    openOnActivate: false
+    showVerb: false
+    grid:
+    - 0,0,9,7
+    storageOpenSound:
+      path: /Audio/_Funkystation/Effects/Locker/locker-open.ogg
+    storageCloseSound:
+      path: /Audio/_Funkystation/Effects/Locker/locker-close.ogg
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+        interactionRange: 3
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+      oversized: !type:Container
+        ents: []
+  - type: LockerCompartment

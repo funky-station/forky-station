@@ -1,0 +1,9 @@
+<ContainerButton xmlns="https://spacestation14.io"
+                 SetSize="108 52">
+    <PanelContainer Name="DoorPanel">
+        <BoxContainer Orientation="Vertical" Margin="6 4" VerticalAlignment="Center">
+            <Label Name="NumberLabel" StyleClasses="LabelBig" HorizontalAlignment="Center" />
+            <Label Name="OwnerLabel" StyleClasses="LabelSubText" ClipText="True" Align="Center" HorizontalExpand="True" />
+        </BoxContainer>
+    </PanelContainer>
+</ContainerButton>
