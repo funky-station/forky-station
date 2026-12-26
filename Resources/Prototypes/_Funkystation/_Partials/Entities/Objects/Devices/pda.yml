@@ -1,6 +1,10 @@
 - type: entity
   id: BasePDA
   components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Devices/pda.rsi
+  - type: Icon
+    sprite: _Funkystation/Objects/Devices/pda.rsi
   - type: Pda
     bankCardSlot:
       name: bank-card-slot-name
@@ -15,3 +19,9 @@
     containers:
       PDA-bank-card: !type:ContainerSlot
         showEnts: false
+
+- type: entity
+  id: BaseWidePDA
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Devices/pda.rsi

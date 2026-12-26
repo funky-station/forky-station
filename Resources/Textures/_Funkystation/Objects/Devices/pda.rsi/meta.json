@@ -1,0 +1,249 @@
+{
+    "version": 1,
+    "license": "CC-BY-NC-3.0",
+    "copyright": "Original PDAs resprite by vectorassembly / catazeus_. Ported over on new Funky with minor modifications and additions by Royal_X5.",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+    {
+        "name": "pda-iaa"
+    },
+    {
+        "name": "pda-magi"
+    },
+    {
+        "name": "id_overlay"
+    },
+    {
+        "name": "pda"
+    },
+    {
+        "name": "pda-ninja"
+    },
+    {
+        "name": "pda-bso"
+    },
+    {
+        "name": "pda-ntr"
+    },
+    {
+        "name": "pda-tramdriver"
+    },
+    {
+      "name": "id_overlay_wide"
+    },
+    {
+      "name": "equipped-BELT",
+      "directions": 4
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    },
+    {
+      "name": "insert_overlay"
+    },
+    {
+      "name": "light_overlay"
+    },
+    {
+      "name": "light_overlay_wide"
+    },
+    {
+      "name": "pda-atmos"
+    },
+    {
+      "name": "pda-bartender"
+    },
+    {
+      "name": "pda-boxer"
+    },
+    {
+      "name": "pda-captain"
+    },
+    {
+      "name": "pda-cargo"
+    },
+    {
+      "name": "pda-seniorcourier"
+    },
+    {
+      "name": "pda-ce"
+    },
+    {
+      "name": "pda-chaplain"
+    },
+    {
+      "name": "pda-chemistry"
+    },
+    {
+      "name": "pda-clear"
+    },
+    {
+      "name": "pda-clown"
+    },
+    {
+      "name": "pda-cmo"
+    },
+    {
+      "name": "pda-cook"
+    },
+    {
+      "name": "pda-detective"
+    },
+    {
+      "name": "pda-engineer"
+    },
+    {
+      "name": "pda-genetics"
+    },
+    {
+      "name": "pda-hop"
+    },
+    {
+      "name": "pda-hos"
+    },
+    {
+      "name": "pda-hydro"
+    },
+    {
+      "name": "pda-janitor"
+    },
+    {
+      "name": "pda-lawyer"
+    },
+    {
+      "name": "pda-library"
+    },
+    {
+      "name": "pda-medical"
+    },
+    {
+      "name": "pda-paramedic"
+    },
+    {
+      "name": "pda-mime"
+    },
+    {
+      "name": "pda-miner"
+    },
+    {
+      "name": "pda-pirate"
+    },
+    {
+      "name": "pda-qm"
+    },
+    {
+      "name": "pda-r",
+      "delays": [
+        [
+          0.8,
+          0.8
+        ]
+      ]
+    },
+    {
+      "name": "pda-r-library",
+      "delays": [
+        [
+          0.8,
+          0.8
+        ]
+      ]
+    },
+    {
+      "name": "pda-rd"
+    },
+    {
+      "name": "pda-roboticist"
+    },
+    {
+      "name": "pda-science"
+    },
+    {
+      "name": "pda-security"
+    },
+    {
+      "name": "pda-brigmedic"
+    },
+    {
+      "name": "pda-syndi"
+    },
+    {
+      "name": "pda-syndi-operative"
+    },
+    {
+      "name": "pda-syndi-corpsman"
+    },
+    {
+      "name": "pda-syndi-commander"
+    },
+    {
+      "name": "pda-centcom"
+    },
+    {
+      "name": "pda-virology"
+    },
+    {
+      "name": "pda-warden"
+    },
+    {
+      "name": "pda-musician"
+    },
+    {
+      "name": "pda-reporter"
+    },
+    {
+      "name": "pda-interncadet"
+    },
+    {
+      "name": "pda-internmed"
+    },
+    {
+      "name": "pda-internsci"
+    },
+    {
+      "name": "pda-internservice"
+    },
+    {
+      "name": "pda-interntech"
+    },
+    {
+      "name": "pda-zookeeper"
+    },
+    {
+      "name": "pda-ert"
+    },
+    {
+      "name": "pda-cluwne"
+    },
+    {
+      "name": "pda-wizard"
+    },
+    {
+      "name": "pda-seniorengineer"
+    },
+    {
+      "name": "pda-seniorresearcher"
+    },
+    {
+      "name": "pda-seniorphysician"
+    },
+    {
+      "name": "pda-seniorofficer"
+    },
+    {
+      "name": "pda-seniordetective"
+    },
+    {
+      "name": "equipped-IDCARD",
+      "directions": 4
+    }
+    ]
+}
