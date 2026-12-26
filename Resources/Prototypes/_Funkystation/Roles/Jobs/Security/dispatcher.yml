@@ -22,7 +22,7 @@
   equipment:
     id: DispatcherWallet
     ears: ClothingHeadsetDispatcher
-    pocket2: WeaponPistolMk58
+    pocket2: WeaponEnergyPistol # WeaponPistolMk58 > WeaponEnergyPistol
   storage:
     back:
     - Flash
