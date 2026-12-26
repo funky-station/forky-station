@@ -1,0 +1,56 @@
+- type: loadoutGroup
+  id: FunkyCommandantHead
+  name: funky-loadout-group-head
+  minLimit: 0
+  loadouts:
+  - FunkyCommandantHat
+  - FunkyCommandantBeret
+
+- type: loadoutGroup
+  id: FunkyCommandantUniform
+  name: funky-loadout-group-uniform
+  loadouts:
+  - FunkyCommandantService
+  - FunkyCommandantDressPants
+  - FunkyCommandantDressSkirt
+  - FunkyCommandantDressSkirtStockings
+  - FunkyCommandantMessSkirt
+  - FunkyCommandantMessSkirtStockings
+
+- type: loadoutGroup
+  id: FunkyCommandantNeck
+  name: funky-loadout-group-neckwear
+  minLimit: 0
+  loadouts:
+  - FunkyCommandantCloak
+  - FunkyCommandantMantle
+
+- type: loadoutGroup
+  id: FunkyCommandantOuterClothing
+  name: funky-loadout-group-outer-clothing
+  loadouts:
+  - FunkyCommandantCoat
+  - FunkyCommandantWinterCoat
+  - ArmorVest
+
+- type: loadoutGroup
+  id: FunkyCommandantJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - SecStar
+  - FunkySecurityWhistle
+
+- type: loadoutGroup
+  id: FunkySecurityGloves
+  name: funky-loadout-group-gloves
+  loadouts:
+  - FunkyBlackGloves
+  - FunkyWhiteGloves
+
+- type: loadoutGroup
+  id: FunkySecurityNeck
+  name: funky-loadout-group-neckwear
+  minLimit: 0
+  loadouts:
+  - FunkySecurityMessTie

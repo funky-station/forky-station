@@ -1,0 +1,5 @@
+# TODO: Delete this file when HOP/XO cloak/mantle is removed
+
+- type: loadout
+  id: HoPMantle
+  effects: !Remove

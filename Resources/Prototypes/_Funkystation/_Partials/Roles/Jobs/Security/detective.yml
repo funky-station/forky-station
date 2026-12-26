@@ -1,0 +1,12 @@
+- type: job
+  id: Detective
+  requiresNda: Security
+  supervisors: funky-job-supervisors-commandant
+  special: !Remove
+
+- type: startingGear
+  id: DetectiveGear
+  equipment:
+    eyes: !Remove
+    id: DetectiveWallet
+    back: ClothingBackpackSatchelLeather
