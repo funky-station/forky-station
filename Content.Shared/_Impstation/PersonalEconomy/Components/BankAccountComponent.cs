@@ -16,7 +16,7 @@ public sealed partial class BankAccountComponent : Component
     [DataField, AutoNetworkedField]
     public AccountNumber AccountNumber;
 
-    [DataField]
+    [DataField, AutoNetworkedField]
     public int Pin;
 
     // store user id to tell proper player their pin
