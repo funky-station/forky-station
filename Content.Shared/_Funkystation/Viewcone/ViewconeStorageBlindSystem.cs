@@ -1,7 +1,5 @@
-﻿using Content.Shared._ES.Viewcone.Components;
-using Content.Shared.Storage.Components;
+﻿using Content.Shared.Storage.Components;
 using Robust.Shared.Containers;
-using Robust.Shared.Network;
 
 namespace Content.Shared._Funkystation.Viewcone;
 
@@ -10,8 +8,6 @@ namespace Content.Shared._Funkystation.Viewcone;
 /// </summary>
 public sealed partial class ViewconeStorageBlindSystem : EntitySystem
 {
-    [Dependency] private INetManager _net = null!;
-
     public override void Initialize()
     {
         base.Initialize();
@@ -35,15 +31,15 @@ public sealed partial class ViewconeStorageBlindSystem : EntitySystem
     }
 
     // in case something is somehow inserted while still closed
-    private void OnInserted(Entity<EntityStorageComponent> ent, ref EntInsertedIntoContainerMessage _)
+    private void OnInserted(Entity<EntityStorageComponent> ent, ref EntInsertedIntoContainerMessage args)
     {
-        MarkBlindByContainer(ent);
+        MarkBlind(args.Entity);
     }
 
     // and removes marker when something leaves storage
-    private void OnRemoved(Entity<EntityStorageComponent> ent, ref EntRemovedFromContainerMessage _)
+    private void OnRemoved(Entity<EntityStorageComponent> ent, ref EntRemovedFromContainerMessage args)
     {
-        UnmarkBlindByContainer(ent);
+        UnmarkBlind(args.Entity);
     }
 
     /// <summary>
@@ -57,20 +53,7 @@ public sealed partial class ViewconeStorageBlindSystem : EntitySystem
 
         foreach (var contained in contents.ContainedEntities)
         {
-            // Ignore all entities that do not posses a ViewconeBlindnessComponent
-            if (!TryComp<ViewconeBlindnessComponent>(contained, out var comp))
-                continue;
-
-            // Client side prediction
-            RaiseLocalEvent(contained, new ViewconeStorageClosedEvent());
-
-            comp.IsBlind = true;
-            comp.Reason &= ViewconeBlindnessReason.Storage;
-
-            // Dirty the component so AfterAutoHandleStateEvent is raised
-            // when its state is applied on the client.
-            // See ViewconeBlindSystem
-            Dirty(contained, comp);
+            MarkBlind(contained);
         }
     }
 
@@ -85,16 +68,39 @@ public sealed partial class ViewconeStorageBlindSystem : EntitySystem
 
         foreach (var contained in contents.ContainedEntities)
         {
-            if (!TryComp<ViewconeBlindnessComponent>(contained, out var comp))
-                continue;
-
-            // Client side prediction see above
-            RaiseLocalEvent(contained, new ViewconeStorageOpenedEvent());
-
-            comp.IsBlind = false;
-            comp.Reason &= ViewconeBlindnessReason.Storage;
-
-            Dirty(contained, comp);
+            UnmarkBlind(contained);
         }
+    }
+
+    private void MarkBlind(EntityUid ent)
+    {
+        // Ignore all entities that do not possess a ViewconeBlindnessComponent
+        if (!TryComp<ViewconeBlindnessComponent>(ent, out var comp))
+            return;
+
+        // Client side prediction
+        RaiseLocalEvent(ent, new ViewconeStorageClosedEvent());
+
+        comp.Reason |= ViewconeBlindnessReason.Storage;
+        comp.IsBlind = comp.Reason != ViewconeBlindnessReason.None;
+
+        // Dirty the component so AfterAutoHandleStateEvent is raised
+        // when its state is applied on the client.
+        // See ViewconeBlindSystem
+        Dirty(ent, comp);
+    }
+
+    private void UnmarkBlind(EntityUid ent)
+    {
+        if (!TryComp<ViewconeBlindnessComponent>(ent, out var comp))
+            return;
+
+        // Client side prediction see above
+        RaiseLocalEvent(ent, new ViewconeStorageOpenedEvent());
+
+        comp.Reason &= ~ViewconeBlindnessReason.Storage;
+        comp.IsBlind = comp.Reason != ViewconeBlindnessReason.None;
+
+        Dirty(ent, comp);
     }
 }
