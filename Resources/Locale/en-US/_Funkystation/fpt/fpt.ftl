@@ -20,7 +20,7 @@ funky-fpt-ui-issued = Issued {$minutes ->
 [one] 1 minute
 *[other] {$minutes} minutes
 } ago.
-funky-fpt-ui-footer = NT PENALTY SYSTEM
+funky-fpt-ui-footer = NT FINANCIAL PENALTY TICKET SYSTEM
 
 funky-fpt-offline = No connection to FPT server.
 funky-fpt-atm-no-account = Insert your bank card first.
@@ -38,7 +38,7 @@ funky-fpt-ticket-content =
     {"["}bold]Amount Fined:[/bold] {$amount}N$
     {"["}bold]Reason:[/bold] {$reason}
 
-    This fine can be paid at a NanoTrasen ATM. Insert your bank card and use this ticket on the machine to automatically deduct it from your savings. Any questions or criticism relating to this fine should be addressed to Internal Affairs.
+    This fine can be paid at a NanoTrasen ATM. Insert your bank card, followed by this ticket, to automatically deduct it from your savings. Any questions or criticism relating to this fine should be addressed to Internal Affairs.
 
     {"["}bolditalic]Failure to pay this fine within {$minutes} minutes of its issued time is a crime under NanoTrasen Colonial Law.[/bolditalic]
 

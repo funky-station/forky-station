@@ -5,14 +5,25 @@
   description: NanoTrasen issued device used to print and administrate financial penalty tickets. Of course, you get a cut.
   components:
   - type: Sprite
-    sprite: _Impstation/Objects/Economy/pay-square.rsi
-    state: icon
+    sprite: _Funkystation/Objects/Devices/fpt_printer.rsi
+    layers:
+    - state: icon
+    - state: printing
+      map: [ "printing" ]
+      visible: false
   - type: Item
-    sprite: _Impstation/Objects/Economy/pay-square.rsi
+    sprite: _Funkystation/Objects/Devices/fpt_printer.rsi
   - type: ActivatableUI
     key: enum.FptPrinterUiKey.Key
     inHandsOnly: true
     singleUser: true
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.FPTPrinterVisuals.Printing:
+        printing:
+          True: { visible: true }
+          False: { visible: false }
   - type: UserInterface
     interfaces:
       enum.FptPrinterUiKey.Key:

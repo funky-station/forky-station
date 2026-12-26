@@ -29,6 +29,7 @@ public sealed partial class FptSystem : EntitySystem
 {
     [Dependency] private AccessReaderSystem _access = null!;
     [Dependency] private IAdminLogManager _adminLog = null!;
+    [Dependency] private SharedAppearanceSystem _appearance = null!;
     [Dependency] private SharedAudioSystem _audio = null!;
     [Dependency] private ServerBankingSystem _banking = null!;
     [Dependency] private SharedHandsSystem _hands = null!;
@@ -270,8 +271,18 @@ public sealed partial class FptSystem : EntitySystem
         if (TryComp<PaperComponent>(paper, out var paperComp))
             _paper.SetContent((paper, paperComp), content);
 
-        _hands.PickupOrDrop(actor, paper);
         _audio.PlayPvs(ent.Comp.PrintSound, ent);
+        _appearance.SetData(ent, FPTPrinterVisuals.Printing, true);
+
+        Timer.Spawn(ent.Comp.PrintDelay,
+            () =>
+            {
+                if (!Exists(ent) || Deleted(ent))
+                    return;
+
+                _appearance.SetData(ent, FPTPrinterVisuals.Printing,  false);
+                _hands.PickupOrDrop(actor, paper);
+            });
         return paper;
     }
 
