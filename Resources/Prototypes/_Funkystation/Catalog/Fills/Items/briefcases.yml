@@ -1,4 +1,19 @@
 - type: entity
+  id: FunkyBriefcaseLawyerFilled
+  parent: BriefcaseBrown
+  suffix: Filled, Lawyer
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: Paper
+          amount: 3
+        - id: RubberStampLawyer
+        - id: BookSentencingGuidelines
+
+
+- type: entity
   id: BriefcaseWeaponEstocFilled
   parent: BriefcaseWeapon
   name: secure estoc case

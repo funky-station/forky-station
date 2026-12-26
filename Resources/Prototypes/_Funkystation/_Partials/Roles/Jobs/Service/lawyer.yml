@@ -12,6 +12,6 @@
   equipment:
     id: LawyerWallet
     ears: ClothingHeadsetGrey
-  storage:
-    back:
-    - BookSentencingGuidelines
+  inhand: !Clear
+  - FunkyBriefcaseLawyerFilled
+  storage: !Remove

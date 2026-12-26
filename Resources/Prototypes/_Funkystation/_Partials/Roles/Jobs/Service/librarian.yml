@@ -8,5 +8,5 @@
   id: LibrarianGear
   equipment:
     id: LibrarianWallet
+    pocket1: FunkyPouchLibrarian
     pocket2: HandLabeler
-    pocket1: PouchGeneric
