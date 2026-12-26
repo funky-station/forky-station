@@ -19,6 +19,13 @@ public sealed class PAAnnouncementCVars
         CVarDef.Create("funkystation.pa.exclusive", true, CVar.SERVER | CVar.REPLICATED,
             "Make announcements only audible from PA speakers. Only has any effect when funkystation.pa.enabled = true.");
 
+    /// <summary>
+    /// Whether PA announcements should emit a pop-up indicating they are broadcasting an announcement or speak like other entities.
+    /// Disabling this reduces visual clutter.
+    /// </summary>
+    public static readonly CVarDef<bool> PASpeechBubbles =
+        CVarDef.Create("funkystation.pa.speech_bubbles", false, CVar.SERVER | CVar.REPLICATED);
+
     public static readonly CVarDef<int> PAMaxAnnounceMessageLength =
         CVarDef.Create("funkystation.pa.max_announce_message_length", 128, CVar.SERVER);
 

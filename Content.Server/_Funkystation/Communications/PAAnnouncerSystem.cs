@@ -6,6 +6,7 @@ using Content.Shared._Funkystation.CCVar;
 using Content.Shared._Funkystation.Communications;
 using Content.Shared.Chat;
 using Content.Shared.Ghost.Components;
+using Content.Shared.Popups;
 using Content.Shared.Power;
 using Content.Shared.Power.EntitySystems;
 using Robust.Server.Audio;
@@ -35,6 +36,9 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
     [Dependency] private AnnouncerManager _announcer = null!;
     [Dependency] private TransformSystem _xform = null!;
     [Dependency] private SharedPowerReceiverSystem _power = null!;
+    [Dependency] private SharedPopupSystem _popup = null!;
+
+    [Dependency] private EntityQuery<GhostHearingComponent> _ghostHearingQuery;
 
     private const double MessageDelay = 3;
     private const double LongMessageDelay = 5;
@@ -44,27 +48,32 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
     private const float MaxAudioDistance = SharedChatSystem.VoiceRange;
     private const float ChatMessageRange = SharedChatSystem.VoiceRange;
 
+    private bool _paEnabled;
+    private bool _paExclusive;
+    private bool _paSpeechBubbles;
+
     public override void Initialize()
     {
         base.Initialize();
-        Subs.CVar(_cfg, PAAnnouncementCVars.PAEnabled, OnAnnouncementsCvarChanged, true);
+        Subs.CVar(_cfg, PAAnnouncementCVars.PAEnabled, OnEnabledCvarChanged, true);
+        Subs.CVar(_cfg, PAAnnouncementCVars.PAExclusiveAnnouncements, v => _paExclusive = v, true);
+        Subs.CVar(_cfg, PAAnnouncementCVars.PASpeechBubbles, v => _paSpeechBubbles = v, true);
     }
 
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
 
-        if (!_cfg.GetCVar(PAAnnouncementCVars.PAEnabled))
+        // if the PA speakers aren't set to emit announcements OR speak at all, there's nothing to be done
+        if (!_paEnabled || (!_paExclusive && !_paSpeechBubbles))
             return;
-
-        var paExclusive = _cfg.GetCVar(PAAnnouncementCVars.PAExclusiveAnnouncements);
 
         var alreadyReceived = Filter.Empty();
         var recipients = Filter.Empty();
 
         // make sure all ghosts hear the announcement (only once, though)
-        if (paExclusive)
-            recipients = Filter.Broadcast().RemoveWhereAttachedEntity(uid => !HasComp<GhostHearingComponent>(uid));
+        if (_paExclusive)
+            recipients = Filter.Broadcast().RemoveWhereAttachedEntity(uid => !_ghostHearingQuery.HasComp(uid));
 
         var announcers = EntityQueryEnumerator<PAAnnouncerComponent>();
         while (announcers.MoveNext(out var uid, out var comp))
@@ -82,7 +91,7 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
 
             // we wanna make sure that if someone hears multiple PA speakers, the chat window only displays one message
             // so we get recipients near the PA and then remove any that have already heard the message
-            if (paExclusive)
+            if (_paExclusive)
             {
                 var coords = _xform.GetMapCoordinates(Transform(uid));
                 recipients = recipients.AddInRange(coords, ChatMessageRange)
@@ -91,10 +100,10 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
             }
 
 
-            // the lengths we have to go to for custom message formatting!!
-            _chat.TrySendInGameICMessage(uid, line, InGameICChatType.Speak, ChatTransmitRange.HideChat, nameOverride: author, checkRadioPrefix: false);
+            if (_paSpeechBubbles)
+                _chat.TrySendInGameICMessage(uid, line, InGameICChatType.Speak, ChatTransmitRange.HideChat, nameOverride: author, checkRadioPrefix: false);
 
-            if (paExclusive)
+            if (_paExclusive)
                 _chatManager.ChatMessageToManyFiltered(recipients, ChatChannel.Radio, line, wrappedLine, uid, false, true, color);
         }
     }
@@ -102,8 +111,15 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
     [SubscribeLocalEvent]
     private void OnAnnouncementReceived(Entity<PAAnnouncerComponent> ent, ref PAAnnouncementEvent args)
     {
-        if (!_timing.IsFirstTimePredicted || !ent.Comp.Enabled)
+        if (!_timing.IsFirstTimePredicted || !_paEnabled || !ent.Comp.Enabled) // is cvar check redundant
             return;
+
+        if (!_paSpeechBubbles)
+        {
+            _popup.PopupEntity("The PA speaker starts broadcasting an announcement.", ent); // todo: loc string and such
+            if (!_paExclusive) // if the PA speaker shouldn't be emitting announcements, there is nothing left to be done
+                return;
+        }
 
         if (args.Source != null)
         {
@@ -145,8 +161,9 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
 
     // if pa announcements get disabled in the middle of an announcement being broadcast, we don't want the unsent
     // messages to remain banked up
-    private void OnAnnouncementsCvarChanged(bool value)
+    private void OnEnabledCvarChanged(bool value)
     {
+        _paEnabled = value;
         if (!value)
         {
             var announcers = EntityQueryEnumerator<PAAnnouncerComponent>();
