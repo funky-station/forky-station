@@ -1,26 +1,44 @@
 funky-fpt-ui-printer-title = FPT printer
 funky-fpt-ui-computer-title = Financial penalty computer
-funky-fpt-ui-serial = Serial number: {$serial}
-funky-fpt-ui-stored = Value stored: {$amount}N$
-funky-fpt-ui-stored-unknown = Value stored: ---
-funky-fpt-ui-print-ticket = Print FPT
-funky-fpt-ui-print-earnings = Print earnings
-funky-fpt-ui-status = FPT status
-funky-fpt-ui-name = Name:
-funky-fpt-ui-fine = Amount fined (N$):
-funky-fpt-ui-reason = Reason:
-funky-fpt-ui-back = Back
-funky-fpt-ui-cancel = Cancel
-funky-fpt-ui-sure = Sure?
+funky-fpt-ui-screen-header = OUTSTANDING FINES
+funky-fpt-ui-serial = VALUE STORED - S/N {$serial}
+funky-fpt-ui-stored = {$amount}N$
+funky-fpt-ui-owed = {$amount}N$
+funky-fpt-ui-no-signal = NO SERVER CONNECTION
+funky-fpt-ui-confirm = PRESS AGAIN TO CANCEL FINE
+
+funky-fpt-ui-new-header = ISSUE FPT
+funky-fpt-ui-new-desc = Fill out and print a ticket.
+funky-fpt-ui-new-key = NEW
+funky-fpt-ui-earnings-header = PRINT EARNINGS
+funky-fpt-ui-earnings-desc = Redeem the receipt at an ATM.
+funky-fpt-ui-earnings-key = PRT
+funky-fpt-ui-status-header = FPT STATUS
+funky-fpt-ui-status-desc = Tickets issued by this printer.
+funky-fpt-ui-status-key = LOG
+
+funky-fpt-ui-name = NAME
+funky-fpt-ui-fine = AMOUNT (N$)
+funky-fpt-ui-reason = REASON
+funky-fpt-ui-form-incomplete = All fields required.
+funky-fpt-ui-form-ready = Ready to print.
+funky-fpt-ui-submit-key = PRT
+funky-fpt-ui-back-key = BCK
+funky-fpt-ui-cancel-key = CNL
+funky-fpt-ui-sure-key = YES?
+
+funky-fpt-ui-empty = No tickets on file.
+funky-fpt-ui-unpaid = UNPAID
 funky-fpt-ui-overdue = OVERDUE
-funky-fpt-ui-paid = Paid
-funky-fpt-ui-cancelled = Cancelled
+funky-fpt-ui-paid = PAID
+funky-fpt-ui-cancelled = CANCELLED
 funky-fpt-ui-amount = {$amount}N$
 funky-fpt-ui-issued = Issued {$minutes ->
-[one] 1 minute
-*[other] {$minutes} minutes
+    [one] 1 minute
+   *[other] {$minutes} minutes
 } ago.
-funky-fpt-ui-footer = NT FINANCIAL PENALTY TICKET SYSTEM
+funky-fpt-ui-flavor-left = NT FINANCIAL PENALTY TICKET SYSTEM
+funky-fpt-ui-flavor-right = NanoTrasen
 
 funky-fpt-offline = No connection to FPT server.
 funky-fpt-atm-no-account = Insert your bank card first.
