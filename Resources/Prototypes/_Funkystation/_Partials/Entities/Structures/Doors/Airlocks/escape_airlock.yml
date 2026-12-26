@@ -1,0 +1,5 @@
+- type: entity
+  id: AirlockExternalGlassShuttleEscape
+  components:
+  - type: GridFill
+    path: /Maps/_Funkystation/Shuttles/escape_pod_small.yml

@@ -48,6 +48,8 @@ public sealed partial class NukeSystem : EntitySystem
     [Dependency] private TurfSystem _turf = default!;
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IConfigurationManager _cfg = null!; // funky - cvar for pa announcements
+    [Dependency] private _Funkystation.Scuttle.ScuttleSystem _scuttle = default!; // funky
+    [Dependency] private _Funkystation.Command.ExecutiveOrdersConsoleSystem _orders = default!; // funky
 
     /// <summary>
     ///     Used to calculate when the nuke song should start playing for maximum kino with the nuke sfx
@@ -547,7 +549,7 @@ public sealed partial class NukeSystem : EntitySystem
             return;
 
         var stationUid = _station.GetOwningStation(uid);
-        if (stationUid != null)
+        if (stationUid != null && !_scuttle.Active && !_orders.TryRestorePacification(stationUid.Value)) // funky, disarming doesn't unscuttle
             _alertLevel.SetLevel(stationUid.Value, component.AlertLevelOnDeactivate, true, true, true);
 
         var paExclusive = PAAnnouncementCVars.IsPAEnabledAndExclusive(_cfg); // funky

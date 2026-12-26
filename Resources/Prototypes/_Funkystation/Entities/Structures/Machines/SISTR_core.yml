@@ -5,6 +5,16 @@
   description: The station's Station Infrastructure Support/Telemetry Regulator core. A basic, non-sapient system that monitors station conditions and reports on them.
   components:
   - type: SistrCore
+  - type: ExecutiveOrdersConsole
+  - type: AccessReader
+    access: [["Captain"]]
+  - type: ActivatableUI
+    key: enum.ExecutiveOrdersConsoleUiKey.Key
+  - type: ActivatableUIRequiresPower
+  - type: UserInterface
+    interfaces:
+      enum.ExecutiveOrdersConsoleUiKey.Key:
+        type: ExecutiveOrdersConsoleBoundUserInterface
   - type: PAAnnouncer
   - type: RadioSpeaker
     channels:
