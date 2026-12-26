@@ -113,17 +113,18 @@ public sealed partial class ESViewconeSetAlphaOverlay : Overlay
             var angleDist = Angle.ShortestDistance(dist.ToWorldAngle(), eyeRot);
 
             var baseAlpha = sprite.Color.A;
+            var baseVisibility = sprite.Visible; // Funky
             var angleAlpha = (float) Math.Clamp((Math.Abs(angleDist.Theta) - (radConeAngle * 0.5f)) + (radConeFeather * 0.5f), 0f, radConeFeather) / radConeFeather;
             var distAlpha = Math.Clamp((distLength - cone.ConeIgnoreRadius) + (cone.ConeIgnoreFeather * 0.5f), 0f, cone.ConeIgnoreFeather) / cone.ConeIgnoreFeather;
             var targetAlpha = Math.Max(1f - angleAlpha, 1f - distAlpha);
 
             // save the results so we can use it in resetalpha overlay
-            _cone.CachedBaseAlphas.Add(((uid, sprite), baseAlpha));
+            _cone.CachedBaseAlphas.Add(((uid, sprite), baseAlpha, baseVisibility)); // Funky
 
             // multiply by the base alpha of the sprite (sprites which were already invisible for other reasons should stay invisible)
             var alpha = (comp.Inverted ? 1f - targetAlpha : targetAlpha) * (comp.OverrideBaseAlpha ? 1f : baseAlpha);
             _sprite.SetColor((uid, sprite), sprite.Color.WithAlpha(alpha));
-            _sprite.SetVisible((uid, sprite), alpha > 0f);
+            _sprite.SetVisible((uid, sprite), baseVisibility && alpha > 0f); // funky
         }
     }
 }
