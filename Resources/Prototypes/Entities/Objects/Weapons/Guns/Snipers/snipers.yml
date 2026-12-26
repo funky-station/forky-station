@@ -60,7 +60,7 @@
     inHandsMaxFillLevels: 1
     equippedFillBaseName: -fill-
     equippedMaxFillLevels: 1
-  - type: MeleeWeapon
+  - type: MeleeWeapon 
     wideAnimationRotation: -135
     damage:
       types:

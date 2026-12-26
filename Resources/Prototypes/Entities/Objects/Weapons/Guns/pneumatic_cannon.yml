@@ -61,7 +61,7 @@
       storagebase: !type:Container
         ents: []
       gas_tank: !type:ContainerSlot
-
+      
 - type: entity
   parent: BaseStorageItem
   id: LauncherCreamPie

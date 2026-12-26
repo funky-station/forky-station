@@ -1,0 +1,23 @@
+- type: entity
+  id: PipeBomb
+  components:
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 5 #ow
+
+- type: entity
+  id: PipeBombGunpowder
+  components:
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 5 #ow
+
+- type: entity
+  id: PipeBombCable
+  components:
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 5 #ow

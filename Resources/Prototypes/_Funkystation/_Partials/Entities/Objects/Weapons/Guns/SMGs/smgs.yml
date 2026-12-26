@@ -1,0 +1,99 @@
+- type: entity
+  id: WeaponSubMachineGunAtreides
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 8
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 6
+
+- type: entity
+  id: WeaponSubMachineGunC20r
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Heavy
+  - type: IncreaseDamageOnWield #funky
+    damage:
+      types:
+        Blunt: 7
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 10
+
+- type: entity
+  id: WeaponSubMachineGunC20rROW
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 8
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 6
+
+- type: entity
+  id: WeaponSubMachineGunDrozd
+  components:
+    - type: MeleeWeapon #funky
+      damage:
+        types:
+          Blunt: 5
+      soundHit:
+        collection: MetalThud
+    - type: AltFireMelee #funky
+      attackType: Heavy
+    - type: IncreaseDamageOnWield #funky
+      damage:
+        types:
+          Blunt: 7
+    - type: DamageOtherOnHit #funky
+      damage:
+        types:
+          Blunt: 10
+
+- type: entity
+  id: WeaponSubMachineGunWt550
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 8
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 6
+
+- type: entity
+  id: WeaponSubMachineGunBriefcase
+  components:
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 8
+  - type: AltFireMelee #funky
+    attackType: Heavy
+  - type: DamageOtherOnHit #funky #todo make all/most stuff that's throwable deal damage, then delete this todo #this shouldn't be an out, since if someone's holding your briefcase, OOC you're already out since the mag indicator
+    damage:
+      types:
+        Blunt: 6
