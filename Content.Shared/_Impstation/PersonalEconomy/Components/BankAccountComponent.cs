@@ -16,9 +16,8 @@ public sealed partial class BankAccountComponent : Component
     [DataField, AutoNetworkedField]
     public AccountNumber AccountNumber;
 
-    // the pin should never be replicated to all clients
     [DataField]
-    public Pin Pin;
+    public int Pin;
 
     // store user id to tell proper player their pin
     public NetUserId? OwnerUserId;
@@ -119,42 +118,6 @@ public partial struct AccountNumber : IEquatable<AccountNumber>
     public override bool Equals(object? obj)
     {
         return obj is AccountNumber other && Equals(other);
-    }
-
-    public override int GetHashCode()
-    {
-        return Number;
-    }
-}
-
-[DataDefinition, Serializable, NetSerializable]
-public partial struct Pin : IEquatable<Pin>
-{
-    public readonly int Number;
-
-    public Pin(int number)
-    {
-        Number = number;
-    }
-
-    public static implicit operator int(Pin number)
-    {
-        return number.Number;
-    }
-
-    public static implicit operator Pin(int number)
-    {
-        return new Pin(number);
-    }
-
-    public bool Equals(Pin other)
-    {
-        return Number == other.Number;
-    }
-
-    public override bool Equals(object? obj)
-    {
-        return obj is Pin other && Equals(other);
     }
 
     public override int GetHashCode()

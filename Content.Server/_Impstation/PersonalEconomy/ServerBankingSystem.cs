@@ -148,7 +148,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
                 return;
             if (!TryGetAccount(card.Comp.AccountNumber, out var claimer))
                 return;
-            if (args.Pin != claimer.Value.Comp.Pin.Number)
+            if (args.Pin != claimer.Value.Comp.Pin)
                 return;
 
             ent.Comp.OwnerAccount = claimer.Value.Comp.AccountNumber;
@@ -160,7 +160,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
             ownerToCheck = ent.Comp.OwnerAccount;
         }
 
-        if (!TryGetAccount(ownerToCheck, out var owner) || args.Pin != owner.Value.Comp.Pin.Number)
+        if (!TryGetAccount(ownerToCheck, out var owner) || args.Pin != owner.Value.Comp.Pin)
             return;
 
         ent.Comp.UnlockedBy = args.Actor;
@@ -238,7 +238,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
             return;
 
         // withdrawing requires the account PIN
-        if (args.Pin != account.Value.Comp.Pin.Number)
+        if (args.Pin != account.Value.Comp.Pin)
             return;
 
         if (account.Value.Comp.Balance < args.Amount)
@@ -273,7 +273,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
 
     private void OnTransferRequested(Entity<ATMComponent> ent, ref RequestTransactionMessage args)
     {
-        if (!TryGetSlotAccount(ent, out var account) || args.Pin != account.Value.Comp.Pin.Number)
+        if (!TryGetSlotAccount(ent, out var account) || args.Pin != account.Value.Comp.Pin)
             return;
 
         TryMakeTransaction(account.Value.Comp.AccountNumber, args.RecipientAccount, args.Amount, args.Reason);
@@ -302,7 +302,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
 
         // is tjere a better way to do this
         RaiseNetworkEvent(
-            new BankPinResponseEvent(account.Value.Comp.AccountNumber.Number, account.Value.Comp.Pin.Number),
+            new BankPinResponseEvent(account.Value.Comp.AccountNumber.Number, account.Value.Comp.Pin),
             ev.Player);
 
         // link the station record (for criminal-status pay withholding) if one exists
@@ -327,7 +327,7 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
             return;
 
         RaiseNetworkEvent(
-            new BankPinResponseEvent(account.Value.Comp.AccountNumber.Number, account.Value.Comp.Pin.Number),
+            new BankPinResponseEvent(account.Value.Comp.AccountNumber.Number, account.Value.Comp.Pin),
             args.SenderSession);
     }
 
