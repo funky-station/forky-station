@@ -38,7 +38,7 @@
     containers:
       entity_storage: !type:AllSelector
         children:
-        - id: WeaponSniperMosin
+        - id: FuWeaponSniperMosin
           amount: 3
         - id: SpeedLoaderLightRifle
           amount: 12
