@@ -1,0 +1,5 @@
+- type: entity
+  id: EmergencyLight
+  components:
+  - type: PointLight
+    radius: 10

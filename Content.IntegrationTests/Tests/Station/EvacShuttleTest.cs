@@ -3,6 +3,7 @@ using Content.IntegrationTests.Fixtures;
 using Content.Server.GameTicking;
 using Content.Server.Shuttles.Components;
 using Content.Server.Shuttles.Systems;
+using Content.Shared._Funkystation.CCVar; // funky
 using Content.Shared.CCVar;
 using Content.Shared.Shuttles.Components;
 using Content.Shared.Station.Components;
@@ -37,6 +38,10 @@ public sealed class EvacShuttleTest : GameTest
 
         Assert.That(pair.Server.CfgMan.GetCVar(CCVars.GridFill), Is.False);
         pair.Server.CfgMan.SetCVar(CCVars.EmergencyShuttleEnabled, true);
+        // funky start
+        var scuttleEnabled = pair.Server.CfgMan.GetCVar(ScuttleCVars.Enabled);
+        pair.Server.CfgMan.SetCVar(ScuttleCVars.Enabled, false);
+        // funky end
         pair.Server.CfgMan.SetCVar(CCVars.GameDummyTicker, false);
         var gameMap = pair.Server.CfgMan.GetCVar(CCVars.GameMap);
         pair.Server.CfgMan.SetCVar(CCVars.GameMap, PoolManager.TestStation);
@@ -128,6 +133,7 @@ public sealed class EvacShuttleTest : GameTest
 
         server.CfgMan.SetCVar(CCVars.EmergencyShuttleDockTime, dockTime);
         pair.Server.CfgMan.SetCVar(CCVars.EmergencyShuttleEnabled, false);
+        pair.Server.CfgMan.SetCVar(ScuttleCVars.Enabled, scuttleEnabled); // funky
         pair.Server.CfgMan.SetCVar(CCVars.GameMap, gameMap);
     }
 }
