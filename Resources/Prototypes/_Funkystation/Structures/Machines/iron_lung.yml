@@ -1,0 +1,58 @@
+- type: entity
+  parent: StructureHealthMachineWeak
+  id: FunkyIronLung
+  name: Iron Lung
+  description: "A hulking machine that doesn't look particularly pleasant to be in."
+  placementMode: SnapgridCenter
+  objectType: Structure
+  components:
+  - type: IronLung
+  - type: Transform
+    noRot: true
+  - type: Appearance
+  - type: Pullable
+  - type: Anchorable
+  - type: Physics
+    bodyType: Static
+  - type: Clickable
+  - type: Sprite
+    sprite: _Funkystation/Structures/Machines/iron_lung.rsi
+    drawdepth: OverMobs
+    layers:
+    - state: closed
+      map: ["closed"]
+    - state: open
+      visible: false
+      map: ["open"]
+  - type: InteractionOutline
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.5,-0.5,0.5,0.5"
+        density: 1000
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+
+- type: entity
+  id: FunkyIronLungBed
+  name: Iron Lung
+  description: "A hulking machine that doesn't look particularly pleasant to be in."
+  abstract: false
+  objectType: Structure
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Machines/iron_lung.rsi
+    drawdepth: Objects
+    state: bed
+  - type: Clickable
+  - type: Transform
+    noRot: true
+  - type: Strap
+    position: Down
+    rotation: 90
+  - type: IronLungBed
