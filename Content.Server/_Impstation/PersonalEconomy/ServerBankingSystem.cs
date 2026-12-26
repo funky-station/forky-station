@@ -91,9 +91,14 @@ public sealed partial class ServerBankingSystem : SharedBankingSystem
     {
         if (!TryGetOwnedAccount(ev.Entity, out var account))
             return;
-        RaiseNetworkEvent(
-            new BankPinResponseEvent(account.Value.Comp.AccountNumber.Number, account.Value.Comp.Pin.Number),
-            ev.Player);
+        // TryGetOwnAccount gets the account from the bank card currently on the player's PDA slot.
+        // Make sure the bank card is owned by the player.
+        if (account.Value.Comp.OwnerUserId == ev.Player.UserId)
+        {
+            RaiseNetworkEvent(
+                new BankPinResponseEvent(account.Value.Comp.AccountNumber.Number, account.Value.Comp.Pin.Number),
+                ev.Player);
+        }
     }
 
     // command can cash the stations scrip reserves into spesos cargos bank acc
