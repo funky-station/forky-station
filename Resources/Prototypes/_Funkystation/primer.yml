@@ -1,0 +1,6 @@
+- type: primer
+  id: Default
+  contentWarning: /ServerInfo/_Funkystation/Primer/ContentWarning.xml
+  pages:
+  - /ServerInfo/_Funkystation/Primer/Welcome.xml
+  - /ServerInfo/_Funkystation/Primer/Setting.xml
