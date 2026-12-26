@@ -64,7 +64,7 @@
             Botanist: [ 2, 3 ]
             CargoTechnician: [ 4, 4 ]
             FunkyCourier: [ 1, 1 ]
-            FunkyPrisoner: [ 1, 1 ]
+            FunkyPrisoner: [ 3, 3 ]
             #civilian
             Passenger: [ -1, -1 ]
             Clown: [ 1, 1 ]

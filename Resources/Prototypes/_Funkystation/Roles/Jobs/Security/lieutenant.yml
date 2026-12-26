@@ -28,6 +28,8 @@
     back:
     - Flash
     - MagazinePistol
+    - FunkyBreachingCharge
+    - FunkyFPTPrinter
 
 - type: chameleonOutfit
   id: FunkyLieutenantChameleonOutfit

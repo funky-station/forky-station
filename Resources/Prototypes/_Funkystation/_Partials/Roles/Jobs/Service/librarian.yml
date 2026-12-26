@@ -1,10 +1,12 @@
 - type: job
   id: Librarian
   supervisors: funky-job-supervisors-hd
+  access:
+  - Library
 
 - type: startingGear
   id: LibrarianGear
   equipment:
     id: LibrarianWallet
+    pocket1: FunkyPouchLibrarian
     pocket2: HandLabeler
-    pocket1: PouchGeneric

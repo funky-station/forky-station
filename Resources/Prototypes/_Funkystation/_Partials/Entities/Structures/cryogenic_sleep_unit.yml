@@ -1,0 +1,7 @@
+- type: entity
+  id: CryogenicSleepUnit
+  components:
+  - type: ContainerContainer
+    containers:
+      storage: !type:Container
+        ents: []

@@ -1,0 +1,26 @@
+- type: entity
+  parent: [ BaseMachinePowered, StructureHealthMachineWeak ]
+  id: FunkySlopDispenser
+  name: nutrient paste dispenser
+  description: Dispenses one (1) legally adequate meal per token.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Machines/slop_dispenser.rsi
+    state: dispenser
+    drawdepth: SmallObjects
+    offset: 0, 0.25
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.25,-0.05,0.25,0.4"
+        density: 25
+        mask:
+        - TabletopMachineMask
+        layer:
+        - TabletopMachineLayer
+  - type: Appearance
+  - type: ApcPowerReceiver
+    powerLoad: 200
+  - type: SlopDispenser

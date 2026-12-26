@@ -11,6 +11,8 @@
     time: 20h
   - !type:OverallPlaytimeRequirement
     time: 25h
+  access:
+  - !Remove Atmospherics
   special: !Clear
   - !type:AddComponentSpecial
     components:

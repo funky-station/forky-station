@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "license": "CC0-1.0",
+  "copyright": "By AraiMaia for Funky Station",
+  "size": {
+    "x": 64,
+    "y": 48
+  },
+  "states": [
+    {
+      "name": "lockerbank"
+    },
+    {
+      "name": "executive"
+    },
+    {
+      "name": "aegis"
+    }
+  ]
+}

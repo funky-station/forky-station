@@ -1,0 +1,12 @@
+- type: entity
+  parent: CryogenicSleepUnit
+  id: FunkyCryogenicSleepUnitCommand
+  name: executive cryogenic sleep unit
+  description: Has a nutrient drip, lumbar support, and a tiny little TV. How fancy!
+  suffix: Spawner, Command
+  components:
+  - type: ReservedFor
+    department: Command
+  - type: ComfyCryoPod
+  - type: PointLight
+    color: Gold

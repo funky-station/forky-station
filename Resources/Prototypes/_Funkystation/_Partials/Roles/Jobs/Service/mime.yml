@@ -6,4 +6,5 @@
   id: MimeGear
   equipment:
     id: MimeWallet
-    pocket2: PouchGeneric
+    pocket2: FunkyPouchMime
+    storage: !Remove

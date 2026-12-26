@@ -5,9 +5,7 @@
   description: Money that can be used exclusively on NanoTrasen stations.
   components:
   - type: Item
-    shape:
-    - 0,0,1,0
-    storedOffset: 0,-2
+    size: Tiny # Funky
   - type: Material
   - type: PhysicalComposition
     materialComposition:
