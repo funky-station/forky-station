@@ -21,5 +21,5 @@ public sealed class DeathBlackoutCVars
     /// seconds of black screen after death, ghosting is blocked for this long
     /// </summary>
     public static readonly CVarDef<float> Duration =
-        CVarDef.Create("funkystation.death_blackout.duration", 10f, CVar.SERVER | CVar.REPLICATED);
+        CVarDef.Create("funkystation.death_blackout.duration", 5f, CVar.SERVER | CVar.REPLICATED);
 }

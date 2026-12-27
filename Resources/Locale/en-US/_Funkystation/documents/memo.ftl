@@ -103,10 +103,10 @@ funky-doc-memo-musician-desc = A memorandum template for Musicians to use.
 funky-doc-memo-nct-name = NCC Memo – NanoTrasen Career Trainer
 funky-doc-memo-nct-desc = A memorandum template for NCT use only.
 
-funky-doc-memo-paramedic-name = MED Memo – Chemist
+funky-doc-memo-paramedic-name = MED Memo – Paramedic
 funky-doc-memo-paramedic-desc = A memorandum template for Paramedics to use.
 
-funky-doc-memo-psychologist-name = MED Memo – Chemist
+funky-doc-memo-psychologist-name = MED Memo – Psychologist
 funky-doc-memo-psychologist-desc = A memorandum template for the Psychologist to use.
 
 funky-doc-memo-qm-name = CMD Memo – Quartermaster
