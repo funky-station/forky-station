@@ -94,6 +94,7 @@ public sealed partial class BankTransaction
 [DataDefinition, Serializable, NetSerializable]
 public partial struct AccountNumber : IEquatable<AccountNumber>
 {
+    [DataField(required: true)]
     public readonly int Number;
 
     public AccountNumber(int number)
@@ -130,6 +131,7 @@ public partial struct AccountNumber : IEquatable<AccountNumber>
 [DataDefinition, Serializable, NetSerializable]
 public partial struct Pin : IEquatable<Pin>
 {
+    [DataField(required: true)]
     public readonly int Number;
 
     public Pin(int number)

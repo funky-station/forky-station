@@ -26,7 +26,7 @@ namespace Content.Shared.Movement.Components
 
         // movement
         public const float DefaultBaseWalkSpeed = 2.75f; // funky
-        public const float DefaultBaseSprintSpeed = 4.95f; // funky
+        public const float DefaultBaseSprintSpeed = 5.45f; // funky
 
         // ES START
         public static Angle ESDefaultBackwardsAngle = Angle.FromDegrees(150);

@@ -4,6 +4,7 @@
   - !type:DepartmentTimeRequirement
     department: Engineering
     time: 4h
+  extendedAccess: !Remove
 
 
 - type: startingGear

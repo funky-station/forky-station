@@ -1,0 +1,5 @@
+- type: latheRecipePack
+  id: EngineeringBoards
+  recipes:
+  - FunkyFPTServerCircuitboard
+  - FunkyFPTComputerCircuitboard
