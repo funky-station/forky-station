@@ -15,3 +15,8 @@
   inhand: !Clear
   - FunkyBriefcaseLawyerFilled
   storage: !Remove
+
+- type: chameleonOutfit
+  id: LawyerChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.
