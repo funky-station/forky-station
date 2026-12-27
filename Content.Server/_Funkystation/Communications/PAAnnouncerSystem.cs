@@ -65,6 +65,7 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
         base.Update(frameTime);
 
         // if the PA speakers aren't set to emit announcements OR speak at all, there's nothing to be done
+        // (in this state, the PA speakers are just for emitting the sound and popup indicating an announcement)
         if (!_paEnabled || (!_paExclusive && !_paSpeechBubbles))
             return;
 
@@ -116,7 +117,7 @@ public sealed partial class PAAnnouncerSystem : EntitySystem
 
         if (!_paSpeechBubbles)
         {
-            _popup.PopupEntity("The PA speaker starts broadcasting an announcement.", ent); // todo: loc string and such
+            _popup.PopupEntity(Loc.GetString("pa-announcement-popup", ("entity", ent)), ent);
             if (!_paExclusive) // if the PA speaker shouldn't be emitting announcements, there is nothing left to be done
                 return;
         }
