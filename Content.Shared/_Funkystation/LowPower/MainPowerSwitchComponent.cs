@@ -17,7 +17,7 @@ public sealed partial class MainPowerSwitchComponent : Component
 
     // for dev map
     [DataField]
-    public bool StartFullPowered;
+    public bool IgnoreAtRoundStart;
 }
 
 [Serializable, NetSerializable]

@@ -94,7 +94,7 @@ public sealed partial class LowPowerSystem : EntitySystem
         var query = EntityQueryEnumerator<MainPowerSwitchComponent, TransformComponent>();
         while (query.MoveNext(out var uid, out var mainSwitch, out var xform))
         {
-            if (!mainSwitch.StartFullPowered && _station.GetOwningStation(uid, xform) is { } station)
+            if (!mainSwitch.IgnoreAtRoundStart && _station.GetOwningStation(uid, xform) is { } station)
                 stations.Add(station);
         }
 

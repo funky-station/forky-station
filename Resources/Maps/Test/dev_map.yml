@@ -12377,14 +12377,14 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 81.5,13.5
     - type: MainPowerSwitch
-      startFullPowered: True
+      ignoreAtRoundStart: True
   - uid: 2187
     components:
     - type: Transform
       parent: 1
       pos: 48.5,53.5
     - type: MainPowerSwitch
-      startFullPowered: True
+      ignoreAtRoundStart: True
   - uid: 3143
     components:
     - type: Transform
@@ -12392,7 +12392,7 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 77.5,9.5
     - type: MainPowerSwitch
-      startFullPowered: True
+      ignoreAtRoundStart: True
 - proto: ComputerRadar
   entities:
   - uid: 1136
