@@ -317,7 +317,7 @@ public abstract partial class SharedPoweredLightSystem : EntitySystem
                 break;
         }
 
-        powerReceiver.Load = (light.On && lightBulb.State == LightBulbState.Normal) ? lightBulb.PowerUse : 0;
+        powerReceiver.Load = (light.On && lightBulb.State == LightBulbState.Normal && !HasComp<BlackedOutLightComponent>(uid)) ? lightBulb.PowerUse : 0; // funky, blacked out lights draw nothing
     }
 
     /// <summary>
