@@ -2,6 +2,7 @@
 station-clock-examine-off = The clock is currently turned off.
 station-clock-examine-datetime = The display reads [color=lightblue]{$date} {$time}[/color].
 station-clock-examine-time = The display reads [color=lightblue]{$time}[/color].
+funky-station-clock-examine-shift = It's been [color=lightblue][shifttime/][/color] since the shift started.
 station-clock-examine-temperature = It also shows a temperature reading of [color=lightblue]{$temp}°C[/color].
 station-clock-examine-temperature-unknown = It also shows a temperature reading of... blank?
 

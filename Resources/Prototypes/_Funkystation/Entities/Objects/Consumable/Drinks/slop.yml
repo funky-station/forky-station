@@ -3,6 +3,7 @@
   id: FunkyDrinkSlopCup
   name: cup of nutrient paste
   description: It's warm. That's the nicest thing about it.
+  suffix: Full
   components:
   - type: Solution
     solution:
