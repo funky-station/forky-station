@@ -3,3 +3,4 @@
   components:
   - type: PointLight
     radius: 10
+  - type: LowPowerGlow
