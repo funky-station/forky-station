@@ -10,10 +10,17 @@
     sprite: _Funkystation/Objects/Misc/key.rsi
   - type: EmitSoundOnPickup
     sound:
-      path: /Audio/_Funkystation/Items/Handling/key_pickup.ogg
+      collection: FunkyKeys
+      params:
+        volume: -4
   - type: EmitSoundOnDrop
     sound:
-      path: /Audio/_Funkystation/Items/Handling/key_drop.ogg
+      collection: FunkyKeys
+      params:
+        volume: -4
+  - type: EmitSoundOnLand
+    sound:
+      collection: FunkyKeys
       params:
         volume: -4
   - type: UseDelay
