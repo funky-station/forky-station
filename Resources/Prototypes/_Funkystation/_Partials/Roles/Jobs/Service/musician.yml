@@ -3,3 +3,8 @@
   equipment:
     id: MusicianWallet
     pocket2: PouchGeneric
+
+- type: chameleonOutfit
+  id: MusicianChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

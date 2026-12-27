@@ -1,0 +1,20 @@
+- type: entity
+  parent: PouchGeneric
+  id: FunkyPouchLibrarian
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: d20Dice
+        - id: BookRandom
+
+- type: entity
+  parent: PouchGeneric
+  id: FunkyPouchMime
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: RubberStampMime

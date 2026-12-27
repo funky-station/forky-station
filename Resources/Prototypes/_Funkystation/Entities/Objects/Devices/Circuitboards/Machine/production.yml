@@ -126,3 +126,29 @@
     stackRequirements:
       Steel: 1
       Cable: 2
+
+# FPT stuff
+- type: entity
+  id: FunkyFPTServerCircuitboard
+  parent: BaseMachineCircuitboard
+  name: FPT server machine board
+  description: A machine printed circuit board for an FPT server.
+  components:
+  - type: Sprite
+    state: engineering
+  - type: MachineBoard
+    prototype: FunkyFPTServer
+    stackRequirements:
+      Steel: 1
+      Cable: 2
+
+- type: entity
+  id: FunkyFPTComputerCircuitboard
+  parent: BaseComputerCircuitboard
+  name: financial penalty computer board
+  description: A computer printed circuit board for a financial penalty computer.
+  components:
+  - type: Sprite
+    state: cpu_command
+  - type: ComputerBoard
+    prototype: FunkyFPTComputer
