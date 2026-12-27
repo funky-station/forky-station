@@ -8,3 +8,8 @@
     id: MimeWallet
     pocket2: FunkyPouchMime
     storage: !Remove
+
+- type: chameleonOutfit
+  id: MimeChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

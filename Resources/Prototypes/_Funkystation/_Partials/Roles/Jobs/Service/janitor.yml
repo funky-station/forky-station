@@ -12,3 +12,8 @@
   id: JanitorMaidGear
   equipment:
     id: JanitorWallet
+
+- type: chameleonOutfit
+  id: JanitorChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.
