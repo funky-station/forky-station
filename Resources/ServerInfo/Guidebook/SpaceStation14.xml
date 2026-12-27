@@ -6,10 +6,10 @@ Every round of SS14 is a [bold]self-contained shift[/bold] that takes place on o
 Rounds typically last from [color=cyan]45 to 90 minutes[/color], but players are free to leave and join at any point during a round.
 
 ## Waking Up
-Everyone wakes up in a [color=lime]cryogenic sleep unit[/color] on the station, even if you join in the middle of a shift.
-Your belongings are in a locker nearby, and the key is in your pocket.
+Every shift begins in a [color=lime]cryogenic sleep unit[/color] on the station, including for personnel who start later than others.
+Your belongings are stored in a locker nearby, and the key is in your pocket.
 
-[textlink="Click here to read about cryo, lockers and breakfast" link="FunkyWakingUp"]
+[textlink="Click here to read about cryogenic sleep, your locker and your first meal" link="FunkyWakingUp"]
 
 ## Navigation
 Every station has a wide variety of locations to visit.
@@ -25,10 +25,10 @@ These range from specific departments where work happens to common areas where y
 Regular [color=cyan]signs[/color] on walls can point you to different departments.
 
 ## Leaving the Station
-The shift ends when [color=lime]SIS/TR[/color] announces the end of the work period, giving you [color=cyan]10 minutes[/color] to finish up.
-If things go badly wrong, the Captain can order the station [color=red][bold]scuttled[/bold][/color] instead. When that happens, get to an [color=lime]escape pod[/color].
+[color=lime]SIS/TR[/color] will announce when the work period has concluded. Personnel then have [color=cyan]10 minutes[/color] to finish their affairs before clocking out.
+In an emergency, the Captain can order the station [color=red][bold]scuttled[/bold][/color]. If this happens, proceed to the nearest [color=lime]escape pod[/color].
 
-[textlink="Click here to read about scuttling and escape pods" link="FunkyLeavingTheStation"]
+[textlink="Click here to read about scuttle orders and escape pods" link="FunkyLeavingTheStation"]
 
 <Box>
   <GuideEntityEmbed Entity="CryogenicSleepUnit"/>

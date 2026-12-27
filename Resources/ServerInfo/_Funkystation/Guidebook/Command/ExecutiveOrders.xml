@@ -1,21 +1,21 @@
 <Document>
 # Executive Orders
-The [color=#f9a524]SIS/TR core[/color] makes the station's automated announcements. It's also where the [color=#1b67a5]Captain[/color] has access to the Executive Orders console.
+The [color=#f9a524]SIS/TR core[/color] monitors the station and makes its automated announcements. It also houses the Executive Orders console, which requires [color=#1b67a5]Captain[/color] access.
 
 <Box>
   <GuideEntityEmbed Entity="SistrCore"/>
 </Box>
 
 ## Station Lighting
-Turns the station's main lights off or back on. Emergency lights stay on.
+Switches the station's main lighting off or on. Emergency lighting is not affected.
 
 ## Restoration
-Puts the station under martial law. The alert level is locked to [color=#EB2D3A]RESTORATION[/color] and the main lights go out. AEGIS restores order by any means necessary.
+For use when lawful order on the station has broken down. The alert level is set to [color=#EB2D3A]RESTORATION[/color] and main lighting is switched off. Personnel are to shelter in their workplaces while AEGIS restores order.
 
-[bold]This cannot be undone.[/bold] Once RESTORATION is enacted, it will remain the alert level for the rest of the shift. You can turn the lights on again, however.
+[bold]This order is final.[/bold] RESTORATION remains in effect for the rest of the shift. Main lighting can be switched back on separately.
 
 ## Scuttle Station
-Orders everyone to [textlink="abandon the station" link="FunkyLeavingTheStation"] and ends the shift. The core also prints the code for the station's nuke.
+For use when the station can no longer be operated safely. All personnel are ordered to [textlink="abandon the station" link="FunkyLeavingTheStation"] and the shift is brought to an end. The core also prints the code for the station's nuclear device.
 
-[bold]This cannot be undone.[/bold]
+[bold]This order is final.[/bold]
 </Document>
