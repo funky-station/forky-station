@@ -26,7 +26,10 @@
         "name": "pda-bso"
     },
     {
-        "name": "pda-ntr"
+        "name": "pda-hd"
+    },
+    {
+        "name": "pda-cl"
     },
     {
         "name": "pda-tramdriver"
