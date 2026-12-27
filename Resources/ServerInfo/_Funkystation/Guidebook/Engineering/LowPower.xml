@@ -1,0 +1,16 @@
+<Document>
+# Low Power Mode
+The station starts every shift in [color=#f9a524]low power mode[/color]. Lights, vendors and most other machines are off, so the [textlink="batteries" link="PowerStorage"] last much longer while Engineering wakes up and gets an engine running.
+
+Emergency lights give off a dim, warm glow until main power is back.
+
+## Restoring Main Power
+<Box>
+  <GuideEntityEmbed Entity="ComputerPowerMonitoring"/>
+</Box>
+
+Open any [textlink="power monitoring computer" link="InspectingPower"] and press [color=cyan]PWR[/color] under MAIN POWER. You need Engineering access.
+Get an engine running first if you can. Once main power is on, the whole station draws from the batteries again, and they can run out within minutes.
+
+Pressing it again puts the station back into low power mode. If the engine for some reason malfunctions, this buys you some time to fix it.
+</Document>

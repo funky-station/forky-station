@@ -1,0 +1,5 @@
+- type: guideEntry
+  id: SS14
+  children:
+  - FunkyWakingUp
+  - FunkyLeavingTheStation

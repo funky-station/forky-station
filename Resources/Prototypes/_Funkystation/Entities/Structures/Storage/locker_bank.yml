@@ -29,6 +29,9 @@
       enum.LockerBankUiKey.Key:
         type: LockerBankBoundUserInterface
   - type: LockerBank
+  - type: GuideHelp
+    guides:
+    - FunkyWakingUp
 
 - type: entity
   parent: FunkyLockerBank

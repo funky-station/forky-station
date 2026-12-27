@@ -1,0 +1,20 @@
+<Document>
+# Leaving the Station
+There is no convenient evacuation shuttle ready to take you home. A shift ends when the work period is over, or when the Captain orders the station scuttled.
+
+## End of the Work Period
+If nothing goes too wrong, SIS/TR announces that the work period has concluded.
+You then have [color=cyan]10 minutes[/color] to finish up before the round ends.
+
+## Scuttle
+If the station is beyond saving, the Captain can order a scuttle from the [textlink="SIS/TR core." link="FunkyExecutiveOrders"] The alert level changes to [color=#EB2D3A][bold]SCUTTLE[/bold][/color], and the crew has to get to the escape pods.
+
+## Escape Pods
+<Box>
+  <GuideEntityEmbed Entity="FunkyPodLaunchButton"/>
+</Box>
+
+Each pod has a [color=cyan]launch button[/color] inside. It needs Command access, and won't budge until the pods are fueled.
+This is a convenient way for Command to make sure they're the ones who get to live.
+
+</Document>

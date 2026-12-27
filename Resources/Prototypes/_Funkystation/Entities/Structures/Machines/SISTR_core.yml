@@ -6,6 +6,9 @@
   components:
   - type: SistrCore
   - type: ExecutiveOrdersConsole
+  - type: GuideHelp
+    guides:
+    - FunkyExecutiveOrders
   - type: AccessReader
     access: [["Captain"]]
   - type: ActivatableUI

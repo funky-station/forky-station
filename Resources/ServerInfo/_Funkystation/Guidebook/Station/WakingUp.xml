@@ -1,0 +1,46 @@
+<Document>
+# Waking Up
+Whether you join at the start of the shift or halfway through it, you wake up in a [color=lime]cryogenic sleep unit[/color].
+
+<Box>
+  <GuideEntityEmbed Entity="CryogenicSleepUnit"/>
+  <GuideEntityEmbed Entity="FunkyCryogenicSleepUnitCommand" Caption="Command"/>
+  <GuideEntityEmbed Entity="FunkyCryogenicSleepUnitAegis" Caption="AEGIS"/>
+</Box>
+
+Move to climb out. You'll be starving, thirsty and are graciously injected with a chemical cocktail to kickstart your day!
+
+Now and then, you may feel the need to vomit after leaving your pod. This is normal.
+
+Command sleeps in nicer units and wakes up fed. Such is life.
+
+## Your Locker
+You wake up in a cryo jumpsuit. Everything you'd normally spawn with is in your personal locker, including your ID and your bag.
+
+<Box>
+  <GuideEntityEmbed Entity="FunkyLockerBank"/>
+  <GuideEntityEmbed Entity="FunkyLockerKey"/>
+</Box>
+
+Your [color=cyan]key[/color] is in your pocket. The tag tells you which locker is yours: A-012 is locker 12 in row A. Examine a row of lockers to see its letter.
+- Use the key on the right row to open your locker straight away.
+- Click a row with anything else to see the lockers in any given row.
+
+## Losing Your Key
+The [color=#9fed58]Executive Officer[/color] has a [color=cyan]master key[/color] that opens every locker on the station. Hold it and pick a door.
+
+A crowbar also works, but it's slow, everyone nearby will notice, and the door won't lock again.
+
+## Breakfast
+You also wake up with a [color=cyan]meal token[/color]. Use it on a nutrient paste dispenser to get a cup of nutrient paste. It's filling!
+
+<Box>
+  <GuideEntityEmbed Entity="FunkySlopToken"/>
+  <GuideEntityEmbed Entity="FunkySlopDispenser"/>
+  <GuideEntityEmbed Entity="FunkyDrinkSlopCup"/>
+</Box>
+
+You only get one token, so after that you'll have to find real food.
+
+If the lights are off, don't panic. The station starts the shift in [textlink="low power mode" link="FunkyLowPower"].
+</Document>
