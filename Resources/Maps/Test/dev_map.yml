@@ -1,10 +1,10 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 289.0.0
+  engineVersion: 296.0.1
   forkId: ""
   forkVersion: ""
-  time: 08/23/2026 10:22:08
+  time: 12/27/2026 08:37:00
   entityCount: 3690
 maps:
 - 23
@@ -12376,17 +12376,23 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 81.5,13.5
+    - type: MainPowerSwitch
+      startFullPowered: True
   - uid: 2187
     components:
     - type: Transform
       parent: 1
       pos: 48.5,53.5
+    - type: MainPowerSwitch
+      startFullPowered: True
   - uid: 3143
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 77.5,9.5
+    - type: MainPowerSwitch
+      startFullPowered: True
 - proto: ComputerRadar
   entities:
   - uid: 1136
