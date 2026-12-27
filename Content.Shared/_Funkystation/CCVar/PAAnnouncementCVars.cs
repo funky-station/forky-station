@@ -3,7 +3,7 @@ using Robust.Shared.Configuration;
 namespace Content.Shared._Funkystation.CCVar;
 
 [CVarDefs]
-public sealed class PAAnnouncementCVars
+public sealed partial class PAAnnouncementCVars
 {
     /// <summary>
     /// Enables PA speakers, allowing them to say announcements out loud.
