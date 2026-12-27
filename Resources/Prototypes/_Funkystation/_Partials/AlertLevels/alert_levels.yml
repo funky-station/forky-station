@@ -1,0 +1,53 @@
+- type: alertLevel
+  id: Green
+  name: funky-alert-level-green
+  announcement: funky-alert-level-green-announcement
+  instructions: funky-alert-level-green-instructions
+
+- type: alertLevel
+  id: Blue
+  name: funky-alert-level-blue
+  announcement: funky-alert-level-blue-announcement
+  instructions: funky-alert-level-blue-instructions
+  emergencyLightColor: Orange
+
+- type: alertLevel
+  id: Red
+  name: funky-alert-level-red
+  announcement: funky-alert-level-red-announcement
+  instructions: funky-alert-level-red-instructions
+  selectable: false # executive orders only
+
+- type: alertLevel
+  id: Yellow
+  name: funky-alert-level-yellow
+  announcement: funky-alert-level-yellow-announcement
+  instructions: funky-alert-level-yellow-instructions
+
+- type: alertLevel
+  id: Violet
+  name: funky-alert-level-violet
+  announcement: funky-alert-level-violet-announcement
+  instructions: funky-alert-level-violet-instructions
+
+- type: alertLevel
+  id: Gamma
+  name: funky-alert-level-gamma
+  announcement: funky-alert-level-gamma-announcement
+  instructions: funky-alert-level-gamma-instructions
+
+- type: alertLevel
+  id: Epsilon
+  name: funky-alert-level-epsilon
+  announcement: funky-alert-level-epsilon-announcement
+  instructions: funky-alert-level-epsilon-instructions
+
+- type: alertLevel
+  id: BaseDelta
+  name: funky-alert-level-delta
+  instructions: funky-alert-level-delta-instructions
+
+- type: alertLevel
+  id: DeltaNuke
+  announcement: funky-alert-level-delta-nuke-announcement
+  emergencyLightColor: Red

@@ -1,0 +1,11 @@
+- type: loadout
+  id: FunkySunglasses
+  equipment:
+    eyes: ClothingEyesGlassesSunglasses
+  groupBy: "glasses"
+
+- type: loadout
+  id: FunkySunglassesCheap
+  equipment:
+    eyes: ClothingEyesGlassesCheapSunglasses
+  groupBy: "glasses"

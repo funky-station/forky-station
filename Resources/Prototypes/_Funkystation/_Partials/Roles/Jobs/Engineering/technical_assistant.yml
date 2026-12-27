@@ -9,6 +9,8 @@
 - type: startingGear
   id: TechnicalAssistantGear
   equipment:
+    head: ClothingHeadHatHardhatYellow
+    jumpsuit: FuClothingUniformCoverallsEngineeringIntern
     id: TechnicalAssistantWallet
     pocket1: BookEngineersHandbook
     pocket2: !Remove
@@ -17,3 +19,4 @@
   id: TechnicalAssistantChameleonOutfit
   equipment:
     gloves: FuClothingHandsGlovesInsuls
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

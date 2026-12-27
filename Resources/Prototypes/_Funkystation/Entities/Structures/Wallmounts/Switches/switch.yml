@@ -423,14 +423,6 @@
 
 - type: entity
   parent: LockableButtonAlt1
-  id: LockableButtonAtmosphericsAlt1
-  suffix: Atmospherics, Left
-  components:
-    - type: AccessReader
-      access: [["Atmospherics"]]
-
-- type: entity
-  parent: LockableButtonAlt1
   id: LockableButtonCentcommAlt1
   suffix: CentComm, Left
   components:
@@ -701,14 +693,6 @@
   components:
     - type: AccessReader
       access: [["Hydroponics"]]
-
-- type: entity
-  parent: LockableButtonAlt2
-  id: LockableButtonAtmosphericsAlt2
-  suffix: Atmospherics, Right
-  components:
-    - type: AccessReader
-      access: [["Atmospherics"]]
 
 - type: entity
   parent: LockableButtonAlt2

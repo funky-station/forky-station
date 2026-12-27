@@ -1,0 +1,24 @@
+- type: entity
+  id: ComputerPowerMonitoring
+  components:
+  - type: AccessReader
+    access: [["Engineering"]]
+  - type: MainPowerSwitch
+    essential: # has any of these, stays on in low power
+      components:
+      - AmeController
+      - AtmosDevice
+      - AtmosMonitor
+      - Door
+      - EmergencyLight
+      - GasTurbineMonitor
+      - GravityGenerator
+      - NuclearReactorMonitor
+      - PAAnnouncer
+      - PowerMonitoringConsole
+      - SistrCore
+      - SlopDispenser
+      - SolarControlConsole
+      - StationAnchor
+      - SurveillanceCamera
+      - TelecomServer

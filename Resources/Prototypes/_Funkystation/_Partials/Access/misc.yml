@@ -1,0 +1,12 @@
+- type: accessGroup
+  id: AllAccess
+  tags:
+  - !Remove HeadOfPersonnel
+  - !Remove Atmospherics
+  - Corporate
+  - ExecutiveOfficer
+  - HospitalityDirector
+  - InternalAffairs
+  - Library
+  - Magistrate
+  - Newsroom

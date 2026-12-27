@@ -59,7 +59,8 @@
           Passenger: [ -1, -1 ] #infinite, not counted
           Lawyer: [ 1, 1 ]
           #supply (4)
-          CargoTechnician: [ 4, 4 ]
+          CargoTechnician: [ 3, 3 ]
+          FunkyCourier: [ 1, 1 ]
           #civilian (3+)
           Clown: [ 1, 1 ]
           Mime: [ 1, 1 ]

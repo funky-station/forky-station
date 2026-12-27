@@ -5,12 +5,11 @@
   groups: !Clear
   - GroupTankHarness
   - ChiefMedicalOfficerHead
+  - FunkyEyewearDefaultUpperClass
   - MedicalMask
   - ChiefMedicalOfficerJumpsuit
   - ChiefMedicalOfficerOuterClothing
   - ChiefMedicalOfficerShoes
-  - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets
@@ -23,12 +22,12 @@
   groups: !Clear
   - GroupTankHarness
   - MedicalDoctorHead
+  - FunkyEyewearDefaultMiddleClass
   - MedicalMask
   - MedicalDoctorJumpsuit
   - MedicalDoctorOuterClothing
   - MedicalShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets
@@ -39,10 +38,9 @@
   id: JobMedicalIntern
   groups: !Clear
   - GroupTankHarness
-  - FunkyMedicalInternHead # TODO: Make this a part of the base job YAML
+  - FunkyEyewearDefaultMiddleClass
   - MedicalInternJumpsuit
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets
@@ -53,13 +51,13 @@
   id: JobChemist
   groups: !Clear
   - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
   - MedicalMask
   - ChemistJumpsuit
-  - FunkyChemistGloves
   - ChemistOuterClothing
+  - FunkyChemistGloves
   - FunkyChemistBoots
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets
@@ -71,12 +69,12 @@
   groups: !Clear
   - GroupTankHarness
   - ParamedicHead
+  - FunkyEyewearDefaultMiddleClass
   - MedicalMask
   - ParamedicJumpsuit
   - ParamedicOuterClothing
   - ParamedicShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalMedical
   - Trinkets

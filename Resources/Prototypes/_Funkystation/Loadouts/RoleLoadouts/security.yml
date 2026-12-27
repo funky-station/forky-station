@@ -1,14 +1,16 @@
 - type: roleLoadout
   id: JobFunkyCommandant # Should be FunkyJobCommandant but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
+  # No GroupTankHarness because they get a back slot with FunkyCommandantOuterClothing
   - FunkyCommandantHead
+  - FunkyEyewearDefaultUpperClass
   - FunkyCommandantNeck
   - FunkyCommandantUniform
-  - SecurityBackpack
-  - SecurityBelt
   - FunkyCommandantOuterClothing
   - SecurityShoes
-  - FunkyPager
+  - SecurityBelt
+  - SecurityBackpack
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - FunkyCommandantJobTrinkets
@@ -18,15 +20,18 @@
 - type: roleLoadout
   id: JobFunkyDispatcher # Should be FunkyJobDispatcher but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
+  # No GroupTankHarness because they get a back slot with SecurityOuterClothing
   - SecurityHead
+  - FunkyEyewearDefaultUpperClass
   - FunkySecurityNeck
   - SecurityJumpsuit
-  - FunkySecurityGloves
-  - SecurityBackpack
   - SecurityOuterClothing
+  - FunkySecurityGloves
   - SecurityShoes
   - SecurityBelt
+  - SecurityBackpack
   - FunkyPager
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - SecurityJobTrinkets
@@ -36,15 +41,18 @@
 - type: roleLoadout
   id: JobFunkyLieutenant # Should be FunkyJobLieutenant but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
+  # No GroupTankHarness because they get a back slot with SecurityOuterClothing
   - SecurityHead
+  - FunkyEyewearDefaultUpperClass
   - FunkySecurityNeck
   - SecurityJumpsuit
-  - FunkySecurityGloves
-  - SecurityBackpack
   - SecurityOuterClothing
+  - FunkySecurityGloves
   - SecurityShoes
   - SecurityBelt
+  - SecurityBackpack
   - FunkyPager
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - SecurityJobTrinkets

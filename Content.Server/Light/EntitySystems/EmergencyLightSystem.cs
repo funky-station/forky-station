@@ -3,6 +3,7 @@ using Content.Server.Light.Components;
 using Content.Server.Power.Components;
 using Content.Server.Power.EntitySystems;
 using Content.Server.Station.Systems;
+using Content.Shared._Funkystation.LowPower; // funky
 using Content.Shared.AlertLevel;
 using Content.Shared.Examine;
 using Content.Shared.Light;
@@ -114,6 +115,11 @@ public sealed partial class EmergencyLightSystem : SharedEmergencyLightSystem
                 light.ForciblyEnabled = false;
                 UpdateState((uid, light));
             }
+
+            // funky start - alert color =/= low power glow
+            if (TryComp<LowPowerGlowComponent>(uid, out var glow) && glow.Engaged)
+                UpdateState((uid, light));
+            // funky end
         }
     }
 
@@ -175,6 +181,10 @@ public sealed partial class EmergencyLightSystem : SharedEmergencyLightSystem
             TurnOff(entity, Color.Red); // if no alert, default to off red state
             return;
         }
+
+        // funky - low power glow if nothing worse is happening
+        if (TryGlow(entity, receiver))
+            return;
 
         if (receiver.Powered && !entity.Comp.ForciblyEnabled) // Green alert
         {

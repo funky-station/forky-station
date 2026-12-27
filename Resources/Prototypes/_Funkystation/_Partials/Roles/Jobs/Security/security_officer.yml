@@ -11,5 +11,13 @@
 - type: startingGear
   id: SecurityOfficerGear
   equipment:
-    eyes: ClothingEyesGlassesSunglasses
+    eyes: !Remove
     id: SecurityWallet
+  storage:
+    back:
+    - FunkyFPTPrinter
+
+- type: chameleonOutfit
+  id: SecurityOfficerChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

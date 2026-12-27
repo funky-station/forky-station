@@ -55,6 +55,14 @@
   priority: 6
 
 - type: documentCategory
+  id: FunkyDocCatMemo
+  name: funky-doc-category-memo
+  icon:
+    sprite: _Funkystation/Interface/category_icons.rsi
+    state: memo
+  priority: 500
+
+- type: documentCategory
   id: DocCatMisc
   name: doc-category-misc
   icon:

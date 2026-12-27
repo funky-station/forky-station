@@ -12,3 +12,8 @@
     id: ResearchAssistantWallet
     pocket1: BookScientistsGuidebook
     pocket2: PouchResearch
+
+- type: chameleonOutfit
+  id: ResearchAssistantChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.
