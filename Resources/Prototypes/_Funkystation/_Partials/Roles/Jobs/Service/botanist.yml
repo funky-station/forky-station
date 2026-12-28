@@ -26,3 +26,4 @@
   job: Botanist
   equipment:
     head: ClothingHeadBandGreen
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

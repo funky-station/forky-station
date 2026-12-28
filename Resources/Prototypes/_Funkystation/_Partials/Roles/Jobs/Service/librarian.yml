@@ -10,3 +10,8 @@
     id: LibrarianWallet
     pocket1: FunkyPouchLibrarian
     pocket2: HandLabeler
+
+- type: chameleonOutfit
+  id: LibrarianChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.
