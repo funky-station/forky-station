@@ -157,6 +157,7 @@
       whitelist:
         tags:
         - Write
+    bankCardSlot: null
 
 - type: entity
   parent: SeniorEngineerPDA
@@ -172,6 +173,7 @@
       whitelist:
         tags:
         - Write
+    bankCardSlot: null
 
 - type: entity
   parent: SeniorPhysicianPDA
@@ -187,6 +189,7 @@
       whitelist:
         tags:
         - Write
+    bankCardSlot: null
 
 - type: entity
   parent: SeniorResearcherPDA
@@ -202,6 +205,7 @@
       whitelist:
         tags:
         - Write
+    bankCardSlot: null
 
 - type: entity
   parent: ServiceWorkerPDA # Fortunately no senior service jobs ever existed
@@ -218,3 +222,4 @@
       whitelist:
         tags:
         - Write
+    bankCardSlot: null
