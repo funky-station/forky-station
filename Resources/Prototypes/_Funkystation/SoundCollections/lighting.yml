@@ -1,0 +1,9 @@
+- type: soundCollection
+  id: FunkyLightClunk
+  files:
+  - /Audio/_Funkystation/Machines/lighting-on.ogg
+
+- type: soundCollection
+  id: FunkyLightFlicker
+  files:
+  - /Audio/_Funkystation/Machines/lighting-flickering.ogg

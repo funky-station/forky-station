@@ -23,9 +23,22 @@ public sealed partial class StationBlackoutSystem : EntitySystem
             if (CompOrNull<StationMemberComponent>(grid)?.Station != station)
                 continue;
 
-            EnsureComp<BlackedOutLightComponent>(uid).Sources.Add((station, source));
+            SetSource(uid, station, source, true);
             _light.SetState(uid, light.On, light);
         }
+    }
+
+    // just the one, update light after
+    public void SetSource(EntityUid uid, EntityUid station, string source, bool off)
+    {
+        if (off)
+        {
+            EnsureComp<BlackedOutLightComponent>(uid).Sources.Add((station, source));
+            return;
+        }
+
+        if (TryComp<BlackedOutLightComponent>(uid, out var blackout) && blackout.Sources.Remove((station, source)) && blackout.Sources.Count == 0)
+            RemComp<BlackedOutLightComponent>(uid);
     }
 
     public void Restore(EntityUid station, string source)

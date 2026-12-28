@@ -1,6 +1,7 @@
 using Content.Server.GameTicking.Rules.VariationPass.Components;
 using Content.Server.Light.Components;
 using Content.Server.Light.EntitySystems;
+using Content.Shared._Funkystation.Lighting; // funky
 using Content.Shared.Light.Components;
 using Robust.Shared.Random;
 
@@ -39,7 +40,7 @@ public sealed partial class PoweredLightVariationPassSystem : VariationPassSyste
                 // some aging fluorescents (tubes) start to flicker
                 // its also way too annoying right now so we wrap it in another prob lol
                 if (Random.Prob(ent.Comp.AgedLightTubeFlickerChance))
-                    EnsureComp<BlinkingPoweredLightComponent>(uid);
+                    EnsureComp<WornLightComponent>(uid).Wear = Random.NextFloat(0.3f, 0.9f); // funky. now it's worn out and not annoyingly turning on and off every 2 seconds
                 _poweredLight.ReplaceSpawnedPrototype((uid, comp), ent.Comp.AgedLightTubePrototype);
             }
             else

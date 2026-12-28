@@ -1,0 +1,13 @@
+funky-lighting-header = LIGHTING
+funky-lighting-morning = Morning
+funky-lighting-morning-key = MOR
+funky-lighting-day = Day
+funky-lighting-day-key = DAY
+funky-lighting-evening = Evening
+funky-lighting-evening-key = EVE
+funky-lighting-night = Night
+funky-lighting-night-key = NGT
+funky-lighting-status-locked = Main power offline.
+funky-lighting-denied = Access denied.
+funky-lighting-locked = Main power has to be restored first.
+funky-lighting-busy = The lights are still switching over.

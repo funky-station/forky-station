@@ -1,7 +1,6 @@
 using Content.Server.Light.Components;
 using Content.Server.Power.Components;
 using Content.Shared._Funkystation.LowPower;
-using Content.Shared.Station.Components;
 using Robust.Server.GameObjects;
 
 namespace Content.Server.Light.EntitySystems;
@@ -11,17 +10,13 @@ public sealed partial class EmergencyLightSystem
     [Dependency] private RotatingLightSystem _rotating = null!;
 
     // warm and still instead of red and spinning
-    public void SetStationGlow(EntityUid station, bool engaged)
+    public void SetGlow(Entity<EmergencyLightComponent> ent, bool engaged)
     {
-        var query = EntityQueryEnumerator<LowPowerGlowComponent, EmergencyLightComponent, TransformComponent>();
-        while (query.MoveNext(out var uid, out var glow, out var light, out var xform))
-        {
-            if (CompOrNull<StationMemberComponent>(xform.GridUid)?.Station != station)
-                continue;
+        if (!TryComp<LowPowerGlowComponent>(ent, out var glow) || glow.Engaged == engaged)
+            return;
 
-            glow.Engaged = engaged;
-            UpdateState((uid, light));
-        }
+        glow.Engaged = engaged;
+        UpdateState(ent);
     }
 
     // true if we handled it, false if the light should do its usual thing

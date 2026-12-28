@@ -7,3 +7,13 @@
   license: "CC0-1.0"
   copyright: "Sounds by aunrea, taken via freesound.org"
   source: "https://freesound.org/people/aunrea/sounds/495666/"
+
+- files: ["lighting-on.ogg"]
+  license: "CC-BY-NC-4.0"
+  copyright: "Sounds by soundslikewillem, taken via freesound.org"
+  source: "https://freesound.org/people/soundslikewillem/sounds/483384/"
+
+- files: ["lighting-flickering.ogg"]
+  license: "CC0-1.0"
+  copyright: "Sounds by bolkmar, taken via freesound.org"
+  source: "https://freesound.org/people/bolkmar/sounds/500693/"
