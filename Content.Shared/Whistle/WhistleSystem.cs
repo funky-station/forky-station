@@ -30,7 +30,8 @@ public sealed partial class WhistleSystem : EntitySystem
         if (args.Handled || !_timing.IsFirstTimePredicted)
             return;
 
-        args.Handled = TryMakeLoudWhistle(uid, args.User, component);
+        // funky - add option to leave the event unhandled
+        args.Handled = component.Handle && TryMakeLoudWhistle(uid, args.User, component);
     }
 
     public bool TryMakeLoudWhistle(EntityUid uid, EntityUid owner, WhistleComponent? component = null)

@@ -1,0 +1,126 @@
+- type: entity
+  parent: ClothingNeckBase
+  id: FunkyClothingNeckSashDQM
+  name: deputy quartermaster's sash
+  suffix: dQM
+  description: A heavy-duty sash worn by the Deputy Quartermaster.
+  components:
+  - type: Item
+    inhandVisuals:
+      left:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-left
+        color: "#724b2c"
+      right:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-right
+        color: "#724b2c"
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Neck/Sashes/dqm.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Neck/Sashes/dqm.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: FunkyClothingNeckSashDCE
+  name: engine foreman's sash
+  suffix: dCE
+  description: A high-visibility sash worn by the Engine Foreman.
+  components:
+  - type: Item
+    inhandVisuals:
+      left:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-left
+        color: "#f1641f"
+      right:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-right
+        color: "#f1641f"
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Neck/Sashes/dce.rsi
+    layers: # this uses the same hack as ClothingOuterVestHazard
+    - state: icon
+    - state: icon-unshaded
+      shader: unshaded
+    - state: icon-unshaded
+      shader: shaded
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Neck/Sashes/dce.rsi
+    clothingVisuals: # ditto
+      neck:
+      - state: equipped-NECK
+      - state: equipped-NECK-unshaded
+        shader: unshaded
+      - state: equipped-NECK-unshaded
+        shader: shaded
+
+- type: entity
+  parent: ClothingNeckBase
+  id: FunkyClothingNeckSashDCMO
+  name: charge nurse's sash
+  suffix: dCMO
+  description: A teal sash worn by the Charge Nurse.
+  components:
+  - type: Item
+    inhandVisuals:
+      left:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-left
+        color: "#86c69a"
+      right:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-right
+        color: "#86c69a"
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Neck/Sashes/dcmo.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Neck/Sashes/dcmo.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: FunkyClothingNeckSashDRD
+  name: principal researcher's sash
+  suffix: dRD
+  description: A high-tech sash worn by the Principal Researcher.
+  components:
+  - type: Item
+    inhandVisuals:
+      left:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-left
+        color: "#c98dad"
+      right:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-right
+        color: "#c98dad"
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Neck/Sashes/drd.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Neck/Sashes/drd.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: FunkyClothingNeckSashDHD
+  name: compère's sash
+  suffix: dHD
+  description: A decorated sash worn by the Compère.
+  components:
+  - type: Item
+    inhandVisuals:
+      left:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-left
+        color: "#939446"
+      right:
+      - sprite: _Funkystation/Clothing/Neck/Sashes/inhand-color.rsi
+        state: inhand-right
+        color: "#939446"
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Neck/Sashes/dhd.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Neck/Sashes/dhd.rsi
