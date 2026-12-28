@@ -1,0 +1,5 @@
+# TODO: Delete this file when CE cloak/mantle is removed
+
+- type: loadout
+  id: ChiefEngineerMantle
+  effects: !Remove

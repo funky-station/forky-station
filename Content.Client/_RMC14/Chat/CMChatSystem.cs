@@ -14,13 +14,6 @@ public sealed partial class CMChatSystem : EntitySystem // Persistence: SharedCM
 
     private int _repeatHistory;
 
-    public override void Initialize()
-    {
-        // base.Initialize();
-
-        Subs.CVar(_config, RMCCVars.RMCChatRepeatHistory, v => _repeatHistory = v, true);
-    }
-
     public bool TryRepetition(ChatBox chat, OutputPanel contents, FormattedMessage message, NetEntity sender, string unwrapped, ChatChannel channel, bool repeatCheckSender)
     {
         if (ChatChannel.AdminRelated.HasFlag(channel)) // Persistence: don't stack anything that's admin-chat related
@@ -62,5 +55,11 @@ public sealed partial class CMChatSystem : EntitySystem // Persistence: SharedCM
         }
 
         return repeated;
+    }
+
+    protected override void PostInject()
+    {
+        base.PostInject();
+        _config.OnValueChanged(RMCCVars.RMCChatRepeatHistory, v => _repeatHistory = v, true);
     }
 }

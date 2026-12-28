@@ -1,6 +1,6 @@
 - type: loadoutGroup
   id: FunkyHDHead
-  name: funky-loadout-group-hd-head
+  name: funky-loadout-group-head
   minLimit: 0
   loadouts:
   - FunkyHDPillboxHat
@@ -8,7 +8,7 @@
 
 - type: loadoutGroup
   id: FunkyHDOuterClothing
-  name: funky-loadout-group-hd-outerclothing
+  name: funky-loadout-group-outer-clothing
   minLimit: 0
   loadouts:
   - FunkyHDCoat
@@ -17,21 +17,28 @@
 
 - type: loadoutGroup
   id: FunkyHDUniform
-  name: funky-loadout-group-hd-uniform
+  name: funky-loadout-group-uniform
   loadouts:
   - FunkyHDShirtPants
   - FunkyHDShirtSkirt
 
 - type: loadoutGroup
   id: FunkyHDGloves
-  name: funky-loadout-group-hd-gloves
+  name: funky-loadout-group-gloves
   minLimit: 0
   loadouts:
   - FunkyWhiteGloves # They don't get any other color options because that would be a COMPLETE stylistic faux pas. Gotta Mickey Mousemaxx.
 
 - type: loadoutGroup
   id: FunkyHDShoes
-  name: funky-loadout-group-hd-shoes
+  name: funky-loadout-group-shoes
   loadouts:
   - FunkyHDLaceupBoots # putting this first so it's the default
   - FunkyHDHighHeelBoots
+
+- type: loadoutGroup
+  id: FunkyHospitalityDirectorJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - FunkyCommandWhistle

@@ -22,13 +22,13 @@
   id: FunkyLieutenantGear
   equipment:
     id: LieutenantWallet
-    eyes: ClothingEyesGlassesSunglasses
     ears: ClothingHeadsetSecurity
     pocket2: WeaponPistolMk58
   storage:
     back:
     - Flash
     - MagazinePistol
+    - FunkyBreachingCharge
 
 - type: chameleonOutfit
   id: FunkyLieutenantChameleonOutfit

@@ -20,16 +20,7 @@
   equipment:
     neck: ClothingNeckCloakHos
 
-# TODO: Get rid of this
 - type: loadout
-  id: FunkyCommandantMantle
-  equipment:
-    neck: ClothingNeckMantleHOS
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: MasterHoS
-
-- type: startingGear
   id: FunkyCommandantMantle
   equipment:
     neck: ClothingNeckMantleHOS
