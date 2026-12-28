@@ -14,7 +14,7 @@
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: FunkyClothingNeckBadgeDQM
+        - id: FunkyClothingNeckSashDQM
         - id: FunkyKeyDQM
         - id: FunkyDQMPDA
         - id: Whistle
@@ -35,7 +35,7 @@
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: FunkyClothingNeckBadgeDCE
+        - id: FunkyClothingNeckSashDCE
         - id: FunkyKeyDCE
         - id: FunkyDCEPDA
         - id: Whistle
@@ -56,7 +56,7 @@
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: FunkyClothingNeckBadgeDCMO
+        - id: FunkyClothingNeckSashDCMO
         - id: FunkyKeyDCMO
         - id: FunkyDCMOPDA
         - id: Whistle
@@ -77,7 +77,7 @@
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: FunkyClothingNeckBadgeDRD
+        - id: FunkyClothingNeckSashDRD
         - id: FunkyKeyDRD
         - id: FunkyDRDPDA
         - id: Whistle
@@ -98,7 +98,7 @@
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: FunkyClothingNeckBadgeDHD
+        - id: FunkyClothingNeckSashDHD
         - id: FunkyKeyDHD
         - id: FunkyDHDPDA
         - id: Whistle
