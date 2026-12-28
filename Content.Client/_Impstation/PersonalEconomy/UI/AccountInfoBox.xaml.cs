@@ -79,6 +79,8 @@ public sealed partial class AccountInfoBox : BoxContainer
 
     private void UpdatePayday()
     {
+        UpdateTimesheet(); // funky
+
         if (Account.Comp.Status == PaymentStatus.Suspended)
         {
             NextPaydayLabel.Text = Loc.GetString("nanobank-next-payday-suspended");
@@ -94,6 +96,10 @@ public sealed partial class AccountInfoBox : BoxContainer
         var remaining = _payroll.NextPayout - _timing.CurTime;
         if (remaining < TimeSpan.Zero)
             remaining = TimeSpan.Zero;
+
+        // funky, hourly people see what they've earned instead
+        if (TryShowWages(remaining))
+            return;
 
         NextPaydayLabel.Text = Loc.GetString("nanobank-next-payday",
             ("amount", $"{Account.Comp.Salary:n0}"),

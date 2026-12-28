@@ -41,3 +41,14 @@
   contentFileName: cmd-04.txt
   access:
     - Corporate # This is specifically for the CL
+
+# Replacement timecard
+- type: document
+  id: FunkyDocTimecard
+  name: funky-doc-timecard-name
+  description: funky-doc-timecard-desc
+  category: DocCatAdministrative
+  paperPrototype: FunkyTimecard
+  contentFileName: blank_timecard.txt
+  access:
+    - ExecutiveOfficer

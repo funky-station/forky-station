@@ -1,0 +1,57 @@
+- type: constructionGraph
+  id: FunkyPunchClockGraph
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: clock
+      steps:
+      - material: Plastic
+        amount: 3
+        doAfter: 2
+      - material: Cable
+        amount: 2
+        doAfter: 1
+
+  - node: clock
+    entity: FunkyPunchClock
+    edges:
+    - to: start
+      completed:
+      - !type:GivePrototype
+        prototype: SheetPlastic1
+        amount: 3
+      - !type:GivePrototype
+        prototype: CableApcStack1
+        amount: 2
+      - !type:EmptyAllContainers # cards fall out
+      - !type:DeleteEntity {}
+      steps:
+      - tool: Screwing
+        doAfter: 4
+
+- type: constructionGraph
+  id: FunkyPunchCardRackGraph
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: rack
+      steps:
+      - material: Steel
+        amount: 2
+        doAfter: 2
+
+  - node: rack
+    entity: FunkyPunchCardRack
+    edges:
+    - to: start
+      completed:
+      - !type:GivePrototype
+        prototype: SheetSteel1
+        amount: 2
+      - !type:EmptyAllContainers
+      - !type:DeleteEntity {}
+      steps:
+      - tool: Screwing
+        doAfter: 4

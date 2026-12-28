@@ -2,3 +2,20 @@
   id: BaseStation
   components:
   - type: StationPayroll
+  - type: StationTimecards
+    exempt: # salaried
+    - Command
+    - Security
+    - FunkyInternalAffairs
+    overseers: # can punch out anyone
+    - Captain
+    - ExecutiveOfficer
+    - InternalAffairs
+    heads: # can punch out their own department
+      Cargo: Quartermaster
+      Engineering: ChiefEngineer
+      Medical: ChiefMedicalOfficer
+      Science: ResearchDirector
+      Service: HospitalityDirector
+    payReasons:
+      Security: funky-timecard-aegis-pay-reason

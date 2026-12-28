@@ -1,0 +1,27 @@
+- type: construction
+  id: FunkyPunchClock
+  name: funky-construction-recipe-punch-clock-name
+  description: funky-construction-recipe-punch-clock-desc
+  graph: FunkyPunchClockGraph
+  startNode: start
+  targetNode: clock
+  category: construction-category-utilities
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: true
+  conditions:
+  - !type:WallmountCondition
+
+- type: construction
+  id: FunkyPunchCardRack
+  name: funky-construction-recipe-punch-card-rack-name
+  description: funky-construction-recipe-punch-card-rack-desc
+  graph: FunkyPunchCardRackGraph
+  startNode: start
+  targetNode: rack
+  category: construction-category-utilities
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: true
+  conditions:
+  - !type:WallmountCondition
