@@ -382,7 +382,7 @@
   parent: [ReagentPacket, ItemHeftyBase]
   id: ReagentContainerSilicaPacket
   name: silica packet
-  description: A neat treat that pleads "DO NOT EAT."
+  description: It says "DO NOT EAT" all over it.
   components:
   - type: Sprite
     sprite: _Funkystation/Objects/Misc/Maintschem/silica_packet.rsi
@@ -691,7 +691,7 @@
   parent: [BaseItem, DrinkBaseMaterialGlass]
   id: SpecimenJar
   name: old specimen jar
-  description: A large glass jar full of... Something. The lid fused to it.
+  description: A large glass jar full of... Something. The lid has fused to it.
   components:
   - type: Sprite
     sprite: _Funkystation/Objects/Misc/Maintschem/specimen_jar.rsi
