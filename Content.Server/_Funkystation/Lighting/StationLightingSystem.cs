@@ -50,8 +50,9 @@ public sealed partial class StationLightingSystem : EntitySystem
     private const float ChunkSize = 10f;
     private static readonly TimeSpan FlickTime = TimeSpan.FromSeconds(0.35);
     private static readonly SoundSpecifier SwitchSound = new SoundPathSpecifier("/Audio/Machines/machine_switch.ogg");
-    private static readonly SoundSpecifier ClunkSound = new SoundCollectionSpecifier("FunkyLightClunk",
-        AudioParams.Default.WithVolume(3f).WithVariation(0.08f).WithMaxDistance(12f));
+    private static readonly AudioParams WaveParams = AudioParams.Default.WithVolume(3f).WithVariation(0.08f).WithMaxDistance(12f);
+    private static readonly SoundSpecifier ClunkSound = new SoundCollectionSpecifier("FunkyLightClunk", WaveParams);
+    private static readonly SoundSpecifier CutSound = new SoundCollectionSpecifier("FunkyLightCut", WaveParams);
 
     public override void Initialize()
     {
@@ -76,7 +77,7 @@ public sealed partial class StationLightingSystem : EntitySystem
 
                 if (!group.Flicked)
                 {
-                    Flick(uid, group);
+                    Flick((uid, comp), group);
                     continue;
                 }
 
@@ -110,7 +111,7 @@ public sealed partial class StationLightingSystem : EntitySystem
         }
 
         // let the last one finish
-        if (TryComp<StationLightingComponent>(station, out var lighting) && lighting.Wave.Count > 0)
+        if (IsSwitching(station))
         {
             _popup.PopupEntity(Loc.GetString("funky-lighting-busy"), ent, args.Actor);
             return;
@@ -119,6 +120,11 @@ public sealed partial class StationLightingSystem : EntitySystem
         _audio.PlayPvs(SwitchSound, ent);
         SetMode(station, args.Mode, ent);
         _adminLog.Add(LogType.Action, LogImpact.Medium, $"{ToPrettyString(args.Actor):player} set the station lighting to {args.Mode}");
+    }
+
+    public bool IsSwitching(EntityUid station)
+    {
+        return TryComp<StationLightingComponent>(station, out var lighting) && lighting.Wave.Count > 0;
     }
 
     private void OnConsoleInit(Entity<LightingConsoleComponent> ent, ref MapInitEvent args)
@@ -244,22 +250,27 @@ public sealed partial class StationLightingSystem : EntitySystem
         return (center - start.Position).Length();
     }
 
-    private void Flick(EntityUid station, LightingGroup group)
+    private void Flick(Entity<StationLightingComponent> station, LightingGroup group)
     {
         group.Flicked = true;
         group.Time = _timing.CurTime + FlickTime;
 
-        if (group.Speaker is { } speaker && !TerminatingOrDeleted(speaker))
-            _audio.PlayPvs(ClunkSound, speaker);
+        // dark and staying dark
+        var dark = IsDark(station);
+        var clunk = !dark;
 
         foreach (var uid in group.Entities)
         {
             if (!TryComp<PoweredLightComponent>(uid, out var light) || !light.CurrentLit)
                 continue;
 
+            clunk = true;
             _blackout.SetSource(uid, station, FlickSource, true);
             _light.SetState(uid, light.On, light);
         }
+
+        if (clunk && group.Speaker is { } speaker && !TerminatingOrDeleted(speaker))
+            _audio.PlayPvs(dark ? CutSound : ClunkSound, speaker);
     }
 
     private void Apply(Entity<StationLightingComponent> station, EntityUid uid)
@@ -278,7 +289,7 @@ public sealed partial class StationLightingSystem : EntitySystem
 
     private void ApplyLight(Entity<StationLightingComponent> station, Entity<PoweredLightComponent> light)
     {
-        var off = IsEmergencyOnly(station);
+        var off = IsDark(station);
         _blackout.SetSource(light, station, ModeSource, off);
         _blackout.SetSource(light, station, FlickSource, false);
 
@@ -297,6 +308,11 @@ public sealed partial class StationLightingSystem : EntitySystem
         }
 
         _light.SetState(light, light.Comp.On, light.Comp);
+    }
+
+    private bool IsDark(Entity<StationLightingComponent> station)
+    {
+        return station.Comp.Blackouts.Count > 0 || IsEmergencyOnly(station);
     }
 
     // low power beats whatever the mode is

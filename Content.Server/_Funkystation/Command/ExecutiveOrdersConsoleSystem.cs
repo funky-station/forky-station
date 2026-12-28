@@ -31,6 +31,7 @@ public sealed partial class ExecutiveOrdersConsoleSystem : EntitySystem
     [Dependency] private StationBlackoutSystem _blackout = null!;
     [Dependency] private IConfigurationManager _cfg = null!;
     [Dependency] private SharedHandsSystem _hands = null!;
+    [Dependency] private StationLightingSystem _lighting = null!;
     [Dependency] private SharedPopupSystem _popup = null!;
     [Dependency] private PowerReceiverSystem _power = null!;
     [Dependency] private RoundEndSystem _roundEnd = null!;
@@ -177,7 +178,7 @@ public sealed partial class ExecutiveOrdersConsoleSystem : EntitySystem
         _alert.SetLevel(station, PacificationLevel, force: true, locked: true);
 
         _darkened.Add(station);
-        _blackout.Blackout(station, LightsSource);
+        _blackout.Blackout(station, LightsSource, ent);
         _adminLog.Add(LogType.Action, LogImpact.Extreme, $"{ToPrettyString(args.Actor):player} declared pacification");
         UpdateConsole(ent);
     }
@@ -188,14 +189,20 @@ public sealed partial class ExecutiveOrdersConsoleSystem : EntitySystem
         if (!TryUse(ent, args.Actor, out var station) || _timing.CurTime < _nextLightToggle)
             return;
 
+        if (_lighting.IsSwitching(station))
+        {
+            _popup.PopupEntity(Loc.GetString("funky-lighting-busy"), ent, args.Actor);
+            return;
+        }
+
         _nextLightToggle = _timing.CurTime + TimeSpan.FromSeconds(3);
 
         if (_darkened.Remove(station))
-            _blackout.Restore(station, LightsSource);
+            _blackout.Restore(station, LightsSource, ent);
         else
         {
             _darkened.Add(station);
-            _blackout.Blackout(station, LightsSource);
+            _blackout.Blackout(station, LightsSource, ent);
         }
 
         _adminLog.Add(LogType.Action, LogImpact.High, $"{ToPrettyString(args.Actor):player} toggled the station blackout");

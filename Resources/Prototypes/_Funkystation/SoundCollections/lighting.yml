@@ -4,6 +4,11 @@
   - /Audio/_Funkystation/Machines/lighting-on.ogg
 
 - type: soundCollection
+  id: FunkyLightCut
+  files:
+  - /Audio/_Funkystation/Machines/lighting-cut.ogg
+
+- type: soundCollection
   id: FunkyLightFlicker
   files:
   - /Audio/_Funkystation/Machines/lighting-flickering.ogg
