@@ -1,0 +1,9 @@
+- type: soundCollection
+  id: FunkyRadioKey
+  files:
+  - /Audio/_Funkystation/Radio/radio_on.ogg
+
+- type: soundCollection
+  id: FunkyRadioUnkey
+  files:
+  - /Audio/_Funkystation/Radio/radio_off.ogg

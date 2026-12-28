@@ -1,0 +1,15 @@
+- type: entity
+  id: BaseFirelock
+  components:
+  - type: Knockable
+    knockSound:
+      collection: FunkyDoorKnock
+      params:
+        volume: -2
+        variation: 0.05
+    poundSound:
+      collection: FunkyDoorPound
+      params:
+        volume: 1
+        variation: 0.05
+        maxDistance: 20
