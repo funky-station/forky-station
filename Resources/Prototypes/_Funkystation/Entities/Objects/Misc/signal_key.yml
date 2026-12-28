@@ -28,8 +28,14 @@
   - type: EmitSoundOnUse
     sound:
       collection: KeyJingle
+    handle: false
   - type: Whistle
     distance: 3
+    handle: false
+  - type: TriggerOnUse
+  - type: PopupOnTrigger
+    text: key-jingle-self
+    otherText: key-jingle-others
   - type: SignalKey
 
 - type: entity
