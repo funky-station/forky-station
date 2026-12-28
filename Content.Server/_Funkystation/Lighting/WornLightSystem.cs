@@ -1,5 +1,6 @@
 using Content.Server.Light.EntitySystems;
 using Content.Shared._Funkystation.Lighting;
+using Content.Shared.Light.Components;
 
 namespace Content.Server._Funkystation.Lighting;
 
@@ -18,7 +19,7 @@ public sealed partial class WornLightSystem : EntitySystem
 
     private void OnMapInit(Entity<WornLightComponent> ent, ref MapInitEvent args)
     {
-        if (_light.GetBulb(ent) is not { } bulb)
+        if (!TryComp<PoweredLightComponent>(ent, out var light) || _light.GetBulb(ent, light) is not { } bulb)
             return;
 
         var worn = EnsureComp<WornBulbComponent>(bulb);
