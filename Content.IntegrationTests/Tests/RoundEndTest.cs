@@ -1,6 +1,7 @@
 using Content.IntegrationTests.Fixtures;
 using Content.Server.GameTicking;
 using Content.Server.RoundEnd;
+using Content.Shared._Funkystation.CCVar; // funky
 using Content.Shared.CCVar;
 using Robust.Shared.Configuration;
 using Robust.Shared.GameObjects;
@@ -54,6 +55,7 @@ namespace Content.IntegrationTests.Tests
                 config.SetCVar(CCVars.EmergencyShuttleMinTransitTime, 1f);
                 config.SetCVar(CCVars.EmergencyShuttleDockTime, 1f);
                 config.SetCVar(CCVars.RoundRestartTime, 1f);
+                config.SetCVar(ScuttleCVars.Enabled, false); // funky
 
                 roundEndSystem.DefaultCooldownDuration = TimeSpan.FromMilliseconds(100);
                 roundEndSystem.DefaultCountdownDuration = TimeSpan.FromMilliseconds(300);
@@ -150,6 +152,7 @@ namespace Content.IntegrationTests.Tests
                 config.SetCVar(CCVars.EmergencyShuttleMinTransitTime, CCVars.EmergencyShuttleMinTransitTime.DefaultValue);
                 config.SetCVar(CCVars.EmergencyShuttleDockTime, CCVars.EmergencyShuttleDockTime.DefaultValue);
                 config.SetCVar(CCVars.RoundRestartTime, CCVars.RoundRestartTime.DefaultValue);
+                config.SetCVar(ScuttleCVars.Enabled, ScuttleCVars.Enabled.DefaultValue); // funky
 
                 roundEndSystem.DefaultCooldownDuration = TimeSpan.FromSeconds(30);
                 roundEndSystem.DefaultCountdownDuration = TimeSpan.FromMinutes(4);

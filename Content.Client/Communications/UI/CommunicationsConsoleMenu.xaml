@@ -15,9 +15,9 @@
             <widgets:AlertLevelControls Name="AlertLevelControls" Margin="0 12 0 12" />
         </PanelContainer>
 
-        <controls:HSpacer Spacing="12" />
+        <controls:HSpacer Name="ShuttleSpacer" Spacing="12" /> <!-- funky, named to hide it -->
 
-        <PanelContainer StyleClasses="BackgroundPanelDark">
+        <PanelContainer Name="ShuttlePanel" StyleClasses="BackgroundPanelDark"> <!-- funky, named to hide it -->
             <widgets:ShuttleControls Name="ShuttleControls" Margin="0 12 0 12"/>
         </PanelContainer>
     </BoxContainer>

@@ -14,7 +14,7 @@ public sealed partial class CMChatSystem : EntitySystem // Persistence: SharedCM
 
     private int _repeatHistory;
 
-    public bool TryRepetition(ChatBox chat, OutputPanel contents, FormattedMessage message, NetEntity sender, string unwrapped, ChatChannel channel, bool repeatCheckSender)
+    public bool TryRepetition(ChatBox chat, OutputPanel contents, FormattedMessage message, NetEntity sender, int? senderKey, string unwrapped, ChatChannel channel, bool repeatCheckSender)
     {
         if (ChatChannel.AdminRelated.HasFlag(channel)) // Persistence: don't stack anything that's admin-chat related
             return false;
@@ -28,8 +28,8 @@ public sealed partial class CMChatSystem : EntitySystem // Persistence: SharedCM
                 continue;
             }
 
-            if (repeatCheckSender &&
-                !old.SenderEntity.Equals(sender))
+            // to prevent OOC messages with different authors from stacking, we needed to pass the SenderKey all the way down here
+            if (repeatCheckSender && (old.SenderEntity.IsValid() ? !old.SenderEntity.Equals(sender) : !old.SenderKey.Equals(senderKey)))
             {
                 continue;
             }
@@ -44,7 +44,7 @@ public sealed partial class CMChatSystem : EntitySystem // Persistence: SharedCM
 
         if (!repeated)
         {
-            chat.RepeatQueue.Enqueue(new RepeatedMessage(contents.EntryCount, message, sender, unwrapped, channel));
+            chat.RepeatQueue.Enqueue(new RepeatedMessage(contents.EntryCount, message, sender, senderKey, unwrapped, channel));
             if (_repeatHistory > 0)
             {
                 while (chat.RepeatQueue.Count > _repeatHistory)

@@ -1,0 +1,18 @@
+- type: reagent
+  id: FunkyNutrientPaste
+  name: funky-reagent-name-nutrient-paste
+  group: Foods
+  desc: funky-reagent-desc-nutrient-paste
+  physicalDesc: reagent-physical-desc-opaque
+  flavor: terrible
+  color: "#b8ab86"
+  metabolisms:
+    Digestion:
+      metabolismRate: 1
+      effects:
+      - !type:Satiate
+        satiationType: Hunger
+        factor: 4
+      - !type:Satiate
+        satiationType: Thirst
+        factor: 10

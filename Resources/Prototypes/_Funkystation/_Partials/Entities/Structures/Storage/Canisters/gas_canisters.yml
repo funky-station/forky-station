@@ -1,0 +1,24 @@
+- type: entity
+  id: GasCanister
+  components:
+  - type: AccessReader
+    access: !Clear [["Engineering"], ["Research"]] # Already had Engineering access, just removing Atmospherics access since it's fully deprecated anyway
+
+# Liquid gas canisters have their AccessReaders redefined on the base protos to only use Atmospherics access
+- type: entity
+  id: LiquidOxygenCanister
+  components:
+  - type: AccessReader
+    access: !Clear [["Engineering"]]
+
+- type: entity
+  id: LiquidNitrogenCanister
+  components:
+  - type: AccessReader
+    access: !Clear [["Engineering"]]
+
+- type: entity
+  id: LiquidCarbonDioxideCanister
+  components:
+  - type: AccessReader
+    access: !Clear [["Engineering"]]

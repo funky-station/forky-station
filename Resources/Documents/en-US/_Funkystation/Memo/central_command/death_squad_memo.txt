@@ -1,0 +1,12 @@
+# Death Squad Memo
+[color=#1b67a5]╔══════════════════════════════════════
+║ [color=#000000]▀▄[/color][color=#0000]░░[/color][color=#000000]▄▀[/color]   [head=2]NANOTRASEN[/head]
+║ [color=#0000]░░[/color][color=#000000]██[/color][color=#0000]░░[/color]   [color=#3c9751][head=3]NCC Standard Memo Template[/head][/color]
+║ [color=#000000]▄▀[/color][color=#0000]░░[/color][color=#000000]▀▄[/color]   [head=3]From:[/head] [signature], Death Squad.
+╟──────────────────────────────────────
+║ [italic]"Please line up against the wall in an orderly fashion."[/italic]
+╚══════════════════════════════════════[/color]
+
+    [form]
+
+    [form]

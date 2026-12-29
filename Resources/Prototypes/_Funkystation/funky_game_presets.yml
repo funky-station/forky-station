@@ -10,6 +10,6 @@
   description: forkygreener-description
   rules:
   - BasicRoundstartVariation
-  - MeteorSwarmScheduler
+  - ForkyGreenerMeteorScheduler
   - SpaceTrafficControlEventScheduler
   - ForkyGreenerEventScheduler

@@ -195,6 +195,14 @@ namespace Content.Server.RoundEnd
             else
                 _adminLogger.Add(LogType.ShuttleCalled, LogImpact.High, $"Shuttle called{what}");
 
+            // funky start, scuttle instead of shuttle
+            if (_cfg.GetCVar(ScuttleCVars.Enabled))
+            {
+                StartScuttle();
+                return;
+            }
+            // funky end
+
             // I originally had these set up here but somehow time gets passed as 0 to Loc so IDEK.
             int time;
             string units;
@@ -272,6 +280,14 @@ namespace Content.Server.RoundEnd
                 _adminLogger.Add(LogType.ShuttleRecalled, LogImpact.High, $"Shuttle recalled by {ToPrettyString(requester.Value):player}{what}");
             else
                 _adminLogger.Add(LogType.ShuttleRecalled, LogImpact.High, $"Shuttle recalled{what}");
+
+            // funky start, undo the scuttle instead
+            if (_scuttle.Active)
+            {
+                StopScuttle();
+                return;
+            }
+            // funky end
 
             // funky - moved this further up so it can be passed into dispatchglobalannouncement
             _announcer.TryGetAnnouncerSound(ShuttleRecalledAnnouncementId, out var sound);
@@ -408,7 +424,12 @@ namespace Content.Server.RoundEnd
             {
                 if (!_shuttle.EmergencyShuttleArrived && ExpectedCountdownEnd is null)
                 {
-                    RequestRoundEnd(checkCooldown: false, text: "round-end-system-shuttle-auto-called-announcement");
+                    // funky start, shift ends without a chuddy evac shuttle
+                    if (_cfg.GetCVar(ScuttleCVars.Enabled))
+                        StartShiftEnd();
+                    else
+                    // funky end
+                        RequestRoundEnd(checkCooldown: false, text: "round-end-system-shuttle-auto-called-announcement");
                     _autoCalledBefore = true;
                 }
 

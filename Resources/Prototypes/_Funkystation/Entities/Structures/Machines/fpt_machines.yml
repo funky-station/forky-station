@@ -1,0 +1,120 @@
+- type: entity
+  parent: [ BaseMachinePowered, ConstructibleMachine, BaseConstructibleMachineDestructible ]
+  id: FunkyFPTServer
+  name: FPT server
+  description: A server rack running the station's FPT systems. Destroying this will surely clear everyone's debts!
+  components:
+  - type: FptServer
+  - type: Sprite
+    sprite: Structures/Machines/telecomms.rsi
+    snapCardinals: true
+    layers:
+    - state: telecom-nopower
+    - state: telecom-stripe
+    - state: telecom-on
+      shader: unshaded
+      visible: false
+      map: ["telecom-on"]
+    - state: variant-default
+      map: ["variant-default"]
+    - state: telecom-open
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+  - type: PointLight
+    enabled: false
+    castShadows: false
+    radius: 1.5
+    energy: 3.0
+    color: "#39b8ee"
+  - type: LitOnPowered
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        telecom-on:
+          True: { visible: true }
+          False: { visible: false }
+        variant-default:
+          True: { shader: unshaded }
+          False: { shader: shaded }
+  - type: Appearance
+  - type: AmbientOnPowered
+  - type: AmbientSound
+    volume: -9
+    range: 5
+    enabled: false
+    sound:
+      path: /Audio/Ambience/Objects/server_fans.ogg
+  - type: ApcPowerReceiver
+    powerLoad: 100
+  - type: WiresVisuals
+  - type: WiresPanel
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.4,-0.4,0.4,0.4"
+        density: 190
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:ChangeConstructionNodeBehavior
+        node: machineFrame
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Machine
+    board: FunkyFPTServerCircuitboard
+  - type: Transform
+    anchored: true
+  - type: Pullable
+  - type: ContainerContainer
+    containers:
+      machine_board: !type:Container
+      machine_parts: !type:Container
+      hidden_slot: !type:ContainerSlot
+
+- type: entity
+  parent: BaseComputerAiAccess
+  id: FunkyFPTComputer
+  name: financial penalty computer
+  description: Hey, this computer and the wanted list computer seem to display the same things. What's up with that?
+  components:
+  - type: Sprite
+    layers:
+    - map: ["computerLayerBody"]
+      state: computer
+    - map: ["computerLayerKeyboard"]
+      state: generic_keyboard
+    - map: ["computerLayerScreen"]
+      state: account
+      sprite: _Impstation/Structures/Machines/computers.rsi
+    - map: ["computerLayerKeys"]
+      state: generic_keys
+    - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
+      state: generic_panel_open
+  - type: ActivatableUI
+    key: enum.FptComputerUiKey.Key
+    singleUser: true
+  - type: ActivatableUIRequiresAccess
+  - type: AccessReader
+    access: [[ "ExecutiveOfficer" ], [ "Magistrate" ]]
+  - type: UserInterface
+    interfaces:
+      enum.FptComputerUiKey.Key:
+        type: FptComputerBoundUserInterface
+      enum.WiresUiKey.Key:
+        type: WiresBoundUserInterface
+  - type: Computer
+    board: FunkyFPTComputerCircuitboard
+  - type: FptComputer
