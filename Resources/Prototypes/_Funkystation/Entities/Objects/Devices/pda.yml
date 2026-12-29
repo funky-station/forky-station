@@ -148,6 +148,7 @@
   - type: Pda
     id: DispatcherIDCard
 
+
 # Deputy PDAs
 
 # Descending from the senior PDAs because they're the fanciest ones
@@ -224,6 +225,11 @@
   suffix: dHD
   description: Smells like candles and good cooking. # Service Worker PDA description kinda sucks
   components:
+  - type: Appearance # Basic service worked PDA looks boring, but I don't want to replace it's sprite.
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-seniorservice
   - type: Pda
     id: null
     penSlot:
