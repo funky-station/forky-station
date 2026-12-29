@@ -25,3 +25,12 @@
   components:
   - type: Sprite
     sprite: _Funkystation/Objects/Devices/pda.rsi
+
+- type: entity
+  id: AdminPDA
+  components:
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-admin
