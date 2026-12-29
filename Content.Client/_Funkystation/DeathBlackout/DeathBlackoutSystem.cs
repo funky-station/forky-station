@@ -44,6 +44,7 @@ public sealed partial class DeathBlackoutSystem : EntitySystem
     {
         base.Shutdown();
 
+        StopMemorial();
         RestoreAudio();
 
         _panel?.Orphan();
@@ -77,6 +78,7 @@ public sealed partial class DeathBlackoutSystem : EntitySystem
         }
 
         _wasBlackout = blackout;
+        UpdateMemorial(blackout);
 
         UpdatePanel();
         UpdateAudio();
@@ -158,6 +160,9 @@ public sealed partial class DeathBlackoutSystem : EntitySystem
         }
 
         _panel.Modulate = Color.White.WithAlpha(_level);
+
+        if (_memorial is { Parent: null })
+            _panel.AddChild(_memorial);
     }
 
     // scales master gain down with the level
@@ -169,8 +174,9 @@ public sealed partial class DeathBlackoutSystem : EntitySystem
             return;
         }
 
-        // squared
-        var gain = _cfg.GetCVar(CVars.AudioMasterVolume) * (1f - _level) * (1f - _level);
+        // squared. the memorial needs its music though
+        var fade = _memorial == null ? (1f - _level) * (1f - _level) : GetMemorialGain();
+        var gain = _cfg.GetCVar(CVars.AudioMasterVolume) * fade;
 
         _muffled = true;
 

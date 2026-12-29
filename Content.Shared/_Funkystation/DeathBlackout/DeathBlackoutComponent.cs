@@ -13,4 +13,10 @@ public sealed partial class DeathBlackoutComponent : Component
     /// </summary>
     [AutoNetworkedField]
     public TimeSpan EndTime;
+
+    /// <summary>
+    /// you got the funny one
+    /// </summary>
+    [AutoNetworkedField]
+    public bool Memorial;
 }
