@@ -4,7 +4,9 @@ using Content.Server._Funkystation.Lockers;
 using Content.Server._Impstation.PersonalEconomy;
 using Content.Server.Bed.Cryostorage;
 using Content.Server.Power.EntitySystems;
+using Content.Server.Traits;
 using Content.Shared._Funkystation.CCVar;
+using Content.Shared._Funkystation.Handwriting;
 using Content.Shared._Funkystation.StationTime.Components;
 using Content.Shared._Funkystation.StationTime.EntitySystems;
 using Content.Shared._Funkystation.Timecards;
@@ -52,7 +54,7 @@ public sealed partial class TimecardSystem : EntitySystem
         InitializeConsole();
 
         // after banking so there's an account to put on the card
-        SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnSpawned, after: [typeof(ServerBankingSystem)]);
+        SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnSpawned, after: [typeof(ServerBankingSystem), typeof(TraitSystem)]);
         SubscribeLocalEvent<TimesheetOwnerComponent, EntParentChangedMessage>(OnOwnerMoved);
     }
 
@@ -67,7 +69,7 @@ public sealed partial class TimecardSystem : EntitySystem
 
         EnsureComp<TimesheetOwnerComponent>(args.Mob).Account = account.Value;
 
-        if (args.JobId is not { } job || config.Exempt.Any(d => ProtoMan.Resolve(d, out var dept) && dept.Roles.Contains(job)))
+        if (args.JobId is not { } job || config.ExemptJobs.Contains(job) || config.Exempt.Any(d => ProtoMan.Resolve(d, out var dept) && dept.Roles.Contains(job)))
             return;
 
         if (account.Value.Comp.Salary <= 0)
@@ -76,7 +78,7 @@ public sealed partial class TimecardSystem : EntitySystem
         EnsureComp<TimesheetComponent>(account.Value);
 
         var card = SpawnAttachedTo(config.Card, Transform(args.Mob).Coordinates);
-        Print((card, EnsureComp<TimecardComponent>(card)), account.Value);
+        Print((card, EnsureComp<TimecardComponent>(card)), account.Value, args.Mob);
 
         if (Pockets.Any(pocket => _inventory.TryEquip(args.Mob, card, pocket, silent: true, force: true)))
             return;
@@ -93,17 +95,22 @@ public sealed partial class TimecardSystem : EntitySystem
             ClockOut((ent.Comp.Account, sheet));
     }
 
-    private void Print(Entity<TimecardComponent> card, Entity<BankAccountComponent> account)
+    // filled in by whoever's getting it
+    private void Print(Entity<TimecardComponent> card, Entity<BankAccountComponent> account, EntityUid writer)
     {
         var department = ProtoMan.TryIndex<DepartmentPrototype>(account.Comp.Department, out var dept)
             ? Loc.GetString(dept.Name)
             : Loc.GetString("funky-timecard-no-department");
 
-        _paper.SetContent(card, Loc.GetString("funky-timecard-content",
-            ("name", FormattedMessage.EscapeText(account.Comp.Name)),
-            ("number", $"{account.Comp.AccountNumber.Number:000000}"),
-            ("department", department)));
+        _paper.SetContent(card,
+            Loc.GetString("funky-timecard-content",
+            ("name", Handwrite(FormattedMessage.EscapeText(account.Comp.Name))),
+            ("number", Handwrite($"{account.Comp.AccountNumber.Number:000000}")),
+            ("department", Handwrite(department))));
         Lock(card, account, account.Comp.Name);
+        return;
+
+        string Handwrite(string text) => HandwritingFontHelper.WrapIfHandwritten(EntityManager, writer, text);
     }
 
     // goes by whatever account number is written on it

@@ -95,14 +95,19 @@ public sealed partial class TimecardSystem
             return;
         }
 
-        if (id.Comp.FullName is not { Length: > 0 } name || !CanSignOut(ent, args.Used, account))
+        if (!CanSignOut(ent, args.Used, account))
         {
             _audio.PlayPvs(ent.Comp.DenySound, ent);
             _popup.PopupEntity(Loc.GetString("funky-punch-clock-denied"), ent, args.User);
             return;
         }
 
-        var boss = LockerNames.Shorten(name);
+        // if card doesn't have a name on it, go by the job
+        var name = id.Comp.FullName is { Length: > 0 } fullName ? fullName : id.Comp.LocalizedJobTitle;
+        if (string.IsNullOrEmpty(name))
+            name = Loc.GetString("funky-timecard-no-name");
+
+        var boss = name == id.Comp.FullName ? LockerNames.Shorten(name) : name;
         Chunk(ent);
         ClockOut(sheet);
         StampOut(card, sheet, boss);

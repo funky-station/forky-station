@@ -12,6 +12,12 @@
       - material: Cable
         amount: 2
         doAfter: 1
+      - tag: TimerSignalElectronics
+        name: construction-graph-tag-signal-timer-electronics
+        icon:
+          sprite: Objects/Misc/module.rsi
+          state: charger_APC
+        doAfter: 1
 
   - node: clock
     entity: FunkyPunchClock
@@ -24,6 +30,9 @@
       - !type:GivePrototype
         prototype: CableApcStack1
         amount: 2
+      - !type:GivePrototype
+        prototype: SignalTimerElectronics
+        amount: 1
       - !type:EmptyAllContainers # cards fall out
       - !type:DeleteEntity {}
       steps:

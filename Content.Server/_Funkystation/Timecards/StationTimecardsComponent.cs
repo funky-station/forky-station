@@ -14,6 +14,10 @@ public sealed partial class StationTimecardsComponent : Component
     [DataField]
     public List<ProtoId<DepartmentPrototype>> Exempt = [];
 
+    // same but one job at a time
+    [DataField]
+    public List<ProtoId<JobPrototype>> ExemptJobs = [];
+
     // can punch out anyone
     [DataField]
     public List<ProtoId<AccessLevelPrototype>> Overseers = [];

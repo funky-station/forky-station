@@ -7,6 +7,9 @@
     - Command
     - Security
     - FunkyInternalAffairs
+    exemptJobs: # salaried until they get their own income
+    - Lawyer
+    - Reporter
     overseers: # can punch out anyone
     - Captain
     - ExecutiveOfficer
