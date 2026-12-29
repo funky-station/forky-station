@@ -6,15 +6,7 @@
         <RichTextLabel Name="StatusLabel"/>
         <!-- Stats -->
         <GridContainer Columns="2">
-            <BoxContainer>
-            <Control Margin="0 0 0 22">
-                <controls:SegmentedBarChart
-                    Name="GasMixChart"
-                    StyleClasses="ClassicSplitBar"
-                    MinHeight="8"
-                    MaxHeight="8"/>
-            </Control>
-            </BoxContainer>
+
             <BoxContainer Name="StatsColumn" Orientation="Vertical">
             <RichTextLabel Name="IntegrityLabel"/>
             <RichTextLabel Name="PowerLabel"/>
@@ -26,6 +18,11 @@
             <RichTextLabel Name="AbsorbedLabel"/>
             <RichTextLabel Name="PredictedDelamLabel"/>
             </BoxContainer>
+            <BoxContainer
+                Name="GasChartContainer"
+                Orientation="Vertical"
+                Margin="20 0 0 0"
+                MinWidth="200"/>
         </GridContainer>
 
         <RichTextLabel Name="DelamLabel"/>
