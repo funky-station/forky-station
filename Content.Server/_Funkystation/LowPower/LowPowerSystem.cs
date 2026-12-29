@@ -1,4 +1,3 @@
-using System.Linq;
 using Content.Server._Funkystation.Lighting;
 using Content.Server._Funkystation.SistrCore;
 using Content.Server.Chat.Systems;
@@ -218,6 +217,7 @@ public sealed partial class LowPowerSystem : EntitySystem
                 continue;
 
             comp.LowPower = _lowPower.ContainsKey(station);
+            comp.NextFlip = _nextFlip.GetValueOrDefault(station);
             Dirty(uid, comp);
         }
     }

@@ -17,10 +17,11 @@ public sealed partial class LightingPanel : PanelContainer
 
     public event Action<ProtoId<LightingModePrototype>>? OnMode;
 
+    private static readonly Color Green = Color.FromHex("#33ff33");
     private static readonly Color Amber = Color.FromHex("#ffaa33");
 
     private EntityUid? _console;
-    private (ProtoId<LightingModePrototype> Mode, bool Locked)? _shown;
+    private (ProtoId<LightingModePrototype> Mode, bool Locked, bool Busy)? _shown;
 
     public LightingPanel()
     {
@@ -45,16 +46,24 @@ public sealed partial class LightingPanel : PanelContainer
     {
         base.FrameUpdate(args);
 
-        if (!_entManager.TryGetComponent<LightingConsoleComponent>(_console, out var comp) || _shown == (comp.Mode, comp.Locked))
+        if (!_entManager.TryGetComponent<LightingConsoleComponent>(_console, out var comp) || _shown == (comp.Mode, comp.Locked, comp.Busy))
             return;
 
-        _shown = (comp.Mode, comp.Locked);
+        _shown = (comp.Mode, comp.Locked, comp.Busy);
         if (!_proto.Resolve(comp.Mode, out var mode))
             return;
 
         var color = comp.Locked ? Amber : mode.KeyColor;
         Led.Modulate = color;
         StatusLabel.FontColorOverride = color;
-        StatusLabel.Text = Loc.GetString(comp.Locked ? "funky-lighting-status-locked" : mode.Name);
+        StatusLabel.Text = Loc.GetString(comp.Locked
+            ? "funky-lighting-status-locked"
+            : comp.Busy
+                ? "funky-lighting-status-busy"
+                : mode.Name);
+
+        var ready = !comp.Locked && !comp.Busy;
+        KeyLed.Modulate = ready ? Green : Amber;
+        KeyLed.ToolTip = Loc.GetString(ready ? "funky-lighting-ready" : "funky-lighting-not-ready");
     }
 }

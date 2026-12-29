@@ -86,6 +86,9 @@ public sealed partial class StationLightingSystem : EntitySystem
                 {
                     Apply((uid, comp), thing);
                 }
+
+                if (comp.Wave.Count == 0)
+                    UpdateConsoles(uid);
             }
         }
     }
@@ -152,25 +155,21 @@ public sealed partial class StationLightingSystem : EntitySystem
         var comp = EnsureComp<StationLightingComponent>(station);
         comp.Wave.Clear();
 
-        var consoles = EntityQueryEnumerator<LightingConsoleComponent>();
-        while (consoles.MoveNext(out var uid, out var console))
-        {
-            if (_station.GetOwningStation(uid) == station)
-                UpdateConsole((uid, console), station);
-        }
-
         var things = GetEverything(station);
 
         if (origin is { } start)
         {
             comp.Wave = GetWave(things, start);
-            return;
+        }
+        else
+        {
+            foreach (var thing in things)
+            {
+                Apply((station, comp), thing);
+            }
         }
 
-        foreach (var thing in things)
-        {
-            Apply((station, comp), thing);
-        }
+        UpdateConsoles(station);
     }
 
     private HashSet<EntityUid> GetEverything(EntityUid station)
@@ -321,10 +320,21 @@ public sealed partial class StationLightingSystem : EntitySystem
         return _lowPower.IsLowPower(station) || ProtoMan.Resolve(station.Comp.Mode, out var mode) && mode.EmergencyOnly;
     }
 
+    private void UpdateConsoles(EntityUid station)
+    {
+        var query = EntityQueryEnumerator<LightingConsoleComponent>();
+        while (query.MoveNext(out var uid, out var console))
+        {
+            if (_station.GetOwningStation(uid) == station)
+                UpdateConsole((uid, console), station);
+        }
+    }
+
     private void UpdateConsole(Entity<LightingConsoleComponent> ent, EntityUid station)
     {
         ent.Comp.Mode = CompOrNull<StationLightingComponent>(station)?.Mode ?? Day;
         ent.Comp.Locked = _lowPower.IsLowPower(station);
+        ent.Comp.Busy = IsSwitching(station);
         Dirty(ent);
     }
 }

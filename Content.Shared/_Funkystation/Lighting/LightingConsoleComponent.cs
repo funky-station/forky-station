@@ -14,6 +14,10 @@ public sealed partial class LightingConsoleComponent : Component
     // no main power no mood lighting
     [ViewVariables, AutoNetworkedField]
     public bool Locked;
+
+    // still going round the station
+    [ViewVariables, AutoNetworkedField]
+    public bool Busy;
 }
 
 [Serializable, NetSerializable]
