@@ -1214,3 +1214,10 @@ ClothingEyesHudMedSec: null
 
 # 2026-12-6 - replaced old maints lockers
 ClosetMaintenanceFilledRandom: ClosetMaintenanceThematic
+
+# 2026-12-23 - migrating atmos access to engineering access
+AirlockAtmosphericsGlassLocked: AirlockEngineeringGlassLocked
+AirlockAtmosphericsLocked: AirlockEngineeringLocked
+AirlockExternalGlassAtmosphericsLocked: AirlockExternalGlassEngineeringLocked
+AirlockMaintAtmoLocked: AirlockMaintEngiLocked
+LockableButtonAtmospherics: LockableButtonEngineering

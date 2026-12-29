@@ -26,6 +26,7 @@ doc-category-medical = Medical
 doc-category-logistics = Logistics
 doc-category-research = R&D
 doc-category-ia = Internal Affairs
+funky-doc-category-memo = Memoranda
 doc-category-misc = Miscellaneous
 doc-category-contraband = Syndicate
 doc-category-unregulated-forms = Unregulated

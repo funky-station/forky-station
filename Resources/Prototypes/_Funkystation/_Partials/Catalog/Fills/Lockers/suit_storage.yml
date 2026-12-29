@@ -1,0 +1,7 @@
+# There are plans to replace the atmos hardsuit with a mech (https://docs.funkystation.org/design-proposals/expected-gameplay/engineering/atmos-consolidation.html)
+# TODO: Delete these changes when that happens and just deprecate the original proto
+- type: entity
+  id: SuitStorageAtmos
+  components:
+  - type: AccessReader
+    access: [[ "Engineering" ]]

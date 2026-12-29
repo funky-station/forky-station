@@ -1,3 +1,24 @@
+# Head
+# TODO: Delete this when science gets re-uniformed
+- type: loadout
+  id: ScientificBeret
+  effects: !Remove
+
 - type: loadout
   id: SkullBandana
   groupBy: "bandanas" # We can reuse this prototype but it has to play nicely with other bandanas
+
+# TODO: Delete everything below this line when science gets re-uniformed
+# Jumpsuit
+- type: loadout
+  id: SeniorResearcherJumpsuit
+  effects: !Remove
+
+- type: loadout
+  id: SeniorResearcherJumpskirt
+  effects: !Remove
+
+#OuterClothing
+- type: loadout
+  id: SeniorResearcherLabCoat
+  effects: !Remove

@@ -7,6 +7,11 @@
 - type: startingGear
   id: DetectiveGear
   equipment:
-    eyes: ClothingEyesGlassesSunglasses
+    eyes: !Remove
     id: DetectiveWallet
     back: ClothingBackpackSatchelLeather
+
+- type: chameleonOutfit
+  id: DetectiveChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

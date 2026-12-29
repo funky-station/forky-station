@@ -1,0 +1,11 @@
+- type: entity
+  parent: CryogenicSleepUnit
+  id: FunkyCryogenicSleepUnitAegis
+  name: AEGIS cryogenic sleep unit
+  description: Property of AEGIS Security Consolidated.
+  suffix: Spawner, Security
+  components:
+  - type: ReservedFor
+    department: Security
+  - type: PointLight
+    color: Red

@@ -1,0 +1,120 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                      Title="{Loc 'funky-fpt-ui-printer-title'}"
+                      MinSize="380 440"
+                      SetSize="380 440">
+    <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True">
+        <controls:StripeBack Margin="12 12 12 4">
+            <PanelContainer Margin="2">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0a120a" BorderColor="#1a331a" BorderThickness="2" />
+                </PanelContainer.PanelOverride>
+                <BoxContainer Orientation="Vertical" Margin="8 6">
+                    <Label Name="SerialLabel" StyleClasses="LabelSubText" FontColorOverride="#1a551a" HorizontalAlignment="Center" />
+                    <Label Name="ScreenLabel" StyleClasses="LabelBig" HorizontalAlignment="Center" />
+                </BoxContainer>
+            </PanelContainer>
+        </controls:StripeBack>
+
+        <BoxContainer Name="HomeView" Orientation="Vertical" VerticalExpand="True" SeparationOverride="6" Margin="12 6">
+            <PanelContainer>
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#111115" BorderColor="#222228" BorderThickness="1" />
+                </PanelContainer.PanelOverride>
+                <BoxContainer Orientation="Horizontal" Margin="12 10">
+                    <TextureRect Name="NewLed" TexturePath="/Textures/Interface/NavMap/beveled_circle.png"
+                                 SetSize="8 8" Stretch="KeepAspectCentered" VerticalAlignment="Center" Margin="0 0 10 0" />
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalAlignment="Center">
+                        <Label Text="{Loc 'funky-fpt-ui-new-header'}" StyleClasses="LabelBig" />
+                        <Label Text="{Loc 'funky-fpt-ui-new-desc'}" StyleClasses="LabelSubText" FontColorOverride="#777777" />
+                    </BoxContainer>
+                    <Control Name="NewSlot" VerticalAlignment="Center" />
+                </BoxContainer>
+            </PanelContainer>
+            <PanelContainer>
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#111115" BorderColor="#222228" BorderThickness="1" />
+                </PanelContainer.PanelOverride>
+                <BoxContainer Orientation="Horizontal" Margin="12 10">
+                    <TextureRect Name="EarningsLed" TexturePath="/Textures/Interface/NavMap/beveled_circle.png"
+                                 SetSize="8 8" Stretch="KeepAspectCentered" VerticalAlignment="Center" Margin="0 0 10 0" />
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalAlignment="Center">
+                        <Label Text="{Loc 'funky-fpt-ui-earnings-header'}" StyleClasses="LabelBig" />
+                        <Label Text="{Loc 'funky-fpt-ui-earnings-desc'}" StyleClasses="LabelSubText" FontColorOverride="#777777" />
+                    </BoxContainer>
+                    <Control Name="EarningsSlot" VerticalAlignment="Center" />
+                </BoxContainer>
+            </PanelContainer>
+            <PanelContainer>
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#111115" BorderColor="#222228" BorderThickness="1" />
+                </PanelContainer.PanelOverride>
+                <BoxContainer Orientation="Horizontal" Margin="12 10">
+                    <TextureRect Name="StatusLed" TexturePath="/Textures/Interface/NavMap/beveled_circle.png"
+                                 SetSize="8 8" Stretch="KeepAspectCentered" VerticalAlignment="Center" Margin="0 0 10 0" />
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalAlignment="Center">
+                        <Label Text="{Loc 'funky-fpt-ui-status-header'}" StyleClasses="LabelBig" />
+                        <Label Text="{Loc 'funky-fpt-ui-status-desc'}" StyleClasses="LabelSubText" FontColorOverride="#777777" />
+                    </BoxContainer>
+                    <Control Name="StatusSlot" VerticalAlignment="Center" />
+                </BoxContainer>
+            </PanelContainer>
+        </BoxContainer>
+
+        <BoxContainer Name="FormView" Orientation="Vertical" VerticalExpand="True" SeparationOverride="6" Margin="12 6" Visible="False">
+            <PanelContainer VerticalExpand="True">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#111115" BorderColor="#222228" BorderThickness="1" />
+                </PanelContainer.PanelOverride>
+                <BoxContainer Orientation="Vertical" Margin="12 8" SeparationOverride="2">
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="8">
+                        <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+                            <Label Text="{Loc 'funky-fpt-ui-name'}" StyleClasses="LabelSubText" FontColorOverride="#777777" />
+                            <LineEdit Name="NameEdit" />
+                        </BoxContainer>
+                        <BoxContainer Orientation="Vertical" MinWidth="96">
+                            <Label Text="{Loc 'funky-fpt-ui-fine'}" StyleClasses="LabelSubText" FontColorOverride="#777777" />
+                            <LineEdit Name="AmountEdit" />
+                        </BoxContainer>
+                    </BoxContainer>
+                    <Label Text="{Loc 'funky-fpt-ui-reason'}" StyleClasses="LabelSubText" FontColorOverride="#777777" Margin="0 4 0 0" />
+                    <PanelContainer VerticalExpand="True">
+                        <PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#1a1a1e" BorderColor="#0d0d11" BorderThickness="2" />
+                        </PanelContainer.PanelOverride>
+                        <TextEdit Name="ReasonEdit" Margin="6 4" />
+                    </PanelContainer>
+                </BoxContainer>
+            </PanelContainer>
+            <BoxContainer Orientation="Horizontal">
+                <Control Name="FormBackSlot" />
+                <Label Name="FormHint" StyleClasses="LabelSubText" HorizontalExpand="True" Align="Center" VerticalAlignment="Center" />
+                <Control Name="SubmitSlot" />
+            </BoxContainer>
+        </BoxContainer>
+
+        <BoxContainer Name="StatusView" Orientation="Vertical" VerticalExpand="True" SeparationOverride="6" Margin="12 6" Visible="False">
+            <PanelContainer VerticalExpand="True">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0b0b0e" BorderColor="#222228" BorderThickness="1" />
+                </PanelContainer.PanelOverride>
+                <Label Name="EmptyLabel" Text="{Loc 'funky-fpt-ui-empty'}" StyleClasses="LabelSubText" FontColorOverride="#555555"
+                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                <ScrollContainer Margin="6" HScrollEnabled="False">
+                    <BoxContainer Name="EntryList" Orientation="Vertical" HorizontalExpand="True" SeparationOverride="4" />
+                </ScrollContainer>
+            </PanelContainer>
+            <Control Name="StatusBackSlot" HorizontalAlignment="Left" />
+        </BoxContainer>
+
+        <PanelContainer StyleClasses="LowDivider" />
+        <BoxContainer Orientation="Horizontal" Margin="8 4" MinHeight="24">
+            <Label Text="{Loc 'funky-fpt-ui-flavor-left'}" StyleClasses="WindowFooterText" />
+            <Label Text="{Loc 'funky-fpt-ui-flavor-right'}" StyleClasses="WindowFooterText"
+                   HorizontalAlignment="Right" HorizontalExpand="True" Margin="0 0 5 0" />
+            <TextureRect StyleClasses="NTLogoDark" Stretch="KeepAspectCentered"
+                         VerticalAlignment="Center" SetSize="19 19" />
+        </BoxContainer>
+    </BoxContainer>
+</controls:FancyWindow>

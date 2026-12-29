@@ -52,7 +52,6 @@
   - Brig
   - Lawyer
   - Cargo
-  - Atmospherics
   - Medical
   - GenpopEnter
   - GenpopLeave
@@ -76,7 +75,6 @@
     gloves: ClothingHandsGlovesHop
     ears: ClothingHeadsetAltCommand
     belt: BoxFolderClipboardThreePapers
-    eyes: ClothingEyesHudCommand
   storage:
     back:
     - Flash

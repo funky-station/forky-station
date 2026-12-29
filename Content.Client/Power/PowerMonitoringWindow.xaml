@@ -2,6 +2,7 @@
                xmlns:ui="clr-namespace:Content.Client.Power"
                xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
                xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+               xmlns:funky="clr-namespace:Content.Client._Funkystation.LowPower"
                Title="{Loc 'power-monitoring-window-title'}"
                Resizable="False"
                SetSize="1120 750"
@@ -74,6 +75,9 @@
                     <Label StyleClasses="highlight" Text="{Loc 'power-monitoring-window-total-loads'}"/>
                     <Label Name="TotalLoads" Text="?" Margin="10 0 0 0"/>
                 </GridContainer>
+
+                <!-- funky, main power switch -->
+                <funky:MainPowerPanel Name="MainPower" Access="Public" />
 
                 <!-- Loads / Sources (entries added by C# code) -->
                 <TabContainer Name="MasterTabContainer" VerticalExpand="True" HorizontalExpand="True" Margin="0 10 0 0">

@@ -21,7 +21,6 @@
   id: FunkyDispatcherGear
   equipment:
     id: DispatcherWallet
-    eyes: ClothingEyesGlassesSunglasses
     ears: ClothingHeadsetDispatcher
     pocket2: WeaponPistolMk58
   storage:
@@ -38,3 +37,4 @@
     mask: ClothingMaskGasSecurity
     neck: Dinkystar
     gloves: ClothingHandsGlovesColorBlack
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.
