@@ -1,0 +1,9 @@
+- files: ["door_knock1.ogg", "door_knock2.ogg", "door_knock3.ogg", "door_knock4.ogg", "door_knock5.ogg", "door_knock6.ogg", "door_knock7.ogg", "door_knock8.ogg", "door_knock9.ogg", "door_knock10.ogg"]
+  license: "CC-BY-SA-4.0"
+  copyright: "Recorded by dusty_plant for Funky Station"
+  source: "https://github.com/funky-station/forky-station"
+
+- files: ["door_pound1.ogg", "door_pound2.ogg", "door_pound3.ogg", "door_pound4.ogg", "door_pound5.ogg", "door_pound6.ogg"]
+  license: "CC0-1.0"
+  copyright: "hard door banging by vate, taken via freesound.org. Cut up for Funky Station"
+  source: "https://freesound.org/people/vate/sounds/268126/"
