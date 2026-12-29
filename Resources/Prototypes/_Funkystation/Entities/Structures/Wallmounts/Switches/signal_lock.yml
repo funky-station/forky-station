@@ -91,6 +91,22 @@
     keyType: dQM
 
 - type: entity
+  parent: FunkySecondaryLockDQM
+  id: FunkySecondaryLockDQMAlt1
+  suffix: dQM, Left
+  components:
+  - type: Sprite
+    offset: -0.315, -0.25
+
+- type: entity
+  parent: FunkySecondaryLockDQM
+  id: FunkySecondaryLockDQMAlt2
+  suffix: dQM, Right
+  components:
+  - type: Sprite
+    offset: 0.315, -0.25
+
+- type: entity
   parent: FunkyBaseSecondaryLock
   id: FunkySecondaryLockDCE
   suffix: dCE
@@ -99,6 +115,22 @@
     access: [ [ "ChiefEngineer" ] ]
   - type: SignalLock
     keyType: dCE
+
+- type: entity
+  parent: FunkySecondaryLockDCE
+  id: FunkySecondaryLockDCEAlt1
+  suffix: dCE, Left
+  components:
+  - type: Sprite
+    offset: -0.315, -0.25
+
+- type: entity
+  parent: FunkySecondaryLockDCE
+  id: FunkySecondaryLockDCEAlt2
+  suffix: dCE, Right
+  components:
+  - type: Sprite
+    offset: 0.315, -0.25
 
 - type: entity
   parent: FunkyBaseSecondaryLock
@@ -112,6 +144,22 @@
 
 - type: entity
   parent: FunkyBaseSecondaryLock
+  id: FunkyBaseSecondaryLockAlt1
+  suffix: dCMO, Left
+  components:
+  - type: Sprite
+    offset: -0.315, -0.25
+
+- type: entity
+  parent: FunkyBaseSecondaryLock
+  id: FunkyBaseSecondaryLockAlt2
+  suffix: dCMO, Right
+  components:
+  - type: Sprite
+    offset: 0.315, -0.25
+
+- type: entity
+  parent: FunkyBaseSecondaryLock
   id: FunkySecondaryLockDRD
   suffix: dRD
   components:
@@ -119,6 +167,22 @@
     access: [ [ "ResearchDirector" ] ]
   - type: SignalLock
     keyType: dRD
+
+- type: entity
+  parent: FunkySecondaryLockDRD
+  id: FunkySecondaryLockDRDAlt1
+  suffix: dRD, Left
+  components:
+  - type: Sprite
+    offset: -0.315, -0.25
+
+- type: entity
+  parent: FunkySecondaryLockDRD
+  id: FunkySecondaryLockDRDAlt2
+  suffix: dRD, Right
+  components:
+  - type: Sprite
+    offset: 0.315, -0.25
 
 - type: entity
   parent: FunkyBaseSecondaryLock
@@ -129,3 +193,19 @@
     access: [ [ "HospitalityDirector" ] ]
   - type: SignalLock
     keyType: dHD
+
+- type: entity
+  parent: FunkySecondaryLockDHD
+  id: FunkySecondaryLockDHDAlt1
+  suffix: dHD, Left
+  components:
+  - type: Sprite
+    offset: -0.315, -0.25
+
+- type: entity
+  parent: FunkySecondaryLockDHD
+  id: FunkySecondaryLockDHDAlt2
+  suffix: dHD, Right
+  components:
+  - type: Sprite
+    offset: 0.315, -0.25
