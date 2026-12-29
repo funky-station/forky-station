@@ -1,4 +1,5 @@
 using Content.Shared._Funkystation.CCVar;
+using Content.Shared._Funkystation.Cryo;
 using Content.Shared.Body.Systems;
 using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.Reagent;
@@ -70,6 +71,7 @@ public sealed partial class CryoWakeSystem : EntitySystem
     private void Wake(EntityUid uid, bool comfy)
     {
         RemCompDeferred<CryoSleeperComponent>(uid);
+        RemCompDeferred<CryoEyesComponent>(uid);
         _audio.PlayPvs(HissSound, uid);
 
         if (!comfy && TryComp<SatiationComponent>(uid, out var satiation))
