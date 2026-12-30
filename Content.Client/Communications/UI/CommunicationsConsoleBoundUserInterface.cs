@@ -1,4 +1,5 @@
 using Content.Shared._Funkystation.CCVar;
+using Content.Shared._Funkystation.Lighting; // funky
 using Content.Shared.CCVar;
 using Content.Shared.Chat;
 using Content.Shared.AlertLevel;
@@ -38,6 +39,11 @@ public sealed partial class CommunicationsConsoleBoundUserInterface(EntityUid ow
         _menu.OnAlertLevelChanged += AlertLevelSelected;
         _menu.OnShuttleCalled += CallShuttle;
         _menu.OnShuttleRecalled += RecallShuttle;
+
+        // funky start, lighting modes
+        _menu.SetConsole(Owner);
+        _menu.OnLightingMode += mode => SendMessage(new SetLightingModeMessage(mode));
+        // funky end
 
         if (EntMan.TryGetComponent<CommunicationsConsoleComponent>(Owner, out var console))
             _menu.SetBroadcastDisplayEntity(console.ScreenDisplayId);

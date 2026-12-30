@@ -9,5 +9,6 @@ funky-low-power-header = MAIN POWER
 funky-low-power-status-low = Low power mode.
 funky-low-power-status-full = All systems online.
 funky-low-power-key = PWR
+funky-low-power-ready = Ready.
 funky-low-power-denied = Access denied.
 funky-low-power-cooldown = The breakers are still settling.

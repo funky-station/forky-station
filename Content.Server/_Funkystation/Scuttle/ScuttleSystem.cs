@@ -1,6 +1,7 @@
 using System.Linq;
 using System.Numerics;
 using Content.Server._Funkystation.Lighting;
+using Content.Server._Funkystation.SistrCore;
 using Content.Server.Chat.Systems;
 using Content.Server.GameTicking;
 using Content.Server.Nuke;
@@ -40,6 +41,7 @@ public sealed partial class ScuttleSystem : EntitySystem
     [Dependency] private SharedPopupSystem _popup = null!;
     [Dependency] private ESScreenshakeSystem _shake = null!;
     [Dependency] private RoundEndSystem _roundEnd = null!;
+    [Dependency] private SistrCoreSystem _sistr = null!;
     [Dependency] private StationSystem _station = null!;
     [Dependency] private ThrusterSystem _thruster = null!;
     [Dependency] private IGameTiming _timing = null!;
@@ -94,7 +96,7 @@ public sealed partial class ScuttleSystem : EntitySystem
 
         foreach (var station in GetStations())
         {
-            _blackout.Blackout(station, BlackoutSource);
+            _blackout.Blackout(station, BlackoutSource, _sistr.GetCore(station));
         }
     }
 
@@ -109,7 +111,7 @@ public sealed partial class ScuttleSystem : EntitySystem
 
         foreach (var station in GetStations())
         {
-            _blackout.Restore(station, BlackoutSource);
+            _blackout.Restore(station, BlackoutSource, _sistr.GetCore(station));
         }
         Announce("funky-scuttle-cancelled-announcement");
         Reset();

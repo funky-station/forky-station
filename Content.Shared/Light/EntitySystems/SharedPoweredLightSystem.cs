@@ -291,7 +291,7 @@ public abstract partial class SharedPoweredLightSystem : EntitySystem
             case LightBulbState.Normal:
                 if (powerReceiver.Powered && light.On && !HasComp<BlackedOutLightComponent>(uid)) // funky, station blackouts
                 {
-                    SetLight(uid, true, lightBulb.Color, light, lightBulb.LightRadius, lightBulb.LightEnergy, lightBulb.LightSoftness);
+                    TurnOnTinted(uid, light, lightBulb); // funky, lighting modes
                     _appearance.SetData(uid, PoweredLightVisuals.BulbState, PoweredLightState.On, appearance);
                     var time = GameTiming.CurTime;
                     if (time > light.LastThunk + ThunkDelay)
@@ -317,7 +317,7 @@ public abstract partial class SharedPoweredLightSystem : EntitySystem
                 break;
         }
 
-        powerReceiver.Load = (light.On && lightBulb.State == LightBulbState.Normal && !HasComp<BlackedOutLightComponent>(uid)) ? lightBulb.PowerUse : 0; // funky, blacked out lights draw nothing
+        powerReceiver.Load = (light.On && lightBulb.State == LightBulbState.Normal && !HasComp<BlackedOutLightComponent>(uid)) ? GetPowerUse(uid, lightBulb) : 0; // funky, blacked out lights draw nothing and lighting modes draw less
     }
 
     /// <summary>

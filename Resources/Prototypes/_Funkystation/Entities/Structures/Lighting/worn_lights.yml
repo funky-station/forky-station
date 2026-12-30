@@ -1,0 +1,37 @@
+# wear goes from 0 to 1, change it per light if you want
+
+- type: entity
+  parent: Poweredlight
+  id: FunkyPoweredlightWorn
+  suffix: Worn
+  components:
+  - type: PoweredLight
+    hasLampOnSpawn: LightTubeOld
+  - type: WornLight
+    wear: 0.4
+
+- type: entity
+  parent: FunkyPoweredlightWorn
+  id: FunkyPoweredlightDying
+  suffix: Dying
+  components:
+  - type: WornLight
+    wear: 1
+
+- type: entity
+  parent: PoweredSmallLight
+  id: FunkyPoweredSmallLightWorn
+  suffix: Worn
+  components:
+  - type: PoweredLight
+    hasLampOnSpawn: LightBulbOld
+  - type: WornLight
+    wear: 0.4
+
+- type: entity
+  parent: FunkyPoweredSmallLightWorn
+  id: FunkyPoweredSmallLightDying
+  suffix: Dying
+  components:
+  - type: WornLight
+    wear: 1
