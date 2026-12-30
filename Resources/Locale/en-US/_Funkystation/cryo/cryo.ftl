@@ -3,6 +3,9 @@ funky-cryo-wake-locker = You wake up from cryogenic sleep. Your belongings are i
 funky-cryo-wake-wrap = [italic]{ $message }[/italic]
 funky-cryo-nausea = Your stomach lurches...
 
+funky-cryo-eyes-info = { $role }, { $date }
+funky-cryo-eyes-hint = Click to open your eyes
+
 funky-locker-bank-name = { $name } (row { $row })
 funky-locker-compartment-name = locker { $number }
 funky-locker-key-name = locker key ({ $number })

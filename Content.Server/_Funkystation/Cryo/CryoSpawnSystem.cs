@@ -31,6 +31,7 @@ public sealed partial class CryoSpawnSystem : EntitySystem
     [Dependency] private IChatManager _chat = null!;
     [Dependency] private IConfigurationManager _cfg = null!;
     [Dependency] private SharedContainerSystem _container = null!;
+    [Dependency] private CryoEyesSystem _eyes = null!;
     [Dependency] private SharedHandsSystem _hands = null!;
     [Dependency] private InventorySystem _inventory = null!;
     [Dependency] private LockerBankSystem _lockers = null!;
@@ -64,6 +65,7 @@ public sealed partial class CryoSpawnSystem : EntitySystem
                 continue;
 
             sleeper.Stowed = true;
+            _eyes.Fill(uid, sleeper.Station, sleeper.Job);
             StowBelongings((uid, sleeper));
         }
     }
@@ -92,6 +94,7 @@ public sealed partial class CryoSpawnSystem : EntitySystem
             sleeper.Station = station;
             sleeper.Job = args.Job;
             sleeper.Comfy = HasComp<ComfyCryoPodComponent>(pod);
+            _eyes.Close(mob);
             args.SpawnResult = mob;
             return;
         }
