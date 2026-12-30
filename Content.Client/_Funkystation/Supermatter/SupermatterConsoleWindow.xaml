@@ -7,7 +7,7 @@
         <!-- Stats -->
         <GridContainer Columns="2">
 
-            <BoxContainer Name="StatsColumn" Orientation="Vertical">
+            <BoxContainer Name="StatsColumn" Orientation="Vertical" SetWidth="350">
             <RichTextLabel Name="IntegrityLabel"/>
             <RichTextLabel Name="PowerLabel"/>
             <RichTextLabel Name="TemperatureLabel"/>
