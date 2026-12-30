@@ -31,7 +31,7 @@ public sealed partial class WhistleSystem : EntitySystem
             return;
 
         // funky - add option to leave the event unhandled
-        args.Handled = component.Handle && TryMakeLoudWhistle(uid, args.User, component);
+        args.Handled = TryMakeLoudWhistle(uid, args.User, component) && component.Handle;
     }
 
     public bool TryMakeLoudWhistle(EntityUid uid, EntityUid owner, WhistleComponent? component = null)
