@@ -77,7 +77,7 @@ public sealed partial class CryoEyesSystem : EntitySystem
         _lids = new CryoEyelids();
         _lids.OnOpened += OnOpened;
         LayoutContainer.SetAnchorAndMarginPreset(_lids, LayoutContainer.LayoutPreset.Wide);
-        _ui.PopupRoot.AddChild(_lids);
+        _ui.WindowRoot.AddChild(_lids);
     }
 
     private void OnOpened()
