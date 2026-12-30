@@ -124,6 +124,7 @@
     - FunkyDocCMD01
     - FunkyDocCMD02
     - FunkyDocCMD03
+    - FunkyDocTimecard
     # Memoranda - Still useful for the XO?
     - FunkyDocMemoXO
     emagDocuments:
@@ -200,6 +201,7 @@
     - FunkyDocCMD02
     - FunkyDocCMD03
     - FunkyDocCMD04
+    - FunkyDocTimecard
     - FunkyDocENG01
     - FunkyDocIAB01
     - FunkyDocIAB02

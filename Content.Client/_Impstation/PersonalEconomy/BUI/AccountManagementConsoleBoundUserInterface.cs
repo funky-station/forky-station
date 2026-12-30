@@ -1,4 +1,5 @@
 using Content.Client._Impstation.PersonalEconomy.UI.AccountManagement;
+using Content.Shared._Funkystation.Timecards; // funky
 using Content.Shared._Impstation.PersonalEconomy.Components;
 using Content.Shared._Impstation.PersonalEconomy.Events;
 using Content.Shared.Containers.ItemSlots;
@@ -35,6 +36,7 @@ public sealed class AccountManagementConsoleBoundUserInterface : BoundUserInterf
             SendPredictedMessage(new SetAccountStatusMessage(account, status, reason));
         _window.OnSetSalary += (account, salary) =>
             SendPredictedMessage(new SetAccountSalaryMessage(account, salary));
+        _window.OnSetHourly += (account, hourly) => SendMessage(new SetAccountHourlyMessage(account, hourly)); // funky
         _window.OnGrantBonus += (account, amount) =>
             SendPredictedMessage(new GrantAccountBonusMessage(account, amount));
         _window.OnInsertCard += () => SendPredictedMessage(new InsertCardMessage());
