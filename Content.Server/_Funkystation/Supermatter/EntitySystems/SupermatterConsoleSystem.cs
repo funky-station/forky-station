@@ -1,11 +1,16 @@
 using Content.Server.Atmos.EntitySystems;
+using Content.Server.Radio.EntitySystems;
 using Content.Shared._Funkystation.Supermatter;
 using Content.Shared._Funkystation.Supermatter.Components;
+using Content.Shared._Funkystation.Supermatter.Events;
 using Content.Shared.Atmos;
 using Content.Shared.Atmos.Components;
+using Content.Shared.Chat;
 using Content.Shared.Popups;
+using Content.Shared.Station;
 using Content.Shared.UserInterface;
 using Robust.Shared.Network;
+using Robust.Shared.Prototypes;
 
 namespace Content.Server._Funkystation.Supermatter.EntitySystems;
 
@@ -18,9 +23,16 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
     [Dependency] private INetManager _netManager = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private SharedChatSystem _chat = default!;
+    [Dependency] private SharedStationSystem _station = default!;
+    [Dependency] private RadioSystem _radio = default!;
+    [Dependency] private IPrototypeManager _prototypes = default!;
 
     private float _updateAccumulator;
 
+    /// <summary>
+    ///
+    /// </summary>
     public override void Initialize()
     {
         base.Initialize();
@@ -28,9 +40,14 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
         SubscribeLocalEvent<SupermatterConsoleComponent, MapInitEvent>(OnMapInit);
         SubscribeLocalEvent<SupermatterConsoleComponent, AnchorStateChangedEvent>(OnAnchorChanged);
         SubscribeLocalEvent<SupermatterConsoleComponent, ConsoleSearchDetachMessage>(OnSearchDetachMessage);
+        SubscribeLocalEvent<SharedSupermatterComponent, SupermatterAlertLevelChangedEvent>(OnAleartLevelChanged);
 
     }
 
+    /// <summary>
+    ///
+    /// </summary>
+    /// <param name="frameTime"></param>
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
@@ -49,16 +66,34 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
             UpdateBuiState(uid);
         }
     }
+    /// <summary>
+    ///
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="_"></param>
+    /// <param name="args"></param>
     private void OnBeforeUiOpen(EntityUid uid, SupermatterConsoleComponent _, BeforeActivatableUIOpenEvent args)
     {
         UpdateBuiState(uid);
     }
 
+    /// <summary>
+    ///
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="comp"></param>
+    /// <param name="args"></param>
     private void OnMapInit(EntityUid uid, SupermatterConsoleComponent comp, MapInitEvent args)
     {
         TryAssignNearestSupermatter(uid, comp);
     }
 
+    /// <summary>
+    ///
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="comp"></param>
+    /// <param name="args"></param>
     private void OnAnchorChanged(EntityUid uid, SupermatterConsoleComponent comp, AnchorStateChangedEvent args)
     {
         if (args.Anchored)
@@ -69,6 +104,62 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
     /// <summary>
     ///
     /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="smComp"></param>
+    /// <param name="args"></param>
+    private void OnAleartLevelChanged(EntityUid uid, SharedSupermatterComponent smComp, SupermatterAlertLevelChangedEvent args)
+    {
+        Log.Info("a changed occured on supermatter " + args.SupermatterUid);
+        if (!TryComp<SupermatterConsoleComponent>(uid, out var comp))
+            return;
+        if (comp.MonitoredSupermatter != args.SupermatterUid)
+            return;
+        if(_netManager.IsClient)
+            return;
+        Log.Info("console should send a alert or message " + uid);
+        var level = args.NewLevel;
+        var announce = args.StabilityIncreasing ? level.AnnounceIncreaseToStation : level.AnnounceDecreaseToStation;
+        var announcement = args.StabilityIncreasing
+            ? level.IncreasingAnnouncementMessage
+            : level.DecreasingAnnouncementMessage;
+
+
+        if (announce && !string.IsNullOrEmpty(announcement))
+        {
+            var station = _station.GetOwningStation(uid);
+
+            if (station != null)
+            {
+                _chat.DispatchStationAnnouncement(station.Value,
+                    Loc.GetString(announcement),
+                    playDefaultSound: true);
+            }
+        }
+
+        var radioMessage = args.StabilityIncreasing ? level.IncreasingRadioMessage : level.DecreasingRadioMessage;
+        if (!string.IsNullOrEmpty(radioMessage))
+        {
+            var message = Loc.GetString(radioMessage);
+            foreach (var channelId in level.RadioChannels)
+            {
+                if (!_prototypes.TryIndex(channelId, out var channel))
+                    continue;
+
+                _radio.SendRadioMessage(args.SupermatterUid,
+                    message,
+                    channel,
+                    args.SupermatterUid);
+            }
+        }
+
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    /// <param name="consoleUid"></param>
+    /// <param name="consoleComp"></param>
+    /// <returns></returns>
     private bool TryAssignNearestSupermatter(EntityUid consoleUid, SupermatterConsoleComponent consoleComp)
     {
 
@@ -120,6 +211,11 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
         return true;
     }
 
+    /// <summary>
+    ///
+    /// </summary>
+    /// <param name="consoleUid"></param>
+    /// <param name="consoleComp"></param>
     private void DetachSupermatter(EntityUid consoleUid, SupermatterConsoleComponent consoleComp)
     {
 
@@ -137,6 +233,12 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
         Dirty(consoleUid, consoleComp);
     }
 
+    /// <summary>
+    ///
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="component"></param>
+    /// <param name="args"></param>
     private void OnSearchDetachMessage(EntityUid uid, SupermatterConsoleComponent component, ConsoleSearchDetachMessage args)
     {
         if (component.MonitoredSupermatter is null)
@@ -147,8 +249,6 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
                     Loc.GetString("supermatter-console-no-crystal-found"),
                     args.Actor,
                     PopupType.SmallCaution);
-
-                return;
             }
         }
         else
@@ -157,6 +257,10 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
         }
     }
 
+    /// <summary>
+    ///
+    /// </summary>
+    /// <param name="consoleUid"></param>
     private void SetDisconnectedState(EntityUid consoleUid)
     {
         _ui.SetUiState(consoleUid,

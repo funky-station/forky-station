@@ -21,7 +21,6 @@ using Content.Shared.Tag;
 using Content.Shared.Throwing;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
-using Robust.Shared.Configuration;
 using Robust.Shared.Containers;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
@@ -43,11 +42,9 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
     [Dependency] private SharedTransformSystem _xformSystem = default!;
     [Dependency] private TagSystem _tagSystem = default!;
     [Dependency] private InventorySystem _inventory = default!;
-    [Dependency] private IConfigurationManager _cfg = default!;
-
 
     private static readonly ProtoId<TagPrototype> HighRiskItemTag = "HighRiskItem";
-    private static readonly ISawmill Sawmill = Logger.GetSawmill("supermatter");
+    //private static readonly ISawmill Sawmill = Logger.GetSawmill("supermatter");
     public override void Initialize()
     {
         base.Initialize();
@@ -156,6 +153,7 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
     /// <param name="outerContainer"></param>
     /// <param name="fromTree"></param>
     /// <param name="isMob"></param>
+    /// <param name="recurseContainers"></param>
     /// <returns></returns>
     private bool AttemptAshEntity(EntityUid hungry, EntityUid morsel, SharedSupermatterComponent sm, BaseContainer? outerContainer = null, bool fromTree = false, bool isMob = false, bool recurseContainers = true)
     {
@@ -191,6 +189,7 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
     /// <param name="outerContainer"></param>
     /// <param name="fromTree"></param>
     /// <param name="isMob"></param>
+    /// <param name="recurseContainers"></param>
     /// <returns></returns>
     public bool AttemptAshForbiddenStructure(EntityUid hungry, EntityUid morsel, SharedSupermatterComponent sm, BaseContainer? outerContainer = null, bool fromTree = false, bool isMob = false, bool recurseContainers = true)
     {
@@ -302,6 +301,7 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
     /// <param name="sm"></param>
     /// <param name="outerContainer"></param>
     /// <param name="fromTree"></param>
+    /// <param name="recurseContainers"></param>
     private void AshEntity(EntityUid hungry, EntityUid morsel, SharedSupermatterComponent sm, BaseContainer? outerContainer = null, bool fromTree = false, bool recurseContainers = true)
     {
         if (EntityManager.IsQueuedForDeletion(morsel)) // already handled, and we're substepping
@@ -352,7 +352,7 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
         }
     }
 
-    private void AshingEffect(EntityUid hungry, EntityUid morsel, SharedSupermatterComponent sm, int count, bool FromContainerTree)
+    private void AshingEffect(EntityUid hungry, EntityUid morsel, SharedSupermatterComponent sm, int count, bool fromContainerTree)
     {
 
         var info = GetAshScreamInfo(morsel);

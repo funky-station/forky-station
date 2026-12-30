@@ -101,7 +101,8 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
     /// <param name="supermatterUid"></param>
     /// <param name="supermatter"></param>
     /// <returns></returns>
-    private bool IsAdjacentToSupermatter(EntityUid uid, out EntityUid supermatterUid,
+    private bool IsAdjacentToSupermatter(EntityUid uid,
+        out EntityUid supermatterUid,
         out SharedSupermatterComponent supermatter)
     {
         supermatterUid = EntityUid.Invalid;
@@ -256,11 +257,13 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
 
         if (integrity < sm.CurrentAlertLevel.LowerThreshold)
         {
+            Log.Info("alert level entered a lower state");
             TransitionTo(uid, sm, sm.CurrentAlertLevel.LowerState);
         }
 
         if (integrity > sm.CurrentAlertLevel.UpperThreshold)
         {
+            Log.Info("alert level entered a upper state");
             TransitionTo(uid, sm, sm.CurrentAlertLevel.UpperState);
         }
 
@@ -290,8 +293,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
     }
 
 
-    private void TransitionTo(
-        EntityUid uid,
+    private void TransitionTo(EntityUid uid,
         SharedSupermatterComponent sm,
         ProtoId<SupermatterAlertLevelPrototype> next)
     {
@@ -300,7 +302,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         sm.CurrentAlertLevelId = next;
         sm.CurrentAlertLevel = newLevel;
 
-        var ev = new SupermatterAlertLevelChangedEvent(
+        var ev = new SupermatterAlertLevelChangedEvent(uid,
             oldLevel,
             newLevel,
             sm.Integrity > sm.LastIntegrity);
@@ -556,7 +558,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
 
         var coords = _mapSystem.GridTileToLocal(gridUid, gridComp, chosenTile);
 
-        Spawn("MaterialSupermatterShard1", coords);
+        SpawnAtPosition("MaterialSupermatterShard1", coords);
     }
 
     /// <summary>

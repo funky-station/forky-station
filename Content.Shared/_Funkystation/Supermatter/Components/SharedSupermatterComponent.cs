@@ -223,9 +223,9 @@ public sealed partial class SharedSupermatterComponent : Component
     public Dictionary<Gas, GasCharacteristics> GasTable = new();
 
     // --- Sound effects ---
-    [ViewVariables, AutoNetworkedField]
+    [ViewVariables]
     public EntityUid? AudioProcess;
-    [ViewVariables, AutoNetworkedField]
+    [ViewVariables]
     public EntityUid? MobAudioProcess;
     /// <summary>
     /// Ashing sound
@@ -299,15 +299,15 @@ public sealed partial class SharedSupermatterComponent : Component
     [ViewVariables(VVAccess.ReadWrite)]
     public SupermatterAlertLevelPrototype CurrentAlertLevel;
 
-    [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
+    [ViewVariables(VVAccess.ReadWrite)]
     public ProtoId<SupermatterAlertLevelPrototype> CurrentAlertLevelId;
     [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public float LastIntegrity;
 
-    [DataField("baseAlertState"),AutoNetworkedField]
+    [DataField("baseAlertState")]
     public ProtoId<SupermatterAlertLevelPrototype> BaseAlertState = "Stable";
 
-    [ViewVariables(VVAccess.ReadOnly),AutoNetworkedField]
+    [ViewVariables(VVAccess.ReadOnly)]
     public EntityUid? MonitoringConsole;
 
     [ViewVariables(VVAccess.ReadOnly)]
