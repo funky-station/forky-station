@@ -67,6 +67,20 @@
 
 - type: entity
   parent: [ BaseWallmountMetallic, StructureHealthMachineWeak ]
+  id: FunkyPunchClockFrame
+  name: punch clock frame
+  description: A punch clock with no clock in it. So... just a punch?
+  components:
+  - type: Construction
+    graph: FunkyPunchClockGraph
+    node: frame
+  - type: Sprite
+    sprite: _Funkystation/Structures/Wallmounts/punch_clock.rsi
+    offset: 0, -0.25
+    state: frame
+
+- type: entity
+  parent: [ BaseWallmountMetallic, StructureHealthMachineWeak ]
   id: FunkyPunchCardRack
   name: timecard rack
   description: Holds the timecards of everyone on shift.
