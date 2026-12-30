@@ -9,11 +9,11 @@
     "states": [
         {
             "name": "lightningblue",
-            "delay":[[0.1, 0.1, 0.1, 0.1, 0.1]]
+            "delays":[[0.1, 0.1, 0.1, 0.1, 0.1]]
         },
         {
             "name": "lightningorange",
-            "delay":[[0.1, 0.1, 0.1, 0.1, 0.1]]
+            "delays":[[0.1, 0.1, 0.1, 0.1, 0.1]]
         }
     ]
 }
