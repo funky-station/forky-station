@@ -21,8 +21,8 @@
   - Power [textlink="generators" link="Generators"] have [textlink="ramping" link="Ramping"], which means they take time to match the grid's demand to their supply.
 
   ## Starting Out
-  At the start of the shift, the station is running off of purely [textlink="battery" link="PowerStorage"] power.
-  This will at most last 5-10 minutes, depending on the station's power draw.
+  At the start of the shift, the station is running off of purely [textlink="battery" link="PowerStorage"] power, in [textlink="low power mode." link="FunkyLowPower"]
+  This should last 20 minutes or more, depending on the station. Try to ensure a power source is ready before enabling mains power.
 
   To extend this, you can start up the station's [textlink="Antimatter Engine" link="AME"], or [textlink="AME." link="AME"]
   This will extend the runtime of the station's batteries by a significant amount, giving you more time to setup the station's higher-tier [textlink="generators." link="Generators"]

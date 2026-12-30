@@ -20,4 +20,7 @@
     - state: button
   - type: AccessReader
     access: [["Command"]]
+  - type: GuideHelp
+    guides:
+    - FunkyLeavingTheStation
   - type: PodLaunchButton

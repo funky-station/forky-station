@@ -1,0 +1,47 @@
+<Document>
+# Waking Up
+Every shift begins in a [color=lime]cryogenic sleep unit[/color]. Personnel are revived in time for their assigned start, so you may find your colleagues already at work.
+
+<Box>
+  <GuideEntityEmbed Entity="CryogenicSleepUnit"/>
+  <GuideEntityEmbed Entity="FunkyCryogenicSleepUnitCommand" Caption="Command"/>
+  <GuideEntityEmbed Entity="FunkyCryogenicSleepUnitAegis" Caption="AEGIS"/>
+</Box>
+
+Step out of your unit when you are ready. You will be given a small and safe dosage leporazine and epinephrine to help your body warm up.
+
+Hunger and thirst are expected after long-term sleep. Brief nausea is also common, and passes on its own.
+
+Command units are fitted with a nutrient drip. Personnel assigned to one do not need to eat right away.
+
+## Your Locker
+You will wake up in a cryo jumpsuit. Your uniform, ID, bag and other belongings are stored in your personal locker.
+
+<Box>
+  <GuideEntityEmbed Entity="FunkyLockerBank"/>
+  <GuideEntityEmbed Entity="FunkyLockerKey"/>
+</Box>
+
+Your [color=cyan]key[/color] is in your pocket, and its tag shows your locker number. A-012 is locker 12 in row A. Each row is labeled with its letter.
+- Use your key on the correct row to open your locker.
+- Each row also has a directory, which lists its lockers and who they are assigned to.
+
+## Lost Keys
+If you lose your key, see the [color=#9fed58]Executive Officer[/color], who holds a [color=cyan]master key[/color] for every locker on the station.
+
+Please do not force a locker open with a crowbar. It is slow, it disturbs your colleagues, and a damaged door will no longer lock.
+
+## Your First Meal
+You will also find a [color=cyan]meal token[/color] with your key. Insert it into any nutrient paste dispenser to receive one cup of nutrient paste, which efficiently satiates both nutrition and hydration.
+
+<Box>
+  <GuideEntityEmbed Entity="FunkySlopToken"/>
+  <GuideEntityEmbed Entity="FunkySlopDispenser"/>
+  <GuideEntityEmbed Entity="FunkyDrinkSlopCup"/>
+</Box>
+
+One token is issued per shift. Further meals are available from the kitchen.
+
+## Station Lighting
+Lighting is reduced at the start of each shift, while the station is in [textlink="low power mode." link="FunkyLowPower"]
+</Document>
