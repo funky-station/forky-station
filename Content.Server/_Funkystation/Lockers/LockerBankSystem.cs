@@ -37,10 +37,14 @@ public sealed partial class LockerBankSystem : EntitySystem
     [Dependency] private StationSystem _station = null!;
     [Dependency] private SharedStorageSystem _storage = null!;
     [Dependency] private SharedToolSystem _tool = null!;
+    [Dependency] private SharedTransformSystem _transform = null!;
     [Dependency] private UserInterfaceSystem _ui = null!;
 
     private static readonly ProtoId<ToolQualityPrototype> Prying = "Prying";
     private const string OversizedContainer = "oversized";
+
+    // rows this close together count as the same room
+    private const float RoomRange = 6f;
 
     // key, master key, or pry tool
     public override void Initialize()
@@ -76,13 +80,13 @@ public sealed partial class LockerBankSystem : EntitySystem
         _meta.SetEntityName(ent, Loc.GetString("funky-locker-bank-name", ("name", Name(ent)), ("row", row.ToString())));
     }
 
-    // hands out a fresh locker and its key, emptiest row first
-    public bool TryAssign(EntityUid station, ProtoId<JobPrototype>? job, string owner, EntityCoordinates keyCoords, out EntityUid compartment, out EntityUid key)
+    // hands out a fresh locker and its key, from the closest room
+    public bool TryAssign(EntityUid station, ProtoId<JobPrototype>? job, string owner, EntityCoordinates coords, out EntityUid compartment, out EntityUid key)
     {
         compartment = default;
         key = default;
 
-        if (!TryFindBank(station, job, out var bank))
+        if (!TryFindBank(station, job, coords, out var bank))
             return false;
 
         var comp = bank.Value.Comp;
@@ -93,7 +97,7 @@ public sealed partial class LockerBankSystem : EntitySystem
         EnsureComp<LockerCompartmentComponent>(compartment).Tenant = LockerNames.Shorten(owner);
         comp.Lockers.Add(compartment);
 
-        key = SpawnAttachedTo(comp.Key, keyCoords);
+        key = SpawnAttachedTo(comp.Key, coords);
         _meta.SetEntityName(key, Loc.GetString("funky-locker-key-name", ("number", number)));
 
         var keyComp = EnsureComp<LockerKeyComponent>(key);
@@ -113,28 +117,37 @@ public sealed partial class LockerBankSystem : EntitySystem
             comp.Oversized[item] = slot;
     }
 
-    private bool TryFindBank(EntityUid station, ProtoId<JobPrototype>? job, [NotNullWhen(true)] out Entity<LockerBankComponent>? bank)
+    private bool TryFindBank(EntityUid station, ProtoId<JobPrototype>? job, EntityCoordinates coords, [NotNullWhen(true)] out Entity<LockerBankComponent>? bank)
     {
         bank = null;
-        var bankReserved = false;
+        var mine = new List<(Entity<LockerBankComponent> Bank, EntityCoordinates Coords)>();
+        var others = new List<(Entity<LockerBankComponent> Bank, EntityCoordinates Coords)>();
 
         var query = EntityQueryEnumerator<LockerBankComponent, TransformComponent>();
         while (query.MoveNext(out var uid, out var comp, out var xform))
         {
-            if (_station.GetOwningStation(uid, xform) != station)
+            if (_station.GetOwningStation(uid, xform) != station || !_reserved.CanUse(uid, job, out var reserved))
                 continue;
 
-            if (!_reserved.CanUse(uid, job, out var reserved) || bankReserved && !reserved)
-                continue;
-
-            if (bank != null && reserved == bankReserved && comp.Lockers.Count >= bank.Value.Comp.Lockers.Count)
-                continue;
-
-            bank = (uid, comp);
-            bankReserved = reserved;
+            (reserved ? mine : others).Add(((uid, comp), xform.Coordinates));
         }
 
-        return bank != null;
+        var banks = mine.Count > 0 ? mine : others;
+        if (banks.Count == 0)
+            return false;
+
+        // closest row picks the room, emptiest row in it
+        var closest = banks.MinBy(b => Distance(coords, b.Coords)).Coords;
+        bank = banks.Where(b => Distance(closest, b.Coords) <= RoomRange)
+            .MinBy(b => b.Bank.Comp.Lockers.Count)
+            .Bank;
+        return true;
+    }
+
+    // other maps are very far away
+    private float Distance(EntityCoordinates a, EntityCoordinates b)
+    {
+        return a.TryDistance(EntityManager, _transform, b, out var distance) ? distance : float.MaxValue;
     }
 
     // skip ui if using a key

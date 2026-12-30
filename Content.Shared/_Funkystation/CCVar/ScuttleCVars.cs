@@ -11,10 +11,10 @@ public sealed class ScuttleCVars
 
     // times in seconds, counted from authorization
     public static readonly CVarDef<int> UnlockTime =
-        CVarDef.Create("funkystation.scuttle.unlock_time", 600, CVar.SERVERONLY);
+        CVarDef.Create("funkystation.scuttle.unlock_time", 180, CVar.SERVERONLY);
 
     public static readonly CVarDef<int> LaunchTime =
-        CVarDef.Create("funkystation.scuttle.launch_time", 900, CVar.SERVERONLY);
+        CVarDef.Create("funkystation.scuttle.launch_time", 290, CVar.SERVERONLY);
 
     // counted from auto-launch
     public static readonly CVarDef<int> RoundEndDelay =

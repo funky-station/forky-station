@@ -417,6 +417,14 @@ namespace Content.Server.RoundEnd
 
         public override void Update(float frameTime)
         {
+            // funky start, don't run the shift clock in the lobby bro :sob:
+            if (_gameTicker.RunLevel != GameRunLevel.InRound)
+            {
+                SetAutoCallTime();
+                return;
+            }
+            // funky end
+
             // Check if we should auto-call.
             int mins = _autoCalledBefore ? _cfg.GetCVar(CCVars.EmergencyShuttleAutoCallExtensionTime)
                                         : _cfg.GetCVar(CCVars.EmergencyShuttleAutoCallTime);
