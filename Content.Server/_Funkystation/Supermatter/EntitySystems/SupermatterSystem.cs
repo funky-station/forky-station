@@ -257,13 +257,11 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
 
         if (integrity < sm.CurrentAlertLevel.LowerThreshold)
         {
-            Log.Info("alert level entered a lower state");
             TransitionTo(uid, sm, sm.CurrentAlertLevel.LowerState);
         }
 
         if (integrity > sm.CurrentAlertLevel.UpperThreshold)
         {
-            Log.Info("alert level entered a upper state");
             TransitionTo(uid, sm, sm.CurrentAlertLevel.UpperState);
         }
 

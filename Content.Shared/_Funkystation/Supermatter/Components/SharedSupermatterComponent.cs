@@ -177,7 +177,7 @@ public sealed partial class SharedSupermatterComponent : Component
     public GasMixture AbsorbedGas = new();
     [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public GasMixture LastAbsorbedGas = new();
-    [DataField("absorptionHealingPool")]
+    [DataField("absorptionHealingPool"), AutoNetworkedField]
     public float AbsorptionHealingPool;
     [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
     public float PowerPool;
@@ -210,7 +210,7 @@ public sealed partial class SharedSupermatterComponent : Component
     // --- Cached Values for Visuals ---
     [DataField("lastTemperature"), AutoNetworkedField]
     public float LastTemperature = 293.15f;
-    [DataField("lastMaxCharacteristic")]
+    [DataField("lastMaxCharacteristic"), AutoNetworkedField]
     public float LastMaxCharacteristic;
     [DataField("visualState"), AutoNetworkedField]
     public SupermatterState VisualState = SupermatterState.Inactive;
@@ -223,18 +223,18 @@ public sealed partial class SharedSupermatterComponent : Component
     public Dictionary<Gas, GasCharacteristics> GasTable = new();
 
     // --- Sound effects ---
-    [ViewVariables]
+    [ViewVariables, AutoNetworkedField]
     public EntityUid? AudioProcess;
-    [ViewVariables]
+    [ViewVariables, AutoNetworkedField]
     public EntityUid? MobAudioProcess;
     /// <summary>
     /// Ashing sound
     /// </summary>
-    [DataField("soundAsh")]
+    [DataField("soundAsh"), AutoNetworkedField]
     public SoundPathSpecifier SoundAsh = new("/Audio/_Funkystation/Supermatter/supermatter.ogg");
-    [DataField("soundAshVolume")]
+    [DataField("soundAshVolume"), AutoNetworkedField]
     public float SoundAshVolume = -10f;
-    [DataField("screamCutOffTimer")]
+    [DataField("screamCutOffTimer"), AutoNetworkedField]
     public float ScreamCutOffTimer = 0.25f;
     /// <summary>
     /// Delamming sound
@@ -299,15 +299,15 @@ public sealed partial class SharedSupermatterComponent : Component
     [ViewVariables(VVAccess.ReadWrite)]
     public SupermatterAlertLevelPrototype CurrentAlertLevel;
 
-    [ViewVariables(VVAccess.ReadWrite)]
+    [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
     public ProtoId<SupermatterAlertLevelPrototype> CurrentAlertLevelId;
     [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public float LastIntegrity;
 
-    [DataField("baseAlertState")]
+    [DataField("baseAlertState"), AutoNetworkedField]
     public ProtoId<SupermatterAlertLevelPrototype> BaseAlertState = "Stable";
 
-    [ViewVariables(VVAccess.ReadOnly)]
+    [ViewVariables(VVAccess.ReadOnly), AutoNetworkedField]
     public EntityUid? MonitoringConsole;
 
     [ViewVariables(VVAccess.ReadOnly)]

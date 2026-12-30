@@ -40,7 +40,7 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
         SubscribeLocalEvent<SupermatterConsoleComponent, MapInitEvent>(OnMapInit);
         SubscribeLocalEvent<SupermatterConsoleComponent, AnchorStateChangedEvent>(OnAnchorChanged);
         SubscribeLocalEvent<SupermatterConsoleComponent, ConsoleSearchDetachMessage>(OnSearchDetachMessage);
-        SubscribeLocalEvent<SharedSupermatterComponent, SupermatterAlertLevelChangedEvent>(OnAleartLevelChanged);
+        SubscribeLocalEvent<SharedSupermatterComponent,SupermatterAlertLevelChangedEvent>(OnAleartLevelChanged);
 
     }
 
@@ -104,19 +104,29 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
     /// <summary>
     ///
     /// </summary>
-    /// <param name="uid"></param>
-    /// <param name="smComp"></param>
     /// <param name="args"></param>
-    private void OnAleartLevelChanged(EntityUid uid, SharedSupermatterComponent smComp, SupermatterAlertLevelChangedEvent args)
+    private void OnAleartLevelChanged(EntityUid smUid, SharedSupermatterComponent smComp,  SupermatterAlertLevelChangedEvent args)
     {
-        Log.Info("a changed occured on supermatter " + args.SupermatterUid);
-        if (!TryComp<SupermatterConsoleComponent>(uid, out var comp))
-            return;
-        if (comp.MonitoredSupermatter != args.SupermatterUid)
-            return;
         if(_netManager.IsClient)
             return;
-        Log.Info("console should send a alert or message " + uid);
+
+        var query = EntityQueryEnumerator<SupermatterConsoleComponent>();
+        while (query.MoveNext(out var uid, out var comp))
+        {
+            if (comp.MonitoredSupermatter != args.SupermatterUid)
+                continue;
+
+            SendSupermatterAlerts(uid, args);
+        }
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    /// <param name="consoleUid"></param>
+    /// <param name="args"></param>
+    private void SendSupermatterAlerts(EntityUid consoleUid, SupermatterAlertLevelChangedEvent args)
+    {
         var level = args.NewLevel;
         var announce = args.StabilityIncreasing ? level.AnnounceIncreaseToStation : level.AnnounceDecreaseToStation;
         var announcement = args.StabilityIncreasing
@@ -126,7 +136,7 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
 
         if (announce && !string.IsNullOrEmpty(announcement))
         {
-            var station = _station.GetOwningStation(uid);
+            var station = _station.GetOwningStation(consoleUid);
 
             if (station != null)
             {
@@ -145,13 +155,12 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
                 if (!_prototypes.TryIndex(channelId, out var channel))
                     continue;
 
-                _radio.SendRadioMessage(args.SupermatterUid,
+                _radio.SendRadioMessage(consoleUid,
                     message,
                     channel,
-                    args.SupermatterUid);
+                    consoleUid);
             }
         }
-
     }
 
     /// <summary>
