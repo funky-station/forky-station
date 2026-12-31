@@ -1,0 +1,87 @@
+- type: job
+  id: CombativeEngineer
+  name: job-name-CombativeEngineer
+  description: job-description-CombativeEngineer
+  playTimeTracker: JobCombativeEngineer
+  whitelisted: True
+  requirements:
+  - !type:RoleTimeRequirement
+    role: JobEngineer
+    time: 5h
+  - !type:RoleTimeRequirement
+    role: JobSecurityOfficer
+    time: 5h
+  - !type:RoleTimeRequirement
+    role: JobAtmosphericTechnician
+    time: 1h
+  startingGear: CombativeEngineerGear
+  icon: "JobIconCombativeEngineer"
+  supervisors: funky-job-supervisors-commandant
+  guides: [ Security, Engineering ]
+  access:
+  - Security
+  - Brig
+  - Maintenance
+  - Engineering
+  - Cryogenics
+  - Atmospherics
+
+- type: startingGear
+  id: CombativeEngineerGear
+  equipment:
+    jumpsuit: FuClothingUniformSecService
+    outerClothing: ClothingOuterArmorBasic
+    back: ClothingBackpackSatchelSecurity
+    shoes: ClothingShoesBootsJack
+    gloves: ClothingHandsGlovesCombat
+    head: ClothingHeadHatBeretSecurity
+    ears: ClothingHeadsetSecurity
+    id: CombativeEngineerPDA
+    belt: ClothingBeltUtilityEngineering
+    pocket1: WeaponPistolMk58
+    pocket2: Nightstick
+  storage:
+    back:
+    - Flash
+    - MagazinePistol
+    - WarningTapeRollSecurity
+    - Handcuffs
+    - Handcuffs
+- type: chameleonOutfit
+  id: CombativeEngineerChameleonOutfit
+  job: CombativeEngineer
+  hasMindShield: true
+  equipment:
+    head: ClothingHeadHatBeretSecurity
+    mask: ClothingMaskGasSecurity
+    neck: Dinkystar
+    gloves: ClothingHandsGlovesColorBlack
+    jumpsuit: ClothingUniformJumpsuitSec
+    shoes: ClothingShoesBootsJack
+- type: entity
+  parent: BaseSecurityPDA
+  id: CombativeEngineerPDA
+  name: combative engineer PDA
+  description: A security PDA for someone who fixes things under fire.
+  components:
+  - type: Pda
+    id: CombativeEngineerIDcard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-combative_engineer
+  - type: PdaBorderColor
+    borderColor: "#A32D26"
+  - type: Icon
+    state: pda-combative_engineer
+  - type: EntityTableContainerFill
+    containers:
+      preinstalled-program-container: !type:AllSelector
+        children:
+        - id: CrewManifestCartridge
+        - id: NotekeeperCartridge
+        - id: NanoTaskCartridge
+        - id: NewsReaderCartridge
+        - id: AstroNavCartridge
+        - id: PagerCartridge

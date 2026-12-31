@@ -110,6 +110,7 @@
   - SecurityOfficer
   - Detective
   - Warden
+  - CombativeEngineer
 
 - type: department
   id: Service

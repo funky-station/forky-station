@@ -1418,3 +1418,23 @@
     interfaces:
       enum.AgentIDCardUiKey.Key:
         type: AgentIDCardBoundUserInterface
+
+- type: entity
+  parent: IDCardStandard
+  id: CombativeEngineerIDcard
+  name: Combative Engineer ID Card
+  suffix: Combative Engineer
+  components:
+  - type: Sprite
+    sprite: Objects/Misc/id_cards.rsi
+    layers:
+    - state: default
+    - state: stripe_top
+      color: *color-security-top
+    - state: stripe_bottom
+      color: *color-security-bottom
+    - sprite: *icon-rsi
+      offset: *icon-offset
+      state: CombativeEngineer
+  - type: PresetIdCard
+    job: CombativeEngineer

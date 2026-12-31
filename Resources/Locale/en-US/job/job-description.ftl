@@ -16,6 +16,7 @@ job-description-clown = Entertain the crew through elaborate slapstick routines 
 job-description-cmo = Manage the resources and personnel of the Medical department to keep the crew alive.
 job-description-paramedic = Rescue critically injured patients all over the station, sometimes outside too. Stabilize them, give them a ride to the medbay, and get back out there!
 job-description-detective = Investigate crime scenes using forensic tools, ensure that the guilty party is found, and have a couple smokes.
+job-description-CombativeEngineer = Uphold the law, repair the station under fire, and fix security issues on site.
 job-description-doctor = Diagnose and heal crewmembers through medicinal chemicals, advanced medicine, and defibrillators. Make sure the dead don't rot, and that cadavers are in the morgue.
 job-description-engineer = Keep the station's main engine & solars active, optimize the power network, and make emergency repairs using your hardsuit in spaced areas.
 job-description-ertchaplain = Ensure the station crew's last rights are taken care of.
