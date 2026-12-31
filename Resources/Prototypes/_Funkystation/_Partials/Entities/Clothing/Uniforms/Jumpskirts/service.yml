@@ -15,6 +15,14 @@
     sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Service/chef.rsi
 
 - type: entity
+  id: ClothingUniformJumpskirtJanitor
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpskirts/janiskirt_purple.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpskirts/janiskirt_purple.rsi
+
+- type: entity
   id: ClothingUniformJumpskirtLibrarian
   components:
   - type: Sprite

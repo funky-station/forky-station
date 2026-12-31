@@ -146,18 +146,40 @@
 - type: loadoutGroup
   id: JanitorHead
   name: funky-loadout-group-head
+  loadouts: !Clear
+  - FunkyJaniRainHat
 
 - type: loadoutGroup
   id: JanitorJumpsuit
   name: funky-loadout-group-uniform
+  loadouts: !Clear
+  - JanitorJumpsuit
+  - FunkyJaniJumpsuitGreen
+  - FunkyJaniJumpsuitOrange
+  - JanitorJumpskirt
+  - FunkyJaniJumpskirtGreen
+  - FunkyJaniJumpskirtOrange
+  - FunkyJaniOverallsPurple
+  - FunkyJaniOverallsGreen
+  - FunkyJaniOverallsOrange
+  - FunkyJaniOverallSkirtPurple
+  - FunkyJaniOverallSkirtGreen
+  - FunkyJaniOverallSkirtOrange
 
 - type: loadoutGroup
   id: JanitorGloves
   name: funky-loadout-group-gloves
+  loadouts: !Clear
+  - JanitorRubberGloves
+  - FunkyJaniGlovesPurple
+  - FunkyJaniGlovesTeal
+  - FunkyJaniGlovesOrange
 
 - type: loadoutGroup
   id: JanitorOuterClothing
   name: funky-loadout-group-outer-clothing
+  loadouts: !Clear
+  - FunkyJaniRainCoat
 
 - type: loadoutGroup
   id: BotanistHead
