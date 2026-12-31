@@ -1,0 +1,87 @@
+- type: loadout
+  id: FunkyJaniRainHat
+  equipment:
+    head: FunkyClothingHeadRainHat
+
+- type: loadout
+  id: FunkyJaniJumpsuitGreen
+  groupBy: "jumpsuits"
+  equipment:
+    jumpsuit: FunkyClothingJumpsuitGreenJani
+
+- type: loadout
+  id: FunkyJaniJumpsuitOrange
+  groupBy: "jumpsuits"
+  equipment:
+    jumpsuit: FunkyClothingJumpsuitOrangeJani
+
+- type: loadout
+  id: FunkyJaniJumpskirtGreen
+  groupBy: "jumpskirts"
+  equipment:
+    jumpsuit: FunkyClothingJumpskirtGreenJani
+
+- type: loadout
+  id: FunkyJaniJumpskirtOrange
+  groupBy: "jumpskirts"
+  equipment:
+    jumpsuit: FunkyClothingJumpskirtOrangeJani
+
+- type: loadout
+  id: FunkyJaniOverallsPurple
+  groupBy: "overalls"
+  equipment:
+    jumpsuit: FunkyClothingOverallsPurpleJani
+
+- type: loadout
+  id: FunkyJaniOverallsGreen
+  groupBy: "overalls"
+  equipment:
+    jumpsuit: FunkyClothingOverallsGreenJani
+
+- type: loadout
+  id: FunkyJaniOverallsOrange
+  groupBy: "overalls"
+  equipment:
+    jumpsuit: FunkyClothingOverallsOrangeJani
+
+- type: loadout
+  id: FunkyJaniOverallSkirtPurple
+  groupBy: "overallskirts"
+  equipment:
+    jumpsuit: FunkyClothingOverallSkirtPurpleJani
+
+- type: loadout
+  id: FunkyJaniOverallSkirtGreen
+  groupBy: "overallskirts"
+  equipment:
+    jumpsuit: FunkyClothingOverallSkirtGreenJani
+
+- type: loadout
+  id: FunkyJaniOverallSkirtOrange
+  groupBy: "overallskirts"
+  equipment:
+    jumpsuit: FunkyClothingOverallSkirtOrangeJani
+
+- type: loadout
+  id: FunkyJaniRainCoat
+  equipment:
+    outerClothing: FunkyClothingOuterRainCoat
+
+- type: loadout
+  id: FunkyJaniGlovesPurple
+  groupBy: "rubbergloves"
+  equipment:
+    gloves: FunkyClothingHandsGlovesJanitorPurple
+
+- type: loadout
+  id: FunkyJaniGlovesTeal
+  groupBy: "rubbergloves"
+  equipment:
+    gloves: FunkyClothingHandsGlovesJanitorTeal
+
+- type: loadout
+  id: FunkyJaniGlovesOrange
+  groupBy: "rubbergloves"
+  equipment:
+    gloves: FunkyClothingHandsGlovesJanitorOrange
