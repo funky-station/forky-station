@@ -85,3 +85,11 @@
         - id: NewsReaderCartridge
         - id: AstroNavCartridge
         - id: PagerCartridge
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconCombativeEngineer
+  icon:
+    sprite: /Textures/Interface/Misc/job_icons.rsi
+    state: CombativeEngineer
+  jobName: job-name-CombativeEngineer
