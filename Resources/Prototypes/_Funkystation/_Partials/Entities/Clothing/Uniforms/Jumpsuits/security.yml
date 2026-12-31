@@ -1,0 +1,16 @@
+- type: entity
+  id: ClothingUniformJumpsuitPrisoner
+  components:
+  - type: SerialNumber
+    prefix: "Prisoner number: "
+    suffix: " Highly Flammable."
+    startNumber: 11
+    endNumber: 999999
+    toolRequired: Shearing
+    removedText: "The ID number has been cut off the uniform"
+    removalTime: 1
+    removeSound:
+      params:
+        volume: 2
+        rolloffFactor: 2
+      path: /Audio/Items/scissors.ogg

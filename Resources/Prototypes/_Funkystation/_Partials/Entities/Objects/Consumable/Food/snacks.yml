@@ -1,0 +1,58 @@
+- type: entity
+  id: FoodSnackChips
+  components:
+  - type: SerialNumber
+    prefix: "Best by: Oct. "
+    startNumber: 1
+    endNumber: 29
+    suffix: " 2082"
+
+- type: entity
+  id: FoodSnackChocolate
+  components:
+  - type: SerialNumber
+    prefix: "Cuation contains: Theobromine"
+    noNumber: True
+
+- type: entity
+  id: FoodSnackPistachios
+  components:
+  - type: SerialNumber
+    prefix: "Best by: Nov. "
+    startNumber: 1
+    endNumber: 29
+    suffix: " 2087"
+
+- type: entity
+  id: FoodSnackRaisins
+  components:
+  - type: SerialNumber
+    prefix: "Best by: May "
+    startNumber: 1
+    endNumber: 29
+    suffix: " 2090"
+
+- type: entity
+  id: FoodSnackSemki
+  components:
+  - type: SerialNumber
+    prefix: "Best by: Aug. "
+    startNumber: 1
+    endNumber: 29
+    suffix: " 2089"
+
+- type: entity
+  id: FoodSnackSus
+  components:
+  - type: SerialNumber
+    prefix: "Best by: June 15 3018"
+    noNumber: true
+
+- type: entity
+  id: FoodSnackNutribrick
+  components:
+  - type: SerialNumber
+    prefix: "Best by: July "
+    startNumber: 1
+    endNumber: 29
+    suffix: " 3052"

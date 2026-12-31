@@ -1,0 +1,19 @@
+- type: entity
+  id: WeaponSubMachineGunC20r
+  components:
+  - type: SerialNumber
+    prefix: "Manufactured by Waffle Corp SN: WC-"
+    randomRemovedChance: 89
+
+- type: entity
+  id: WeaponSubMachineGunDrozd
+  components:
+  - type: SerialNumber
+
+- type: entity
+  id: WeaponSubMachineGunWt550
+  components:
+  - type: SerialNumber
+    startNumber: 1
+    endNumber: 550
+

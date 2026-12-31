@@ -1,0 +1,21 @@
+- type: entity
+  id: WeaponPistolViper
+  components:
+  - type: SerialNumber
+    removed: true
+
+- type: entity
+  id: WeaponPistolCobra
+  components:
+  - type: SerialNumber
+    removed: true
+
+- type: entity
+  id: WeaponPistolMk58
+  components:
+  - type: SerialNumber
+
+- type: entity
+  id: WeaponPistolN1984
+  components:
+  - type: SerialNumber
