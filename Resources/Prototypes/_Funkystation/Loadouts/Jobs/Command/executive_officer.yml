@@ -1,0 +1,29 @@
+- type: loadout
+  id: FunkyXOJumpsuitCoat
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpsuitXOCoat
+
+- type: loadout
+  id: FunkyXOJumpskirtCoat
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpskirtXOCoat
+
+- type: loadout
+  id: FunkyXOJumpsuitShirt
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpsuitXOShirt
+
+- type: loadout
+  id: FunkyXOJumpskirtShirt
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpskirtXOShirt
+
+- type: loadout
+  id: FunkyXOJumpsuitSweater
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpsuitXOSweater
+
+- type: loadout
+  id: FunkyXOJumpskirtSweater
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpskirtXOSweater

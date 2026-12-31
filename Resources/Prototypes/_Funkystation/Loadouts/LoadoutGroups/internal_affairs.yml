@@ -11,6 +11,12 @@
   loadouts:
   - HoPJumpsuit
   - HoPJumpskirt
+  - FunkyXOJumpsuitCoat
+  - FunkyXOJumpskirtCoat
+  - FunkyXOJumpsuitShirt
+  - FunkyXOJumpskirtShirt
+  - FunkyXOJumpsuitSweater
+  - FunkyXOJumpskirtSweater
 
 # TODO: This has gotta go bro
 - type: loadoutGroup

@@ -26,7 +26,6 @@
   id: FunkyIAAGear
   equipment:
     head: ClothingHeadHatFedoraBrown
-    shoes: ClothingShoesBootsLaceup
     id: IAAWallet
     ears: ClothingHeadsetInternalAffairs
     outerClothing: ClothingOuterCoatTrench

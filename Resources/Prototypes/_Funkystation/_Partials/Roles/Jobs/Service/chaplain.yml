@@ -5,6 +5,7 @@
 - type: startingGear
   id: ChaplainGear
   equipment:
+    shoes: !Remove
     id: ChaplainWallet
     pocket2: PouchGeneric
 

@@ -1,0 +1,23 @@
+- type: entity
+  id: ClothingHeadHelmetHardsuitAtmos
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hardsuits/atmospherics.rsi
+    layers:
+    - state: icon
+    - state: light-overlay
+      visible: false
+      shader: unshaded
+      map: [ "light" ]
+  - type: Clothing
+    clothingVisuals:
+      head:
+      - state: equipped-head
+
+- type: entity
+  id: ClothingHeadHelmetHardsuitMedical
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hardsuits/medical.rsi
+  - type: PointLight
+    color: "#ffdbad"

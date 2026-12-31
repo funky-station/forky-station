@@ -1,0 +1,5 @@
+- type: alert
+  id: Magboots
+  icons: !Clear
+  - sprite: /Textures/_Funkystation/Clothing/Shoes/Boots/magboots.rsi
+    state: icon-on

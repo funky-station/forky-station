@@ -1,0 +1,5 @@
+- type: vendingMachineInventory
+  id: CuraDrobeInventory
+  startingInventory:
+    FunkyClothingUniformBrownSuit: 2
+    FunkyClothingUniformBrownSuitSkirt: 2

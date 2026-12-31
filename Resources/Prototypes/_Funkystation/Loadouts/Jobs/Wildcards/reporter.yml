@@ -1,0 +1,19 @@
+- type: loadout
+  id: FunkyReporterBrosBlazer
+  equipment:
+    jumpsuit: FunkyClothingUniformBrosBlazer
+
+- type: loadout
+  id: FunkyReporterBrosBlazerSkirt
+  equipment:
+    jumpsuit: FunkyClothingUniformBrosBlazerSkirt
+
+- type: loadout
+  id: FunkyReporterJumpskirt
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpskirtReporter
+
+- type: loadout
+  id: FunkyJournalistJumpskirt
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpskirtJournalist

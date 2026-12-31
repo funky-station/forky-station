@@ -1,0 +1,65 @@
+- type: entity
+  parent: [ClothingUniformBase, BaseCommandContraband]
+  id: FunkyClothingUniformJumpsuitXOCoat
+  name: executive officer's coat
+  description: "XO SOP, C3.08: The Executive Officer is not permitted to perform Security duty."
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/hopcoat.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/hopcoat.rsi
+
+- type: entity
+  parent: [ClothingUniformBase, BaseCommandContraband]
+  id: FunkyClothingUniformJumpsuitXOShirt
+  name: executive officer's shirt
+  description: Ian left fur all over your other uniform. Can't wear it now, it'd be embarassing.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/hopshirt.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/hopshirt.rsi
+
+- type: entity
+  parent: [ClothingUniformBase, BaseCommandContraband]
+  id: FunkyClothingUniformJumpsuitXOSweater
+  name: executive officer's sweater
+  description: Who has Nanotrasen's coziest office? You do!
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/hopsweater.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/hopsweater.rsi
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCommandContraband]
+  id: FunkyClothingUniformJumpskirtXOCoat
+  name: executive officer's coat
+  description: "XO SOP, C3.08: The Executive Officer is not permitted to perform Security duty."
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/hopcoat.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/hopcoat.rsi
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCommandContraband]
+  id: FunkyClothingUniformJumpskirtXOShirt
+  name: executive officer's shirt
+  description: Ian left fur all over your other uniform. Can't wear it now, it'd be embarassing.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/hopshirt.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/hopshirt.rsi
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCommandContraband]
+  id: FunkyClothingUniformJumpskirtXOSweater
+  name: executive officer's sweater
+  description: Who has Nanotrasen's coziest office? You do!
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/hopsweater.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/hopsweater.rsi

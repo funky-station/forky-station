@@ -1,0 +1,51 @@
+- type: entity
+  id: ClothingHeadHatHoodBioGeneral
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hoods/Bio/general.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hoods/Bio/general.rsi
+
+- type: entity
+  id: ClothingHeadHatHoodBioJanitor
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hoods/Bio/janitor.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hoods/Bio/janitor.rsi
+
+- type: entity
+  id: ClothingHeadHatHoodBioScientist
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hoods/Bio/scientist.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hoods/Bio/scientist.rsi
+
+- type: entity
+  id: ClothingHeadHatHoodBioSecurity
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hoods/Bio/security.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hoods/Bio/security.rsi
+
+- type: entity
+  id: ClothingHeadHatHoodRad
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hoods/rad.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hoods/rad.rsi
+
+- type: entity
+  id: ClothingHeadHatHoodWinterHOP
+  name: executive officer's winter coat hood
+
+- type: entity
+  id: ClothingHeadHatHoodWinterQM
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hoods/Coat/hoodqm.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hoods/Coat/hoodqm.rsi

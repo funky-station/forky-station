@@ -1,0 +1,12 @@
+- type: entity
+  parent: [ClothingOuterStorageFoldableBase, TemperatureProtectionMinimal]
+  id: FunkyClothingOuterQMWindbreaker
+  name: quartermaster's classic windbreaker
+  description: For increasing quarterly productivity by 0.3%, Nanotrasen has awarded you this distinguished windbreaker to set you apart from the common drones. You're a Quartermaster, after all.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Coats/qm_windbreaker.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Coats/qm_windbreaker.rsi
+  - type: Item
+    size: Normal

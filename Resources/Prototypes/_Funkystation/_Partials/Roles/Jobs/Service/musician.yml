@@ -1,6 +1,7 @@
 - type: startingGear
   id: MusicianGear
   equipment:
+    shoes: !Remove
     id: MusicianWallet
     pocket2: PouchGeneric
 

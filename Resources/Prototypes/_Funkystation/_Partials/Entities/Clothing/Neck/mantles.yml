@@ -1,0 +1,17 @@
+- type: entity
+  id: ClothingNeckMantleHOP
+  name: executive officer's mantle
+  description: A good XO knows that paper pushing is only half the job... petting your dog and looking fashionable is the other half.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Neck/mantles/hopmantle.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Neck/mantles/hopmantle.rsi
+
+- type: entity
+  id: ClothingNeckMantleQM
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Neck/mantles/qmmantle.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Neck/mantles/qmmantle.rsi

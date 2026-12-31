@@ -12,6 +12,7 @@
     - id: ClothingNeckGoldmedal
     - id: FunkyLockerMasterKey
     - id: XOIDCard
+    - id: FunkyClothingOuterHardsuitBasic
 
 - type: entity
   id: LockerExecutiveOfficerFilled

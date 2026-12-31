@@ -13,6 +13,7 @@
   - CaptainNeck
   - CaptainJumpsuit
   - CaptainOuterClothing
+  - FunkyCaptainShoes
   - AssistiveItems
   - Survival
   - Trinkets
@@ -47,6 +48,7 @@
   - FunkyEyewearDefaultLowerClass
   - BartenderJumpsuit
   - BartenderOuterClothing
+  - FunkyGenericShoes
   - FunkyPager
   - AssistiveItems
   - Survival
@@ -61,6 +63,7 @@
   - GroupTankHarness
   - FunkyEyewearDefaultLowerClass
   - BartenderJumpsuit
+  - FunkyGenericShoes
   - FunkyPager
   - AssistiveItems
   - Survival
@@ -77,6 +80,7 @@
   - ChefMask
   - ChefJumpsuit
   - ChefOuterClothing
+  - FunkyGenericShoes
   - FunkyPager
   - AssistiveItems
   - Survival
@@ -90,6 +94,7 @@
   - GroupTankHarness
   - FunkyEyewearDefaultLowerClass
   - LibrarianJumpsuit
+  - FunkyGenericShoes
   - FunkyPager
   - AssistiveItems
   - Survival
@@ -104,6 +109,7 @@
   - FunkyEyewearDefaultMiddleClass
   - LawyerNeck
   - LawyerJumpsuit
+  - FunkyGenericShoes
   - FunkyPager
   - AssistiveItems
   - Survival
@@ -121,6 +127,7 @@
   - ChaplainNeck
   - ChaplainJumpsuit
   - ChaplainOuterClothing
+  - FunkyGenericShoes
   - FunkyPager
   - ChaplainBible
   - AssistiveItems
@@ -138,6 +145,7 @@
   - JanitorJumpsuit
   - JanitorOuterClothing
   - JanitorGloves
+  - FunkyJanitorShoes
   - FunkyPager
   - AssistiveItems
   - Survival
@@ -155,6 +163,7 @@
   - BotanistJumpsuit
   - BotanistBackpack
   - BotanistOuterClothing
+  - FunkyGenericShoes
   - FunkyPager
   - AssistiveItems
   - Survival
@@ -204,6 +213,7 @@
   - FunkyEyewearDefaultMiddleClass
   - MusicianJumpsuit
   - MusicianOuterClothing
+  - FunkyGenericShoes
   - FunkyPager
   - Instruments
   - AssistiveItems
@@ -410,6 +420,7 @@
   - FunkyEyewearDefaultUpperClass
   - SecurityCadetJumpsuit
   - SecurityBackpack
+  - SecurityShoes
   - FunkyPager
   - AssistiveItems
   - SurvivalSecurity
@@ -426,6 +437,7 @@
   - FunkyEyewearDefaultMiddleClass
   - ReporterJumpsuit
   - ReporterOuterClothing
+  - FunkyGenericShoes
   - FunkyPager
   - AssistiveItems
   - Survival

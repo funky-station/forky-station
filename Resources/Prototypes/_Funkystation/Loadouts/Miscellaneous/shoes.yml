@@ -1,0 +1,69 @@
+- type: loadout
+  id: FunkyLaceupShoes
+  equipment:
+    shoes: ClothingShoesBootsLaceup
+
+- type: loadout
+  id: FunkySandals
+  equipment:
+    shoes: ClothingShoesTourist
+
+- type: loadout
+  id: FunkyYakuzaShoes
+  equipment:
+    shoes: ClothingShoesDameDane
+
+- type: loadout
+  id: FunkyBrownCowboyBoots
+  equipment:
+    shoes: ClothingShoesBootsCowboyBrown
+
+- type: loadout
+  id: FunkyWhiteCowboyBoots
+  equipment:
+    shoes: ClothingShoesBootsCowboyWhite
+
+- type: loadout
+  id: FunkyBlackCowboyBoots
+  equipment:
+    shoes: ClothingShoesBootsCowboyBlack
+
+- type: loadout
+  id: FunkyFlippers
+  equipment:
+    shoes: ClothingShoesFlippers
+
+- type: loadout
+  id: FunkySlippers
+  equipment:
+    shoes: ClothingShoesSlippers
+
+- type: loadout
+  id: FunkyDuckSlippers
+  equipment:
+    shoes: ClothingShoeSlippersDuck
+
+- type: loadout
+  id: FunkyLizardSlippers
+  equipment:
+    shoes: ClothingShoeSlippersLizard
+
+- type: loadout
+  id: FunkyGaloshes
+  equipment:
+    shoes: ClothingShoesGaloshes
+
+- type: loadout
+  id: FunkyBlueGaloshes
+  equipment:
+    shoes: FunkyClothingShoesBlueGaloshes
+
+- type: loadout
+  id: FunkyOrangeGaloshes
+  equipment:
+    shoes: FunkyClothingShoesOrangeGaloshes
+
+- type: loadout
+  id: FunkyPurpleGaloshes
+  equipment:
+    shoes: FunkyClothingShoesPurpleGaloshes

@@ -8,6 +8,7 @@
 - type: startingGear
   id: ReporterGear
   equipment:
+    shoes: !Remove
     id: ReporterWallet
     ears: ClothingHeadsetGrey
     pocket2: PouchGeneric

@@ -70,7 +70,6 @@
 - type: startingGear
   id: FunkyXOGear
   equipment:
-    shoes: ClothingShoesColorBrown
     id: XOPDA
     gloves: ClothingHandsGlovesHop
     ears: ClothingHeadsetAltCommand

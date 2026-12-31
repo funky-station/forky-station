@@ -1,0 +1,34 @@
+- type: loadout
+  id: FunkyBartenderJumpsuitStingray
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpsuitStingray
+
+- type: loadout
+  id: FunkyBartenderJumpskirtStingray
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpskirtStingray
+
+- type: loadout
+  id: FunkyBartenderNightclubSuit
+  equipment:
+    jumpsuit: FunkyClothingUniformNightclubSuit
+
+- type: loadout
+  id: FunkyBartenderNightclubSuitSkirt
+  equipment:
+    jumpsuit: FunkyClothingUniformNightclubSuitSkirt
+
+- type: loadout
+  id: FunkyBartenderSeniorBartender
+  equipment:
+    jumpsuit: FunkyClothingUniformSeniorBartender
+
+- type: loadout
+  id: FunkyBartenderSeniorBartenderSkirt
+  equipment:
+    jumpsuit: FunkyClothingUniformSeniorBartenderSkirt
+
+- type: loadout
+  id: FunkyBartenderJumpskirtPurple
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpskirtBartenderPurple

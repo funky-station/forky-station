@@ -1,0 +1,8 @@
+- type: entity
+  id: ClothingUniformJumpskirtHoP
+  name: executive officer's jumpskirt
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Command/hop.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Command/hop.rsi
