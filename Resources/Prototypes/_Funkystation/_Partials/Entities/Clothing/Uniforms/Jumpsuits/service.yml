@@ -5,8 +5,8 @@
     sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/bartender.rsi
   - type: Clothing
     sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/bartender.rsi
-  - !Remove type: Foldable
-  - !Remove type: FoldableClothing
+  - type: !Remove Foldable
+  - type: !Remove FoldableClothing
 
 - type: entity
   id: ClothingUniformJumpsuitBartenderPurple

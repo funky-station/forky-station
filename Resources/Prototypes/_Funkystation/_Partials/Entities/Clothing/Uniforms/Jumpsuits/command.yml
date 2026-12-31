@@ -6,5 +6,5 @@
     sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Command/hop.rsi
   - type: Clothing
     sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Command/hop.rsi
-  - !Remove type: Foldable
-  - !Remove type: FoldableClothing
+  - type: !Remove Foldable
+  - type: !Remove FoldableClothing

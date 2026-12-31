@@ -13,8 +13,8 @@
     sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Cargo/qmturtle.rsi
   - type: Clothing
     sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Cargo/qmturtle.rsi
-  - !Remove type: Foldable
-  - !Remove type: FoldableClothing
+  - type: !Remove Foldable
+  - type: !Remove FoldableClothing
 
 - type: entity
   id: ClothingUniformJumpsuitQMFormal

@@ -5,5 +5,5 @@
     sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Science/roboticist.rsi
   - type: Clothing
     sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Science/roboticist.rsi
-  - !Remove type: Foldable
-  - !Remove type: FoldableClothing
+  - type: !Remove Foldable
+  - type: !Remove FoldableClothing
