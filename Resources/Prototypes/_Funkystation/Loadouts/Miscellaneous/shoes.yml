@@ -1,69 +1,83 @@
 - type: loadout
   id: FunkyLaceupShoes
+  groupBy: "shoes"
   equipment:
     shoes: ClothingShoesBootsLaceup
 
 - type: loadout
   id: FunkySandals
+  groupBy: "shoes"
   equipment:
     shoes: ClothingShoesTourist
 
 - type: loadout
   id: FunkyYakuzaShoes
+  groupBy: "shoes"
   equipment:
     shoes: ClothingShoesDameDane
 
 - type: loadout
   id: FunkyBrownCowboyBoots
+  groupBy: "cowboy"
   equipment:
     shoes: ClothingShoesBootsCowboyBrown
 
 - type: loadout
   id: FunkyWhiteCowboyBoots
+  groupBy: "cowboy"
   equipment:
     shoes: ClothingShoesBootsCowboyWhite
 
 - type: loadout
   id: FunkyBlackCowboyBoots
+  groupBy: "cowboy"
   equipment:
     shoes: ClothingShoesBootsCowboyBlack
 
 - type: loadout
   id: FunkyFlippers
+  groupBy: "slippers"
   equipment:
     shoes: ClothingShoesFlippers
 
 - type: loadout
   id: FunkySlippers
+  groupBy: "slippers"
   equipment:
     shoes: ClothingShoesSlippers
 
 - type: loadout
   id: FunkyDuckSlippers
+  groupBy: "slippers"
   equipment:
     shoes: ClothingShoeSlippersDuck
 
 - type: loadout
   id: FunkyLizardSlippers
+  groupBy: "slippers"
   equipment:
     shoes: ClothingShoeSlippersLizard
 
 - type: loadout
   id: FunkyGaloshes
+  groupBy: "galoshes"
   equipment:
     shoes: ClothingShoesGaloshes
 
 - type: loadout
   id: FunkyBlueGaloshes
+  groupBy: "galoshes"
   equipment:
     shoes: FunkyClothingShoesBlueGaloshes
 
 - type: loadout
   id: FunkyOrangeGaloshes
+  groupBy: "galoshes"
   equipment:
     shoes: FunkyClothingShoesOrangeGaloshes
 
 - type: loadout
   id: FunkyPurpleGaloshes
+  groupBy: "galoshes"
   equipment:
     shoes: FunkyClothingShoesPurpleGaloshes

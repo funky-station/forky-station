@@ -1,8 +1,19 @@
 - type: entity
   parent: [ClothingUniformBase, BaseCommandContraband]
+  id: FunkyClothingUniformJumpsuitXO
+  name: executive officer's jumpsuit
+  description: Rather bland and inoffensive. Perfect for vanishing off the face of the universe.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Command/hop.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Command/hop.rsi
+
+- type: entity
+  parent: [ClothingUniformBase, BaseCommandContraband]
   id: FunkyClothingUniformJumpsuitXOCoat
   name: executive officer's coat
-  description: "XO SOP, C3.08: The Executive Officer is not permitted to perform Security duty."
+  description: A large and imposing great-coat designed to remind everyone that you're in charge. Excepting the Captain, of course.
   components:
   - type: Sprite
     sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/hopcoat.rsi
@@ -33,9 +44,20 @@
 
 - type: entity
   parent: [ClothingUniformSkirtBase, BaseCommandContraband]
+  id: FunkyClothingUniformJumpskirtXO
+  name: executive officer's jumpskirt
+  description: Rather bland and inoffensive. Perfect for vanishing off the face of the universe.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Command/hop.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Command/hop.rsi
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCommandContraband]
   id: FunkyClothingUniformJumpskirtXOCoat
   name: executive officer's coat
-  description: "XO SOP, C3.08: The Executive Officer is not permitted to perform Security duty."
+  description: A large and imposing great-coat designed to remind everyone that you're in charge. Excepting the Captain, of course.
   components:
   - type: Sprite
     sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/hopcoat.rsi

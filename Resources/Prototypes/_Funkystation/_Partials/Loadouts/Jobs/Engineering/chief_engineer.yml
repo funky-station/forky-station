@@ -1,5 +1,9 @@
-# TODO: Delete this file when CE cloak/mantle is removed
+# TODO: Delete this when CE cloak/mantle is removed
 
 - type: loadout
   id: ChiefEngineerMantle
   effects: !Remove
+
+- type: loadout
+  id: BrownShoes
+  groupBy: "shoes"

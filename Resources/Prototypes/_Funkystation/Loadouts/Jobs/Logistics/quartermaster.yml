@@ -24,8 +24,3 @@
   id: FunkyQMMilitarySuit
   equipment:
     jumpsuit: FunkyClothingUniformJumpsuitQMMilitary
-
-- type: loadout
-  id: FunkyQMClassicWindbreaker
-  equipment:
-    outerClothing: FunkyClothingOuterQMWindbreaker

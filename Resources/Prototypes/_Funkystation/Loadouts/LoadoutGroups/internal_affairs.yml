@@ -9,23 +9,14 @@
   id: FunkyXOUniform
   name: funky-loadout-group-uniform
   loadouts:
-  - HoPJumpsuit
-  - HoPJumpskirt
+  - FunkyXOJumpsuit
+  - FunkyXOJumpskirt
   - FunkyXOJumpsuitCoat
   - FunkyXOJumpskirtCoat
   - FunkyXOJumpsuitShirt
   - FunkyXOJumpskirtShirt
   - FunkyXOJumpsuitSweater
   - FunkyXOJumpskirtSweater
-
-# TODO: This has gotta go bro
-- type: loadoutGroup
-  id: FunkyXONeck
-  name: funky-loadout-group-neckwear
-  minLimit: 0
-  loadouts:
-  - HoPCloak
-  - HoPMantle
 
 - type: loadoutGroup
   id: FunkyXOBackpack
