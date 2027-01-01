@@ -1,0 +1,675 @@
+- type: entity
+  name: Liquid Tank Spawner
+  id: RandomTankSpawner
+  parent: MarkerBase
+  suffix: 50
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Structures/Storage/tanks.rsi
+      state: rainbow_tank
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomFuelTank
+      prob: 0.5
+
+- type: entity
+  name: Liquid Tank Spawner
+  id: RandomTankSpawner100
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Structures/Storage/tanks.rsi
+      state: rainbow_tank
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomFuelTank
+
+- type: entity
+  name: Maint Locker Spawner
+  id: MaintLockerSpawner50
+  parent: MarkerBase
+  suffix: 50
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Structures/Storage/closet.rsi # Funky
+      state: generic_icon
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintLocker50
+      prob: 0.5
+
+- type: entity
+  name: Random Maint Locker Spawner
+  id: RandomMaintLockerSpawner50
+  parent: MarkerBase
+  suffix: 50
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Structures/Storage/closet.rsi # Funky
+      state: rainbow_locker
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintLockerRandom
+      prob: 0.5
+
+- type: entity
+  name: Random Maint Locker Spawner
+  id: RandomMaintLockerSpawner100
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Structures/Storage/closet.rsi # Funky
+      state: rainbow_locker
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintLockerRandom
+
+- type: entity
+  id: ToolboxMechanicalMaints
+  name: mechanical toolbox
+  suffix: Maints
+  parent: ToolboxMechanical
+  components:
+  - type: StorageFill
+    contents:
+    - id: CrowbarOrange
+      prob: 0.8
+    - id: Wrench
+      prob: 0.7
+    - id: Welder
+      prob: 0.5
+    - id: Wirecutter
+      prob: 0.6
+    - id: Screwdriver
+      prob: 0.6
+    - id: FlashlightLantern
+      prob: 0.2
+    - id: ClothingHeadHatHardhatBlue
+      prob: 0.2
+      orGroup: mainttoolboxhats
+    - id: ClothingHeadHatCone
+      prob: 0.2
+      orGroup: mainttoolboxhats
+    - id: HandheldGPSBasic
+      prob: 0.2
+    - id: DrinkSpaceGlue
+      prob: 0.05
+    - id: RadioHandheld
+      prob: 0.2
+    - id: SheetSteel10
+      prob: 0.1
+      orGroup: mainttoolboxdrink
+    - id: DrinkBeerCan
+      prob: 0.02
+      orGroup: mainttoolboxdrink
+    - id: DrinkSpaceMountainWindCan
+      prob: 0.05
+      orGroup: mainttoolboxdrink
+    - id: FoodSnackRaisins
+      prob: 0.05
+      orGroup: mainttoolboxsnack
+    - id: FoodSnackSemki
+      prob: 0.05
+      orGroup: mainttoolboxsnack
+    - id: FoodSnackCnDs
+      prob: 0.05
+      orGroup: mainttoolboxsnack
+
+- type: entity
+  id: ToolboxElectricalMaints
+  name: electrical toolbox
+  suffix: Maints
+  parent: ToolboxElectrical
+  components:
+  - type: StorageFill
+    contents:
+    - id: CrowbarOrange
+      prob: 0.8
+    - id: CableMVStack10
+      prob: 0.5
+    - id: CableApcStack10
+      prob: 0.5
+    - id: Wirecutter
+      prob: 0.6
+    - id: Screwdriver
+      prob: 0.6
+    - id: FlashlightLantern
+      prob: 0.2
+    - id: trayScanner
+      prob: 0.2
+    - id: ClothingHandsGlovesColorYellowBudget
+      prob: 0.1
+      orGroup: mainttoolboxgloves
+    - id: ClothingHandsGlovesFingerlessInsulated
+      prob: 0.1
+      orGroup: mainttoolboxgloves
+    - id: ClothingHandsGlovesColorYellow
+      prob: 0.05
+      orGroup: mainttoolboxgloves
+    - id: DrinkSpaceGlue
+      prob: 0.05
+    - id: RadioHandheld
+      prob: 0.2
+    - id: SheetSteel10
+      prob: 0.1
+      orGroup: mainttoolboxdrink
+    - id: DrinkBeerCan
+      prob: 0.02
+      orGroup: mainttoolboxdrink
+    - id: DrinkSpaceMountainWindCan
+      prob: 0.05
+      orGroup: mainttoolboxdrink
+    - id: FoodSnackRaisins
+      prob: 0.05
+      orGroup: mainttoolboxsnack
+    - id: FoodSnackSemki
+      prob: 0.05
+      orGroup: mainttoolboxsnack
+    - id: FoodSnackCnDs
+      prob: 0.05
+      orGroup: mainttoolboxsnack
+
+- type: entity
+  name: Random Toolbox Spawner
+  id: RandomToolboxSpawner50
+  parent: MarkerBase
+  suffix: 50
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Tools/rainbow_toolbox.rsi
+      state: rainbow_toolbox
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomToolbox
+      prob: 0.5
+
+- type: entity
+  name: Random Toolbox Spawner
+  id: RandomToolboxSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Tools/rainbow_toolbox.rsi
+      state: rainbow_toolbox
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomToolbox
+
+- type: entity
+  name: Random Crowbar Spawner
+  id: RandomCrowbarSpawner
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Tools/cutecrowbar.rsi
+      state: rainbow_crowbar
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: CrowbarRandom
+
+- type: entityTable
+  id: CigPackTable
+  table: !type:GroupSelector
+    children:
+    - id: CigPackGreen
+    - id: CigPackMixed
+    - id: CigPackBlue
+    - id: CigPackRed
+    - id: CigPackBlack
+
+- type: entity
+  name: Random Cig Pack Spawner
+  id: RandomCigPackSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Consumable/Smokeables/Cigarettes/Packs/red.rsi
+      state: random
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: CigPackTable
+
+- type: entityTable
+  id: MaintenanceGlasswareTable
+  table: !type:GroupSelector
+    children:
+    - id: ChemistryEmptyVial
+    - id: Beaker
+    - id: LargeBeaker
+    - id: DrinkShotGlass
+    - id: DrinkGlass
+    - id: ChemistryEmptyBottle01
+    - id: DrinkBottleAle
+      weight: 0.2
+    - id: DrinkBottleTequila
+      weight: 0.2
+    - id: DrinkBottleRum
+      weight: 0.2
+    - id: DrinkBottleGildlager
+      weight: 0.2
+    - id: DrinkBottleGin
+      weight: 0.2
+    - id: DrinkBottleAlcoClear
+      weight: 0.2
+    - id: DrinkBottleWhiskey
+      weight: 0.2
+    - id: DrinkBottlePatron
+      weight: 0.2
+    - id: DrinkBottleVodka
+      weight: 0.2
+
+- type: entity
+  name: Random Maints Glassware Spawner
+  id: RandomMaintsGlasswareSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Specific/Chemistry/beaker_large.rsi
+      state: random
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintenanceGlasswareTable
+
+- type: entityTable
+  id: TowelTable
+  table: !type:GroupSelector
+    children:
+    - id: TowelColorWhite
+      weight: 20
+    - id: TowelColorNT
+
+- type: entity
+  name: Random Towel Spawner
+  id: RandomTowelSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Clothing/Multiple/towel.rsi
+      state: random
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: TowelTable
+
+- type: entityTable
+  id: WaterGunTable
+  table: !type:GroupSelector
+    children:
+      - id: WeaponWaterPistol
+        weight: 10
+      - id: WeaponWaterBlaster
+        weight: 5
+      - id: WeaponWaterBlasterSuper
+
+- type: entity
+  name: Random Water Gun Spawner
+  id: RandomWaterGunSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+    - type: Sprite
+      layers:
+        - state: red
+        - sprite: Objects/Weapons/Guns/Pistols/soaker.rsi
+          state: random
+    - type: EntityTableSpawner
+      offset: 0
+      table: !type:NestedSelector
+        tableId: WaterGunTable
+
+- type: entityTable
+  id: RandomContainerTable
+  table: !type:GroupSelector
+    children:
+    - id: DrinkFlaskBar
+    - id: DrinkWaterCup
+    - id: CustomDrinkJug
+      weight: 0.25
+    - id: Jug
+      weight: 0.25
+    - !type:NestedSelector
+      tableId: MaintenanceGlasswareTable
+
+- type: entity
+  name: Random Container Spawner
+  id: RandomContainerTable
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Consumable/Drinks/generic_jug.rsi
+      state: random
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomContainerTable
+
+- type: entity
+  name: Random Chem Bottle Spawner
+  id: RandomChemBottleSpawner
+  parent: MarkerBase
+  suffix: ALLMEDS
+  placement:
+    mode: SnapgridCenter
+  components:
+    - type: Sprite
+      layers:
+        - state: red
+        - sprite: Objects/Specific/Chemistry/bottle.rsi
+          state: bottle-1
+    - type: EntityTableSpawner
+      offset: 0
+      table: !type:NestedSelector
+        tableId: AllMedicineReagentBottlesTable
+
+- type: entity
+  name: Random Common Maints Chem Spawner
+  id: RandomMaintsChemCommonSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/bleach.rsi
+      state: random_common
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintenanceChemLootCommonTable
+
+- type: entityTable
+  id: MaintenanceChemLootCommonTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerDrainCleaner
+    - id: ReagentContainerWashingSoda
+    - id: ReagentContainerMouthwash
+    - id: ReagentContainerFluorideToothpaste
+    - id: ReagentContainerColdMedicine
+    - id: ReagentContainerNailPolishRemover
+      weight: 2
+    - id: ReagentContainerCalamineLotion
+      weight: 2
+    - id: ReagentContainerDeodorant
+      weight: 2
+    - id: ReagentContainerSilicaPacket
+      weight: 2
+    - id: ReagentContainerChloraseptic
+      weight: 2
+    - id: BoxAntacid
+      weight: 2
+
+- type: entity
+  name: Random Uncommon Maints Chem Spawner
+  id: RandomMaintsChemUncommonSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/bleach.rsi
+      state: random_uncommon
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintenanceChemLootUncommonTable
+
+- type: entityTable
+  id: MaintenanceChemLootUncommonTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerBleach
+    - id: ReagentContainerPoolChlorine
+    - id: ReagentContainerBathSalts
+    - id: BoxMothballs
+    - id: OldThermometer
+
+- type: entity
+  name: Random Rare Maints Chem Spawner
+  id: RandomMaintsChemRareSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/bleach.rsi
+      state: random_rare
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintenanceChemLootRareTable
+
+- type: entityTable
+  id: MaintenanceChemLootRareTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerDentalAmalgam
+    - id: BoxIodineSwabs
+    - id: BoxSleepGummies
+    - id: SpecimenJar
+
+- type: entityTable
+  id: MaintenanceChemGeneralTable
+  table: !type:GroupSelector
+    children:
+    - !type:NestedSelector
+      weight: 1
+      tableId: MaintenanceChemLootCommonTable
+    - !type:NestedSelector
+      weight: 0.5
+      tableId: MaintenanceChemLootUncommonTable
+    - !type:NestedSelector
+      weight: 0.2
+      tableId: MaintenanceChemLootRareTable
+
+- type: entity
+  name: Random Cleaning Supply Spawner
+  id: RandomCleaningSupplySpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/bleach.rsi
+      state: icon
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomCleaningSupplyTable
+
+- type: entityTable
+  id: RandomCleaningSupplyTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerDrainCleaner
+    - id: ReagentContainerWashingSoda
+    - id: ReagentContainerPoolChlorine
+    - id: ReagentContainerBleach
+
+- type: entity
+  name: Random Maints Med Spawner
+  id: RandomMaintsMedsSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Specific/Medical/medical.rsi
+      state: gauze
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: MaintenanceMedsTable
+
+- type: entityTable
+  id: MaintenanceMedsTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerChloraseptic
+    - id: BoxAntacid
+    - id: OldThermometer
+      weight: 0.2
+    - !type:GroupSelector
+      children:
+      - id: BoxIodineSwabs
+        weight: 0.2
+      - id: IodineSwab
+        amount: !type:RangeNumberSelector
+          range: 1, 2
+    - !type:GroupSelector
+      children:
+      - id: BoxSleepGummies
+        weight: 0.2
+      - id: FoodSleepGummies
+        amount: !type:RangeNumberSelector
+          range: 1, 3
+    - id: Ointment1
+      amount: !type:RangeNumberSelector
+        range: 1, 2
+    - id: ReagentContainerCalamineLotion
+      amount: !type:RangeNumberSelector
+        range: 1, 2
+    - id: Brutepack1
+      amount: !type:RangeNumberSelector
+        range: 1, 2
+    - id: Gauze1
+      amount: !type:RangeNumberSelector
+        range: 2, 3
+
+- type: entity
+  name: Random Personal Hygiene Product Spawner
+  id: RandomPersonalHygieneProductSpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/mouthwash.rsi
+      state: icon
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomPersonalHygieneProductTable
+
+- type: entityTable
+  id: RandomPersonalHygieneProductTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerMouthwash
+    - id: ReagentContainerFluorideToothpaste
+    - id: ReagentContainerDeodorant
+    - id: ReagentContainerNailPolishRemover
+    - id: ReagentContainerBathSalts
+      weight: 0.5
+
+- type: entity
+  name: Random Laundry Supply Spawner
+  id: RandomLaundrySupplySpawner
+  parent: MarkerBase
+  suffix: 100
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _Funkystation/Objects/Misc/Maintschem/washing_soda.rsi
+      state: icon
+  - type: EntityTableSpawner
+    offset: 0
+    table: !type:NestedSelector
+      tableId: RandomLaundrySupplyTable
+
+- type: entityTable
+  id: RandomLaundrySupplyTable
+  table: !type:GroupSelector
+    children:
+    - id: ReagentContainerBleach
+    - id: ReagentContainerWashingSoda
+    - id: LaundryBag
+    - id: BoxMothballs
+      weight: 0.5
+    - id: ReagentContainerBleach
+      weight: 0.5
