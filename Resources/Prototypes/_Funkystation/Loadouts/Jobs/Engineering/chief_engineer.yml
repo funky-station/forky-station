@@ -8,7 +8,7 @@
 - type: loadout
   id: FunkyChiefEngineerJumpsuit
   equipment:
-    jumpsuit: FunkyClothingUniformJumpsuitCE
+    jumpsuit: ClothingUniformJumpsuitChiefEngineer
 
 - type: loadout
   id: FunkyChiefEngineerOveralls
