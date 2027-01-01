@@ -1,0 +1,15 @@
+- type: entity
+  name: Foam Force Astro Ace
+  id: WeaponRifleFoam
+  description: A premium foam rifle of the highest quality. Its plastic feels rugged, and its mechanisms sturdy.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Fun/Foam/foam_rifle.rsi
+  - type: Clothing
+    sprite: _Funkystation/Objects/Fun/Foam/foam_rifle.rsi
+  - type: Item
+    sprite: _Funkystation/Objects/Fun/Foam/foam_rifle.rsi
+    size: Normal
+    shape:
+    - 0,0,3,0
+  - type: PumpAction # make the shotgun actually behave like one

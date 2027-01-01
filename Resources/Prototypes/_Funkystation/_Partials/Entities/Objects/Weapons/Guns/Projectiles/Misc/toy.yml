@@ -1,0 +1,7 @@
+- type: entity
+  id: BulletFoam
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Fun/Foam/foam_dart.rsi/
+    layers:
+    - state: foamdart
