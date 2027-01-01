@@ -1,0 +1,40 @@
+- type: entity
+  parent: BasePaper
+  id: FunkyTimecard
+  name: timecard
+  description: A stiff ticket of paper. Insert it into the punch clock at your workplace to clock in or out.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/punch_card.rsi
+    state: icon
+  - type: Item
+    sprite: _Funkystation/Objects/Misc/bureaucracy.rsi
+  - type: Timecard
+  - type: Tag
+    tags:
+    - Document
+    - FunkyTimecard
+    - Paper
+  - type: Paper
+  - type: PaperLabelType
+  - type: ActivatableUI
+    key: enum.PaperUiKey.Key
+    requiresComplex: false
+  - type: UserInterface
+    interfaces:
+      enum.PaperUiKey.Key:
+        type: PaperBoundUserInterface
+  - type: PaperVisuals
+    backgroundImagePath: "/Textures/Interface/Paper/paper_background_default.svg.96dpi.png"
+    backgroundModulate: "#f1ebdb"
+    backgroundPatchMargin: 16.0, 16.0, 16.0, 16.0
+    contentImagePath: "/Textures/Interface/Paper/paper_content_lined.svg.96dpi.png"
+    contentImageModulate: "#f1ebdb"
+    contentMargin: 16.0, 16.0, 16.0, 16.0
+    maxWritableArea: 260.0, 400.0
+  - type: EmitSoundOnPickup
+    sound: /Audio/_Funkystation/Items/Handling/paper_pickup.ogg
+  - type: EmitSoundOnDrop
+    sound: /Audio/_Funkystation/Items/Handling/paper_drop.ogg
+  - type: EmitSoundOnLand
+    sound: /Audio/_Funkystation/Items/Handling/paper_drop.ogg

@@ -85,6 +85,7 @@
       state: generic_panel_open
   - type: AccessReader
     access: [[ "HospitalityDirector" ]]
+  - type: LightingConsole
   - type: CommunicationsConsole
     title: comms-console-announcement-title-service
     color: "#88be14"

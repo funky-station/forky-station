@@ -1,0 +1,35 @@
+- type: lightingMode
+  id: FunkyLightingMorning
+  name: funky-lighting-morning
+  key: funky-lighting-morning-key
+  order: 0
+  emergencyOnly: true
+  keyColor: "#ffb066"
+
+- type: lightingMode
+  id: FunkyLightingDay # untouched
+  name: funky-lighting-day
+  key: funky-lighting-day-key
+  order: 1
+  keyColor: "#ffe4ce"
+
+- type: lightingMode
+  id: FunkyLightingEvening
+  name: funky-lighting-evening
+  key: funky-lighting-evening-key
+  order: 2
+  tint: "#ff9c5a"
+  energy: 0.75
+  powerUse: 0.7
+  keyColor: "#ff8c4a"
+
+- type: lightingMode
+  id: FunkyLightingNight
+  name: funky-lighting-night
+  key: funky-lighting-night-key
+  order: 3
+  tint: "#8ca4ff"
+  energy: 0.4
+  radius: 0.8
+  powerUse: 0.4
+  keyColor: "#8ca4ff"

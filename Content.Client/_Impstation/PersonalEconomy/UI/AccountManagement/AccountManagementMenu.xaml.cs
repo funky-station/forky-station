@@ -49,6 +49,7 @@ public sealed partial class AccountManagementMenu : FancyWindow
 
         ToggleStatusButton.OnPressed += _ => ToggleStatus();
         SetPayButton.OnPressed += _ => SetSalary();
+        HourlyButton.OnPressed += _ => ToggleHourly(); // funky
         GrantBonusButton.OnPressed += _ => GrantBonus();
 
         AccountsTabButton.OnPressed += _ => ShowDepartments(false);
@@ -316,6 +317,8 @@ public sealed partial class AccountManagementMenu : FancyWindow
 
     private void ShowDetail(BankAccountComponent? comp)
     {
+        UpdateHourly(comp); // funky
+
         var has = comp != null;
         ToggleStatusButton.Disabled = !has;
         SetPayButton.Disabled = !has;

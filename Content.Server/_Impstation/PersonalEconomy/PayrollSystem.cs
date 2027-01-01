@@ -103,13 +103,17 @@ public sealed partial class PayrollSystem : EntitySystem
             if (comp.Salary <= 0)
                 continue;
 
+            // funky, people with timecards only get paid for time on the clock
+            if (TryPayHourly(station, (uid, comp)))
+                continue;
+
             if (ShouldWithhold(station.Owner, comp, out var reason))
             {
                 _banking.LogWithheld(comp.AccountNumber, reason);
                 continue;
             }
 
-            _banking.TryMakeTransaction(station.Comp.StationAccount, comp.AccountNumber, comp.Salary, Loc.GetString("nanobank-salary-reason"));
+            _banking.TryMakeTransaction(station.Comp.StationAccount, comp.AccountNumber, comp.Salary, GetSalaryReason(station, comp)); // funky, was always salary
         }
     }
 

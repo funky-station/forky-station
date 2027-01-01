@@ -24,8 +24,14 @@
             <Label Name="BalanceLabel" StyleClasses="LabelHeadingBigger"/>
         </BoxContainer>
         <BoxContainer Orientation="Vertical" HorizontalAlignment="Right">
-            <Label Text="{Loc nanobank-next-payday-label}" StyleClasses="LabelHeading" HorizontalAlignment="Right"/>
+            <Label Name="PaydayHeading" Text="{Loc nanobank-next-payday-label}" StyleClasses="LabelHeading" HorizontalAlignment="Right"/>
             <Label Name="NextPaydayLabel" HorizontalAlignment="Right"/>
+            <!-- funky, for people with timecards -->
+            <BoxContainer Name="TimesheetBox" Orientation="Vertical" Visible="False">
+                <Label Name="AutoDepositLabel" HorizontalAlignment="Right"/>
+                <Label Name="ClockLabel" StyleClasses="LabelSubText" HorizontalAlignment="Right"/>
+                <Label Name="RateLabel" StyleClasses="LabelSubText" HorizontalAlignment="Right"/>
+            </BoxContainer>
         </BoxContainer>
     </BoxContainer>
 

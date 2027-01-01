@@ -8,7 +8,9 @@ funky-scuttle-pods-launched-announcement = All escape pods launched.
                                            Remaining personnel are to find the nearest airlock and perform unassisted EVA.
 
 funky-scuttle-shift-end-announcement = The work period has concluded.
-                                       You have {$minutes} minutes to finish your affairs before clocking out.
+                                       Cryogenic cycling commencing.
+                                       You have {$minutes} minutes to return workplace equipment, finish your affairs and clock out.
+                                       Return to a cryogenic sleep unit when ready.
                                        Glory to NanoTrasen.
 
 funky-scuttle-pod-button-locked = The button won't budge...

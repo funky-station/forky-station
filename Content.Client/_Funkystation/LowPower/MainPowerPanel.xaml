@@ -11,6 +11,8 @@
             <Label Text="{Loc 'funky-low-power-header'}" StyleClasses="LabelBig" />
             <Label Name="StatusLabel" StyleClasses="LabelSubText" />
         </BoxContainer>
+        <TextureRect Name="KeyLed" TexturePath="/Textures/Interface/NavMap/beveled_circle.png"
+                     SetSize="8 8" Stretch="KeepAspectCentered" VerticalAlignment="Center" Margin="0 0 8 0" MouseFilter="Stop" />
         <Control Name="KeySlot" VerticalAlignment="Center" />
     </BoxContainer>
 </PanelContainer>

@@ -11,6 +11,7 @@ namespace Content.Client._Funkystation.LowPower;
 public sealed partial class MainPowerPanel : PanelContainer
 {
     [Dependency] private IEntityManager _entManager = null!;
+    [Dependency] private IGameTiming _timing = null!;
 
     public event Action? OnFlip;
 
@@ -18,7 +19,7 @@ public sealed partial class MainPowerPanel : PanelContainer
     private static readonly Color Amber = Color.FromHex("#ffaa33");
 
     private EntityUid? _console;
-    private bool? _lowPower;
+    private (bool LowPower, bool Ready)? _shown;
 
     public MainPowerPanel()
     {
@@ -40,13 +41,20 @@ public sealed partial class MainPowerPanel : PanelContainer
     {
         base.FrameUpdate(args);
 
-        if (!_entManager.TryGetComponent<MainPowerSwitchComponent>(_console, out var comp) || comp.LowPower == _lowPower)
+        if (!_entManager.TryGetComponent<MainPowerSwitchComponent>(_console, out var comp))
             return;
 
-        _lowPower = comp.LowPower;
+        var ready = _timing.CurTime >= comp.NextFlip;
+        if (_shown == (comp.LowPower, ready))
+            return;
+
+        _shown = (comp.LowPower, ready);
         var color = comp.LowPower ? Amber : Green;
         Led.Modulate = color;
         StatusLabel.FontColorOverride = color;
         StatusLabel.Text = Loc.GetString(comp.LowPower ? "funky-low-power-status-low" : "funky-low-power-status-full");
+
+        KeyLed.Modulate = ready ? Green : Amber;
+        KeyLed.ToolTip = Loc.GetString(ready ? "funky-low-power-ready" : "funky-low-power-cooldown");
     }
 }

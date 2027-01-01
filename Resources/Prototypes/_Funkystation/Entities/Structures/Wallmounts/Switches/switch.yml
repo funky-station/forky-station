@@ -702,6 +702,18 @@
     - type: AccessReader
       access: [["CentralCommand"]]
 
+# switch frames
+
+- type: entity
+  id: ButtonFrameCommand
+  parent: ButtonFrame
+  suffix: command
+  components:
+  - type: Sprite
+    drawdepth: SmallObjects
+    sprite: _Funkystation/Structures/Wallmounts/switch-frame.rsi
+    state: command
+
 # switch frames alt offset
 - type: entity
   parent: StructureHealthFurnitureWeak
@@ -758,6 +770,15 @@
     state: janitor
 
 - type: entity
+  id: ButtonFrameCommandAlt1
+  parent: ButtonFrameGreyAlt1
+  suffix: command, Left
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Wallmounts/switch-frame.rsi
+    state: command
+
+- type: entity
   parent: StructureHealthFurnitureWeak
   id: ButtonFrameGreyAlt2
   suffix: Right
@@ -810,3 +831,12 @@
   components:
   - type: Sprite
     state: janitor
+
+- type: entity
+  id: ButtonFrameCommandAlt2
+  parent: ButtonFrameGreyAlt2
+  suffix: command, Right
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Wallmounts/switch-frame.rsi
+    state: command

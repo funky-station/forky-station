@@ -14,6 +14,14 @@ public sealed partial class MainPowerSwitchComponent : Component
 
     [ViewVariables, AutoNetworkedField]
     public bool LowPower;
+
+    // cooldown
+    [ViewVariables, AutoNetworkedField]
+    public TimeSpan NextFlip;
+
+    // for dev map
+    [DataField]
+    public bool IgnoreAtRoundStart;
 }
 
 [Serializable, NetSerializable]

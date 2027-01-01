@@ -8,6 +8,7 @@ using Content.Shared.Mind.Components;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Robust.Shared.Configuration;
+using Robust.Shared.Random;
 using Robust.Shared.Timing;
 
 namespace Content.Server._Funkystation.DeathBlackout;
@@ -15,6 +16,7 @@ namespace Content.Server._Funkystation.DeathBlackout;
 public sealed partial class DeathBlackoutSystem : EntitySystem
 {
     [Dependency] private IConfigurationManager _cfg = null!;
+    [Dependency] private IRobustRandom _random = null!;
     [Dependency] private IGameTiming _timing = null!;
 
     /// <summary>
@@ -58,7 +60,11 @@ public sealed partial class DeathBlackoutSystem : EntitySystem
             return;
 
         var blackout = EnsureComp<DeathBlackoutComponent>(ent);
-        blackout.EndTime = _timing.CurTime + TimeSpan.FromSeconds(_cfg.GetCVar(DeathBlackoutCVars.Duration));
+        blackout.Memorial = _cfg.GetCVar(DeathBlackoutCVars.Memorial)
+            && _random.Prob(Math.Clamp(_cfg.GetCVar(DeathBlackoutCVars.MemorialChance), 0f, 1f));
+
+        var duration = blackout.Memorial ? DeathBlackoutCVars.MemorialDuration : DeathBlackoutCVars.Duration;
+        blackout.EndTime = _timing.CurTime + TimeSpan.FromSeconds(_cfg.GetCVar(duration));
         Dirty(ent, blackout);
     }
 

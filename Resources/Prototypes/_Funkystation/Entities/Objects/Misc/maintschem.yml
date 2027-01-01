@@ -1,4 +1,4 @@
-﻿# these are maintschem reagentcontainers
+# these are maintschem reagentcontainers
 
 - type: entity
   parent: [ReagentPacket, ItemHeftyBase]
@@ -291,7 +291,10 @@
           False: {state: "icon"}
   - type: Edible
     edible: Food
+  - type: Extractable
+    grindableSolutionName: food
   - type: Solution
+    id: food
     solution:
       reagents:
       - ReagentId: Acetone
@@ -364,7 +367,10 @@
           False: {state: "icon"}
   - type: Edible
     edible: Food
+  - type: Extractable
+    grindableSolutionName: food
   - type: Solution
+    id: food
     solution:
       reagents:
       - ReagentId: Sulfur
@@ -392,7 +398,10 @@
           False: {state: "icon"}
   - type: Edible
     edible: Food
+  - type: Extractable
+    grindableSolutionName: food
   - type: Solution
+    id: food
     solution:
       reagents:
       - ReagentId: SodiumPolyacrylate
@@ -445,7 +454,10 @@
   - type: Sprite
     sprite: _Funkystation/Objects/Misc/Maintschem/antacids.rsi
     state: tablet
+  - type: Extractable
+    grindableSolutionName: food
   - type: Solution
+    id: food
     solution:
       reagents:
       - ReagentId: SodiumCarbonate
@@ -499,6 +511,11 @@
     state: swab
   - type: Solution
     solution:
+      reagents:
+      - ReagentId: Iodine
+        Quantity: 30
+  - type: Extractable
+    juiceSolution:
       reagents:
       - ReagentId: Iodine
         Quantity: 30
@@ -561,7 +578,10 @@
   - type: Sprite
     sprite: _Funkystation/Objects/Misc/Maintschem/melatonin_gummies.rsi
     state: tablet
+  - type: Extractable
+    grindableSolutionName: food
   - type: Solution
+    id: food
     solution:
       reagents:
       - ReagentId: ChloralHydrate
@@ -623,6 +643,13 @@
         Quantity: 15
       - ReagentId: MindbreakerToxin
         Quantity: 15
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Benzene
+        Quantity: 15
+      - ReagentId: MindbreakerToxin
+        Quantity: 15
   - type: Item
     size: Tiny
   - type: FlavorProfile
@@ -664,7 +691,7 @@
   parent: [BaseItem, DrinkBaseMaterialGlass]
   id: SpecimenJar
   name: old specimen jar
-  description: A large glass jar full of... Something...
+  description: A large glass jar full of... Something. The lid has fused to it.
   components:
   - type: Sprite
     sprite: _Funkystation/Objects/Misc/Maintschem/specimen_jar.rsi
@@ -673,7 +700,10 @@
     size: Large
     shape:
     - 0,0,1,1
+  - type: Extractable
+    grindableSolutionName: wabba-goo
   - type: Solution
+    id: wabba-goo
     solution:
       reagents:
       - ReagentId: Benzene
@@ -714,7 +744,10 @@
     size: Large
     shape:
     - 0,0,0,1
+  - type: Extractable
+    grindableSolutionName: composite
   - type: Solution
+    id: composite
     solution:
       reagents:
       - ReagentId: Mercury

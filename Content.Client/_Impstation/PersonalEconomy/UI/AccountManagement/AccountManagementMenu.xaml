@@ -66,8 +66,10 @@
 
                     <Label Text="{Loc nanobank-current-pay-label}" StyleClasses="LabelHeading"/>
                     <Label Name="DetailPayLabel"/>
+                    <Label Name="HourlyLabel" StyleClasses="LabelSubText" Visible="False"/> <!-- funky -->
                     <LineEdit Name="SalaryEdit" PlaceHolder="{Loc nanobank-input-placeholder}"/>
                     <Button Name="SetPayButton" Text="{Loc nanobank-set-pay-button}"/>
+                    <Button Name="HourlyButton"/> <!-- funky -->
 
                     <Control MinHeight="10"/>
 

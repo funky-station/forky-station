@@ -16,6 +16,7 @@
       - NuclearReactorMonitor
       - PAAnnouncer
       - PowerMonitoringConsole
+      - PunchClock
       - SistrCore
       - SlopDispenser
       - SolarControlConsole

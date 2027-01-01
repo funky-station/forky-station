@@ -1,0 +1,23 @@
+- type: soundCollection
+  id: FunkyDoorKnock
+  files:
+  - /Audio/_Funkystation/Effects/Knocking/door_knock1.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_knock2.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_knock3.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_knock4.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_knock5.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_knock6.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_knock7.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_knock8.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_knock9.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_knock10.ogg
+
+- type: soundCollection
+  id: FunkyDoorPound
+  files:
+  - /Audio/_Funkystation/Effects/Knocking/door_pound1.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_pound2.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_pound3.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_pound4.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_pound5.ogg
+  - /Audio/_Funkystation/Effects/Knocking/door_pound6.ogg

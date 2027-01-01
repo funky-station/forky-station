@@ -19,6 +19,7 @@ using Content.Shared.Roles;
 using Content.Shared.Storage.EntitySystems;
 using Robust.Shared.Configuration;
 using Robust.Shared.Containers;
+using Robust.Shared.Map;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
@@ -31,6 +32,7 @@ public sealed partial class CryoSpawnSystem : EntitySystem
     [Dependency] private IChatManager _chat = null!;
     [Dependency] private IConfigurationManager _cfg = null!;
     [Dependency] private SharedContainerSystem _container = null!;
+    [Dependency] private CryoEyesSystem _eyes = null!;
     [Dependency] private SharedHandsSystem _hands = null!;
     [Dependency] private InventorySystem _inventory = null!;
     [Dependency] private LockerBankSystem _lockers = null!;
@@ -43,6 +45,9 @@ public sealed partial class CryoSpawnSystem : EntitySystem
     private static readonly EntProtoId CryoSuit = "FunkyClothingUniformJumpsuitCryo";
     private static readonly EntProtoId SlopToken = "FunkySlopToken";
     private static readonly string[] Pockets = ["pocket1", "pocket2"];
+
+    // already have a cell to wake up in
+    private static readonly ProtoId<JobPrototype>[] NoCryoJobs = ["FunkyPrisoner"];
 
     // go first, upstream spawning fallback
     public override void Initialize()
@@ -64,6 +69,7 @@ public sealed partial class CryoSpawnSystem : EntitySystem
                 continue;
 
             sleeper.Stowed = true;
+            _eyes.Fill(uid, sleeper.Station, sleeper.Job);
             StowBelongings((uid, sleeper));
         }
     }
@@ -76,6 +82,12 @@ public sealed partial class CryoSpawnSystem : EntitySystem
         // not automa of course
         if (ProtoMan.Resolve(args.Job, out var job) && job.JobEntity != null)
             return;
+
+        if (args.Job is { } id && NoCryoJobs.Contains(id))
+        {
+            SpawnAtJob(args, station, id);
+            return;
+        }
 
         var pods = GetPods(station, args.Job);
         if (pods.Count == 0)
@@ -92,11 +104,30 @@ public sealed partial class CryoSpawnSystem : EntitySystem
             sleeper.Station = station;
             sleeper.Job = args.Job;
             sleeper.Comfy = HasComp<ComfyCryoPodComponent>(pod);
+            _eyes.Close(mob);
             args.SpawnResult = mob;
             return;
         }
 
         Del(mob);
+    }
+
+    // upstream dumps latejoiners wherever the fuck, so doing it here
+    private void SpawnAtJob(PlayerSpawningEvent args, EntityUid station, ProtoId<JobPrototype> job)
+    {
+        var spots = new List<EntityCoordinates>();
+
+        var query = EntityQueryEnumerator<SpawnPointComponent, TransformComponent>();
+        while (query.MoveNext(out var uid, out var spawn, out var xform))
+        {
+            if (spawn.SpawnType == SpawnPointType.Job && spawn.Job == job && _station.GetOwningStation(uid, xform) == station)
+                spots.Add(xform.Coordinates);
+        }
+
+        if (spots.Count == 0)
+            return;
+
+        args.SpawnResult = _spawning.SpawnPlayerMob(_random.Pick(spots), job, args.HumanoidCharacterProfile, station);
     }
 
     // emptiest pods first. your own reserved ones, then spawners, then random ones

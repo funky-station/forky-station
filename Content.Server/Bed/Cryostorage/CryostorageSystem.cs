@@ -19,6 +19,7 @@ using Robust.Shared.Enums;
 using Robust.Shared.Network;
 using Robust.Shared.Player;
 using System.Globalization;
+using Content.Shared._Funkystation.CCVar;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Inventory;
 using Content.Shared.Popups;
@@ -26,6 +27,7 @@ using Content.Shared.Station;
 using Content.Shared.StationRecords.Components;
 using Content.Shared.StationRecords.Systems;
 using Robust.Shared.Audio.Systems;
+using Robust.Shared.Configuration;
 
 namespace Content.Server.Bed.Cryostorage;
 
@@ -48,6 +50,8 @@ public sealed partial class CryostorageSystem : SharedCryostorageSystem
     [Dependency] private StationRecordsSystem _stationRecords = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
+
+    [Dependency] private IConfigurationManager _cfg = null!; // funky
 
     /// <inheritdoc/>
     public override void Initialize()
@@ -232,6 +236,9 @@ public sealed partial class CryostorageSystem : SharedCryostorageSystem
 
             _stationRecords.RemoveRecord(key, stationRecords);
         }
+
+        if (_cfg.GetCVar(PAAnnouncementCVars.DisableCryoLeaveAnnouncements)) // funky
+            return;
 
         _chatSystem.DispatchStationAnnouncement(station.Value,
             Loc.GetString(

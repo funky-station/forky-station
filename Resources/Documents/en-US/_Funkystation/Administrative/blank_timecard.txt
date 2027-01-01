@@ -1,0 +1,7 @@
+[color=#586335][bold]NANOTRASEN[/bold][/color]
+[head=2]TIMECARD[/head]
+[bold]Name:[/bold] [form]
+[bold]Account:[/bold] [form]
+[bold]Department:[/bold] [form]
+
+[color=#586335][mono]IN      OUT     HOURS[/mono][/color]
