@@ -1,0 +1,80 @@
+- type: constructionGraph
+  id: TableWoodRound
+  start: start
+  graph:
+  - node: start
+    actions:
+    - !type:DestroyEntity {}
+    edges:
+    - to: tableWoodRound
+      completed:
+      - !type:SnapToGrid { }
+      steps:
+      - material: WoodPlank
+        amount: 4
+        doAfter: 2
+  - node: tableWoodRound
+    entity: TableWoodRound
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: MaterialWoodPlank
+        amount: 4
+      steps:
+      - tool: Prying
+        doAfter: 2
+
+- type: constructionGraph
+  id: TableRound
+  start: start
+  graph:
+  - node: start
+    actions:
+    - !type:DestroyEntity {}
+    edges:
+    - to: tableRound
+      completed:
+      - !type:SnapToGrid { }
+      steps:
+      - material: Steel
+        amount: 4
+        doAfter: 2
+  - node: tableRound
+    entity: TableRound
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: SheetSteel1
+        amount: 4
+      steps:
+      - tool: Screwing
+        doAfter: 2
+
+- type: constructionGraph
+  id: TablePlasticRound
+  start: start
+  graph:
+  - node: start
+    actions:
+    - !type:DestroyEntity {}
+    edges:
+    - to: tablePlasticRound
+      completed:
+      - !type:SnapToGrid { }
+      steps:
+      - material: Plastic
+        amount: 4
+        doAfter: 2
+  - node: tablePlasticRound
+    entity: TablePlasticRound
+    edges:
+    - to: start
+      completed:
+      - !type:SpawnPrototype
+        prototype: SheetPlastic1
+        amount: 4
+      steps:
+      - tool: Screwing
+        doAfter: 2

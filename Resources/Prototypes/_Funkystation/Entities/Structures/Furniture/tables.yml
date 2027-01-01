@@ -1,0 +1,127 @@
+- type: entity
+  abstract: true
+  parent: [ BaseStructure, StructureHealthFurnitureStrong ]
+  id: BaseMovableSurface
+  name: round table
+  description: A rounded piece of steel standing on one leg.
+  components:
+  - type: Anchorable
+  - type: Transform
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 50
+  - type: PlaceableSurface
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.45,-0.45,0.45,0.45"
+        density: 250
+        mask:
+        - TableMask
+        layer:
+        - TableLayer
+  - type: Sprite
+    snapCardinals: true
+  - type: Climbable
+  - type: Clickable
+
+- type: entity
+  parent: BaseMovableSurface
+  id: TableRound
+  name: round table
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Furniture/Tables/round.rsi
+    state: metal
+  - type: Icon
+    sprite: _Funkystation/Structures/Furniture/Tables/round.rsi
+    state: metal
+  - type: Damageable
+    damageModifierSet: SteelMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 50
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 1
+            max: 4
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Construction
+    graph: TableRound
+    node: tableRound
+
+- type: entity
+  parent: BaseMovableSurface
+  id: TablePlasticRound
+  name: plastic round table
+  description: A round piece of plastic standing on four legs.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Furniture/Tables/round.rsi
+    state: plastic
+  - type: Icon
+    sprite: _Funkystation/Structures/Furniture/Tables/round.rsi
+    state: plastic
+  - type: Damageable
+    damageModifierSet: PlasticMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 15
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetPlastic1:
+            min: 1
+            max: 4
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak #need to find noises of plastic being broke
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Construction
+    graph: TablePlasticRound
+    node: tablePlasticRound
+
+- type: entity
+  parent: BaseMovableSurface
+  id: TableWoodRound
+  name: wood round table
+  description: A rounded piece of wood standing on four legs.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Furniture/Tables/round.rsi
+    state: wood
+  - type: Icon
+    sprite: _Funkystation/Structures/Furniture/Tables/round.rsi
+    state: wood
+  - type: Damageable
+    damageModifierSet: WoodMod
+  - type: Destructible
+    thresholds:
+    - trigger: !type:DamageTrigger
+        damage: 15
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          MaterialWoodPlank1:
+            min: 1
+            max: 4
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Construction
+    graph: TableWoodRound
+    node: tableWoodRound
