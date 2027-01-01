@@ -127,3 +127,4 @@
       autoRefillRate: 4s
       affectedByEmp: true
     - type: AmmoCounter
+

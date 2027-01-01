@@ -1,0 +1,82 @@
+- type: entity
+  id: WeaponSniperMosin
+  suffix: Deprecated # Funky - Use FuWeaponSniperMosin instead.
+  components:
+  - type: EmbeddableProjectile #funky #all this should make this functionally a gun + a spear, which i hope should make the weapon ACTUALLY useable and maybe viable
+    offset: -0.15,0.0
+  - type: ThrowingAngle #funky
+    angle: 225
+  - type: LandAtCursor #funky
+  - type: DamageOtherOnHit #funky #owie they chucked a mosin at my face
+    damage:
+      types:
+        Piercing: 18
+  - type: MeleeWeapon #funky #buffed from 12 so that the bayonet is actually viable and also for that one poor fucking person that's been waiting for a mosin buff
+    wideAnimationRotation: -135
+    damage:
+      types:
+        Piercing: 20
+    angle: 0
+    animation: WeaponArcThrust
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+
+- type: entity
+  id: WeaponSniperHristov
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 5
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Heavy
+  - type: IncreaseDamageOnWield #funky
+    damage:
+      types:
+        Blunt: 10
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 12
+
+- type: entity
+  id: Musket
+  components:
+  - type: EmbeddableProjectile #funky
+    offset: -0.15,0.0
+  - type: ThrowingAngle #funky
+    angle: 225
+  - type: LandAtCursor #funky
+  - type: DamageOtherOnHit #funky #owie they chucked a musket at my face
+    damage:
+      types:
+        Piercing: 14
+        Bloodloss: 1 #the bayonet innately has the bleeds you property
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    damage:
+      types:
+        Piercing: 15 #you fucking stab em
+        Bloodloss: 2 #no way to apply bleed, triangular bayonet wounds are hard to fix(source:that one copypasta)
+    angle: 0
+    animation: WeaponArcThrust
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+
+- type: entity
+  id: WeaponPistolFlintlock
+  components:
+  - type: MeleeWeapon #funky
+    damage:
+      types:
+        Blunt: 8
+    soundHit:
+      collection: MetalThud
+  - type: AltFireMelee #funky
+    attackType: Light
+  - type: DamageOtherOnHit #funky
+    damage:
+      types:
+        Blunt: 6
