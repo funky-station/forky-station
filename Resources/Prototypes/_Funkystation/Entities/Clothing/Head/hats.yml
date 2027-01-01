@@ -13,10 +13,10 @@
     tags:
     - ClothMade
 
-# Chief engineer's conductor hat
+# Chief Engineer's conductor hat
 - type: entity
   parent: [ClothingHeadBase, BaseCommandContraband]
-  id: FuClothingHeadHatCe
+  id: FunkyClothingHeadHatCE
   name: chief engineer's conductor hat
   description: A conductor can either mean a leader or something that large amounts of electricity course through. Chief engineers tend to be both.
   components:

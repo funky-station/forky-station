@@ -4,18 +4,13 @@
 
 - type: latheRecipe
   parent: BaseCommandJumpsuitRecipe
-  id: FuClothingUniformJumpsuitCe
-  result: FuClothingUniformJumpsuitCe
+  id: FunkyClothingUniformOverallsCE
+  result: FunkyClothingUniformOverallsCE
 
 - type: latheRecipe
   parent: BaseCommandJumpsuitRecipe
-  id: FuClothingUniformOverallsCe
-  result: FuClothingUniformOverallsCe
-
-- type: latheRecipe
-  parent: BaseCommandJumpsuitRecipe
-  id: FuClothingUniformShirtPantsCe
-  result: FuClothingUniformShirtPantsCe
+  id: FunkyClothingUniformShirtPantsCE
+  result: FunkyClothingUniformShirtPantsCE
 
 ## HD
 
@@ -42,8 +37,8 @@
 
 - type: latheRecipe
   parent: BaseCommandCoatRecipe
-  id: FuClothingOuterInsulatedCe
-  result: FuClothingOuterInsulatedCe
+  id: FunkyClothingOuterInsulatedCE
+  result: FunkyClothingOuterInsulatedCE
 
 - type: latheRecipe
   parent: BaseCommandCoatRecipe
@@ -63,8 +58,8 @@
 
 - type: latheRecipe
   parent: BaseCommandHatRecipe
-  id: FuClothingHeadHatCe
-  result: FuClothingHeadHatCe
+  id: FunkyClothingHeadHatCE
+  result: FunkyClothingHeadHatCE
 
 ## HD
 

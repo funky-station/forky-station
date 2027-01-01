@@ -22,22 +22,11 @@
   - type: Clothing
     sprite: _Funkystation/Clothing/Uniforms/Engineering/Coveralls/ripley.rsi
 
-# jumpsuits
-
-- type: entity
-  parent: [ClothingUniformBase, BaseCommandContraband]
-  id: FuClothingUniformJumpsuitCe
-  name: chief engineer's jumpsuit
-  description: A black-and-white durathread jumpsuit made for the Chief Engineer.
-  components:
-  - type: Sprite
-    sprite: _Funkystation/Clothing/Uniforms/Engineering/Jumpsuits/ce.rsi
-
 # overalls
 
 - type: entity
   parent: [ClothingUniformBase, BaseCommandContraband]
-  id: FuClothingUniformOverallsCe
+  id: FunkyClothingUniformOverallsCE
   name: chief engineer's overalls
   description: A pair of heavier-duty durathread overalls with an black shirt.
   components:
@@ -70,7 +59,7 @@
 
 - type: entity
   parent: [ClothingUniformBase, BaseCommandContraband]
-  id: FuClothingUniformShirtPantsCe
+  id: FunkyClothingUniformShirtPantsCE
   name: chief engineer's dress shirt
   description: A pair of heavier-duty durathread pants with a black button-up shirt.
   components:

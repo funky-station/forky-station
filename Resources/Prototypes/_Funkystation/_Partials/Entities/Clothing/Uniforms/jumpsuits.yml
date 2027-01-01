@@ -1,7 +1,12 @@
 - type: entity
   id: ClothingUniformJumpsuitChiefEngineer
-  suffix: Deprecated #  Use FuClothingUniformJumpsuitCe instead
+  description: A black-and-white durathread jumpsuit made for the Chief Engineer.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Engineering/Jumpsuits/ce.rsi
+  - type: !Remove Foldable
+  - type: !Remove FoldableClothing
 
 - type: entity
   id: ClothingUniformJumpsuitChiefEngineerTurtle
-  suffix: Deprecated #  Use FuClothingUniformShirtPantsCe instead
+  suffix: Deprecated # Use FunkyClothingUniformOverallsCE or FunkyClothingUniformShirtPantsCE instead

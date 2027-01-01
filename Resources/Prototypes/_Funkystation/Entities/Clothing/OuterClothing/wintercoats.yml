@@ -46,7 +46,7 @@
 
 - type: entity
   parent: [ClothingOuterWinterCoat, BaseCommandContraband]
-  id: FuClothingOuterInsulatedCe
+  id: FunkyClothingOuterInsulatedCE
   name: chief engineer's insulated coat
   description: Was your hardsuit stolen again?
   components:
