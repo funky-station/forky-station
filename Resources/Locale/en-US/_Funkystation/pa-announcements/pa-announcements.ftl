@@ -1,6 +1,7 @@
 pa-system-name = PA system
 pa-announcement-name = (PA) {$author}
 pa-announcement-preamble = Incoming announcement.
+pa-announcement-popup = {CAPITALIZE(THE($entity))} starts broadcasting an announcement.
 
 pa-announcement-message-wrap = [font size=12][bold]{$author}[/bold]:[/font][font size=15] {$message}[/font]
 
