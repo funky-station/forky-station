@@ -1,0 +1,16 @@
+# current snacks pull
+
+- type: flavor
+  id: fancypastry
+  flavorType: Complex
+  description: flavor-complex-fancy-pastry
+
+- type: flavor
+  id: cheaptortilla
+  flavorType: Complex
+  description: flavor-complex-cheap-tortilla-chips
+
+- type: flavor
+  id: friendship
+  flavorType: Complex
+  description: flavor-complex-friendship
