@@ -1,0 +1,9 @@
+primer-content-warning-title = Content Warning
+primer-content-warning-label = CONTENT WARNING: BEFORE YOU PLAY
+primer-content-warning-accept = I understand.
+primer-content-warning-reject = This is not the place for me.
+primer-title = Welcome to Funky Station
+primer-confirm = I've read the primer!
+primer-previous = Previous
+primer-next = Next
+primer-page = Page {$current} of {$total}
