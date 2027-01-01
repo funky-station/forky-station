@@ -1,6 +1,8 @@
 - type: entity
   id: CryogenicSleepUnit
   components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/cryostorage.rsi
   - type: ContainerContainer
     containers:
       storage: !type:Container
