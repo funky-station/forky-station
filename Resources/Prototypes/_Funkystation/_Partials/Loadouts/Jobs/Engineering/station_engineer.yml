@@ -1,0 +1,8 @@
+# These need to be grouped with other hardhats
+- type: loadout
+  id: StationEngineerHardhatYellow
+  groupBy: "hardhats"
+
+- type: loadout
+  id: StationEngineerHardhatOrange
+  groupBy: "hardhats"
