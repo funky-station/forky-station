@@ -4,7 +4,8 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._Funkystation.Supermatter.Components;
 
 /// <summary>
-/// Marks a supermatter monitoring console; server tracks linked crystals on the same grid.
+/// Component of the supermatter console,
+/// stores the supermatter the console is currently monitoring
 /// </summary>
 [RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
 public sealed partial class SupermatterConsoleComponent : Component

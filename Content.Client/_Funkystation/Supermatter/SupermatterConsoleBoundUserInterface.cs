@@ -8,6 +8,7 @@ namespace Content.Client._Funkystation.Supermatter;
 [UsedImplicitly]
 public sealed class SupermatterConsoleBoundUserInterface : BoundUserInterface
 {
+    [ViewVariables]
     private SupermatterConsoleWindow? _window;
 
     public SupermatterConsoleBoundUserInterface(EntityUid owner, Enum uiKey) : base(owner, uiKey)
@@ -30,8 +31,10 @@ public sealed class SupermatterConsoleBoundUserInterface : BoundUserInterface
     {
         base.UpdateState(state);
 
-        if (state is SupermatterConsoleBoundUserInterfaceState s)
-            _window?.UpdateState(s);
+        if (state is not SupermatterConsoleBoundUserInterfaceState smState)
+            return;
+
+        _window?.UpdateState(smState);
     }
 
     protected override void Dispose(bool disposing)
@@ -43,7 +46,8 @@ public sealed class SupermatterConsoleBoundUserInterface : BoundUserInterface
 
     private void OnSearchDetachButtonPressed()
     {
-        if (_window is null) return;
+        if (_window is null)
+            return;
 
         SendPredictedMessage(new ConsoleSearchDetachMessage());
     }

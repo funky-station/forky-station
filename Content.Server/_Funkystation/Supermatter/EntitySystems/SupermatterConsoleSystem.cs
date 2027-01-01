@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._Funkystation.Supermatter.EntitySystems;
 
 /// <summary>
-/// Supermatter monitoring console: picks an active crystal on the same grid and pushes read-only BUI state.
+/// Supermatter monitoring console: picks the closest crystal on the same grid and pushes read-only BUI state.
 /// </summary>
 public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleSystem
 {
@@ -107,9 +107,6 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
     /// <param name="args"></param>
     private void OnAleartLevelChanged(EntityUid smUid, SharedSupermatterComponent smComp,  SupermatterAlertLevelChangedEvent args)
     {
-        if(_netManager.IsClient)
-            return;
-
         var query = EntityQueryEnumerator<SupermatterConsoleComponent>();
         while (query.MoveNext(out var uid, out var comp))
         {
@@ -300,8 +297,6 @@ public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleS
     /// <param name="consoleUid"></param>
     private void UpdateBuiState(EntityUid consoleUid)
     {
-        if (!_netManager.IsServer)
-            return;
         if (!TryComp<SupermatterConsoleComponent>(consoleUid, out var console))
             return;
 

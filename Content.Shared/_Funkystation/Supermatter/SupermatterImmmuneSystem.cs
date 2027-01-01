@@ -13,6 +13,12 @@ public abstract class SupermatterImmmuneSystem : EntitySystem
         SubscribeLocalEvent<SupermatterImmuneComponent, ArmorExamineEvent>(OnArmorExamine);
     }
 
+    /// <summary>
+    /// Adds supermatter immunity to the examin text of
+    /// armour/outer clothing with the
+    /// </summary>
+    /// <param name="ent"></param>
+    /// <param name="args"></param>
     private void OnArmorExamine(Entity<SupermatterImmuneComponent> ent, ref ArmorExamineEvent args)
     {
         args.Msg.PushNewline();

@@ -42,12 +42,12 @@ public sealed partial class SupermatterDelamSystem : EntitySystem
 
     private void TriggerSingularity(EntityUid _, SharedSupermatterComponent sm, EntityCoordinates coords)
     {
-        Spawn(sm.DelamSingularityPrototype, coords);
+        SpawnAtPosition(sm.DelamSingularityPrototype, coords);
     }
 
     private void TriggerTesla(EntityUid _, SharedSupermatterComponent sm, EntityCoordinates coords)
     {
-        Spawn(sm.DelamTeslaPrototype, coords);
+        SpawnAtPosition(sm.DelamTeslaPrototype, coords);
     }
 
     private void TriggerExplosion(EntityUid uid, SharedSupermatterComponent sm, MapCoordinates mapCoords)
@@ -63,13 +63,7 @@ public sealed partial class SupermatterDelamSystem : EntitySystem
 
     private void TriggerCascade(EntityUid uid, SharedSupermatterComponent sm, MapCoordinates mapCoords)
     {
-        var mult = sm.DelamCascadeIntensityMultiplier;
-        _explosion.QueueExplosion(
-            mapCoords,
-            sm.DelamExplosionPrototype,
-            sm.DelamExplosionTotalIntensity * mult,
-            sm.DelamExplosionSlope,
-            sm.DelamExplosionMaxTileIntensity * mult,
-            uid);
+        // TODO Implement cascade, currently just uses the explosion as placeholder
+        TriggerExplosion(uid, sm, mapCoords);
     }
 }

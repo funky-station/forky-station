@@ -8,23 +8,18 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 
 namespace Content.Shared._Funkystation.Supermatter.Components;
-
+/// <summary>
+/// Supermatter component, stores all the information of a supermatter
+/// </summary>
 [RegisterComponent]
 [NetworkedComponent]
 [AutoGenerateComponentState]
-[Access( typeof(SharedSupermatterSystem), typeof(SharedSupermatterLightningSystem), typeof(SharedSupermatterAnomalySystem), typeof(SharedSupermatterConsoleSystem))]
+[Access( typeof(SharedSupermatterSystem), typeof(SharedSupermatterLightningSystem), typeof(SharedSupermatterConsoleSystem))]
 public sealed partial class SharedSupermatterComponent : Component
 {
     // --- Core State ---
-
-    /// <summary>
-    /// TG wiki: the crystal is inert until struck or fed matter. Until activated, internal energy does not accumulate from gas processing and vacuum/charge hazards treat power as zero.
-    /// </summary>
     [DataField("activated"), AutoNetworkedField]
     public bool Activated;
-    /// <summary>
-    /// Internal energy drive for lightning, tesla delam branch (wiki-style MeV thresholds from server CVars), radiation, and console telemetry. Runtime still uses the gas characteristic pipeline; this field is the authoritative scalar for wiki energy predicates.
-    /// </summary>
     [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
     public float Power;
     [DataField("minPower")]
@@ -94,7 +89,7 @@ public sealed partial class SharedSupermatterComponent : Component
     public float DelamCountdown;
 
     /// <summary>
-    /// Countdown duration when integrity first hits zero. Test protos may set small values.
+    /// Countdown duration when integrity first hits zero.
     /// </summary>
     [DataField("delamTimer")]
     public float DelamTimerDuration = 30f;
@@ -106,6 +101,8 @@ public sealed partial class SharedSupermatterComponent : Component
     public float MinGravRange = 0.5f;
     [DataField("gravAcceleration")]
     public float GravAcceleration = 1f;
+    [DataField("gravPowerScale")]
+    public float GravPowerScale = 1000f;
 
     [DataField("MinLightningInterval")]
     public float MinLightningInterval = 0.5f;
@@ -264,37 +261,6 @@ public sealed partial class SharedSupermatterComponent : Component
 
     [DataField("delamExplosionMaxTileIntensity")]
     public float DelamExplosionMaxTileIntensity = 20f;
-
-    /// <summary>
-    /// Stronger explosion used for cascade-style delamination.
-    /// </summary>
-    [DataField("delamCascadeIntensityMultiplier")]
-    public float DelamCascadeIntensityMultiplier = 2f;
-
-    // --- Anomalies (optional SM-driven spawns) ---
-    /// <summary>TG wiki: anomalies become a concern above ~5000 MeV internal energy.</summary>
-    [DataField("anomalyMinPower")]
-    public float AnomalyMinPower = 5000f;
-
-    /// <summary>When 0, anomaly spawns are not gated by conductivity (wiki emphasizes energy/integrity).</summary>
-    [DataField("anomalyMinConductivity")]
-    public float AnomalyMinConductivity;
-
-    [DataField("anomalySpawnInterval")]
-    public float AnomalySpawnInterval = 120f;
-
-    [DataField("anomalySpawnPrototype")]
-    public EntProtoId AnomalySpawnPrototype = "RandomAnomalySpawner";
-
-    [DataField("anomalySpawnMinRadius")]
-    public float AnomalySpawnMinRadius = 2f;
-
-    [DataField("anomalySpawnMaxRadius")]
-    public float AnomalySpawnMaxRadius = 8f;
-
-    /// <summary>Count-up to next spawn attempt; starts high so maps do not spawn on first tick.</summary>
-    [DataField("anomalyCooldown")]
-    public float AnomalyCooldown = 120f;
 
     [ViewVariables(VVAccess.ReadWrite)]
     public SupermatterAlertLevelPrototype CurrentAlertLevel;

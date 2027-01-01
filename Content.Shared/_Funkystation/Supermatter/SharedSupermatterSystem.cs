@@ -67,6 +67,11 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
         SubscribeLocalEvent<SharedSupermatterComponent, InteractUsingEvent>(OnInteractUsing);
 
     }
+    /// <summary>
+    /// Check if outerClothing has suppermatter immunity and toggled
+    /// </summary>
+    /// <param name="user"></param>
+    /// <returns></returns>
     private bool IsWearingSupermatterProtection(EntityUid user)
     {
         if (!_inventory.TryGetSlotEntity(user, "outerClothing", out var suit))
@@ -88,6 +93,13 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
                TryComp<SupermatterImmuneComponent>(helmet, out _);
     }
 
+    /// <summary>
+    /// Check if entity with hands interacting with the supermatter is
+    /// immune
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="sm"></param>
+    /// <param name="args"></param>
     private void OnInteractHand(EntityUid uid, SharedSupermatterComponent sm, InteractHandEvent args)
     {
         if (args.Handled)
@@ -106,6 +118,12 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
         args.Handled = true;
     }
 
+    /// <summary>
+    /// checks if entity using interaction on the suppermatter is immune
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="sm"></param>
+    /// <param name="args"></param>
     private void OnInteractUsing(EntityUid uid, SharedSupermatterComponent sm, InteractUsingEvent args)
     {
         if (args.Handled)
@@ -244,6 +262,9 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
         //sm.MobAudioProcess = _audio.PlayPvs(sound, uid, param)?.Entity;
     }
 
+    /// <summary>
+    /// enum of scream types
+    /// </summary>
     private enum SupermatterAshScreamKind
     {
         None,
@@ -251,6 +272,13 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
         Humanoid
     }
 
+    /// <summary>
+    /// Struct with information about the ash scream effect
+    /// </summary>
+    /// <param name="Kind"></param>
+    /// <param name="SoundsProto"></param>
+    /// <param name="ScreamSound"></param>
+    /// <param name="Coords"></param>
     private readonly record struct SupermatterAshScreamInfo(
         SupermatterAshScreamKind Kind,
         EmoteSoundsPrototype? SoundsProto,
@@ -282,6 +310,16 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
             : new SupermatterAshScreamInfo(SupermatterAshScreamKind.NonHumanoid, proto, scream, coords);
     }
 
+    /// <summary>
+    /// Helper to delete ashed entity and raise an event to prevent repeated ashing of the
+    /// same entity.
+    /// </summary>
+    /// <param name="hungry"></param>
+    /// <param name="morsel"></param>
+    /// <param name="sm"></param>
+    /// <param name="outerContainer"></param>
+    /// <param name="fromTree"></param>
+    /// <param name="recurseContainers"></param>
     private void DeleteAndRaise(EntityUid hungry, EntityUid morsel, SharedSupermatterComponent sm, BaseContainer? outerContainer, bool fromTree, bool recurseContainers)
     {
         var evSelf = new EntityAshedBySupermatterEvent(morsel, hungry, sm, outerContainer, fromTree, recurseContainers);
@@ -337,7 +375,11 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
     }
 
 
-
+    /// <summary>
+    /// Ash spawning helper
+    /// </summary>
+    /// <param name="coords"></param>
+    /// <param name="count"></param>
     private void AshSpawn(EntityCoordinates coords, int count)
     {
 
@@ -351,7 +393,15 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
             _metaDataSystem.SetEntityDescription(ash, newDesc, meta);
         }
     }
-
+    /// <summary>
+    /// The ashing effect logic where it, depending on the type of scream
+    /// plays a sound, animation or nothing
+    /// </summary>
+    /// <param name="hungry"></param>
+    /// <param name="morsel"></param>
+    /// <param name="sm"></param>
+    /// <param name="count"></param>
+    /// <param name="fromContainerTree"></param>
     private void AshingEffect(EntityUid hungry, EntityUid morsel, SharedSupermatterComponent sm, int count, bool fromContainerTree)
     {
 
@@ -459,6 +509,12 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
             args.Cancelled = true;
     }
 
+    /// <summary>
+    /// Prevents bullets from creating ash
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="comp"></param>
+    /// <param name="args"></param>
     private void PreventAshingProjectile(EntityUid uid, ProjectileComponent comp, ref SupermatterAttemptConsumeEntityEvent args)
     {
         if (HasComp<EmbeddableProjectileComponent>(uid))
@@ -560,34 +616,6 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
             }
         }
     }
-
-    /// <summary>
-    /// Iterative Depth‑First Search of all containers.
-    /// Explores the container tree as deep as possible before backing up and going down the next branch on the tree.
-    /// </summary>
-    /// <param name="root"></param>
-    /// <param name="results"></param>
-    private void CollectAllContainersIterative(EntityUid root, List<BaseContainer> results)
-    {
-        Stack<EntityUid> stack = new();
-        stack.Push(root);
-
-        while (stack.Count > 0)
-        {
-            var uid = stack.Pop();
-
-            foreach (var container in _containerSystem.GetAllContainers(uid))
-            {
-                results.Add(container);
-
-                foreach (var entity in container.ContainedEntities)
-                {
-                    stack.Push(entity);
-                }
-            }
-        }
-    }
-
 
     /// <summary>
     /// Finds all the entities in a list of containers
@@ -739,6 +767,12 @@ public abstract partial class SharedSupermatterSystem : EntitySystem
         sm.PowerPool += totalDamage;
     }
 
+    /// <summary>
+    /// Ashes items that is embedded in the supermatter like spears or knifes
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="sm"></param>
+    /// <param name="args"></param>
     private void OnEmbed(EntityUid uid, SharedSupermatterComponent sm, ref ThrowHitByEvent args)
     {
 

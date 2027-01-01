@@ -3,7 +3,7 @@ using Robust.Shared.GameStates;
 namespace Content.Shared._Funkystation.Supermatter.Components;
 
 /// <summary>
-/// A small shard of the supermatter, can be combined into a full supermatter crystal
+/// Shard component, stores how much power a shard has and used for ashing logic path determination
 /// </summary>
 [NetworkedComponent, RegisterComponent]
 public sealed partial class SupermatterShardComponent : Component

@@ -21,7 +21,10 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 
 namespace Content.Server._Funkystation.Supermatter.EntitySystems;
-
+/// <summary>
+/// Main system for the supermatter, handels core logic such as gas absorption
+/// energy state and characteristic calculations
+/// </summary>
 public sealed partial class SupermatterSystem : SharedSupermatterSystem
 {
     [Dependency] private AtmosphereSystem _atmosphereSystem = default!;
@@ -49,9 +52,11 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
     }
 
     /// <summary>
-    /// Prototype sets <see cref="RadiationSourceComponent"/> intensity to 0 until the first atmos tick;
-    /// sync immediately so radiation hazards and tests see non-zero output without waiting for <see cref="AtmosDeviceUpdateEvent"/>.
+    /// Loads characteristics from prototype, computes radiation and then emit it.
     /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="sm"></param>
+    /// <param name="args"></param>
     private void OnSupermatterMapInit(EntityUid uid, SharedSupermatterComponent sm, MapInitEvent args)
     {
         if (sm.Delaminated)
@@ -247,7 +252,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         if (sm.Delaminated)
             return;
 
-        // Integrity already zero (e.g. test injection) — begin delam before UpdateIntegrity can heal the crystal.
+        // Integrity already zero, begin delam before UpdateIntegrity can heal the crystal.
         if (!sm.Delaminated && !sm.Delamming && sm.Integrity <= 0)
             BeginDelaminationCountdown(uid, sm);
 
@@ -290,7 +295,12 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         sm.DelamBeganThisAtmos = false;
     }
 
-
+    /// <summary>
+    /// helper fuction to raise the alert changed event
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="sm"></param>
+    /// <param name="next"></param>
     private void TransitionTo(EntityUid uid,
         SharedSupermatterComponent sm,
         ProtoId<SupermatterAlertLevelPrototype> next)
@@ -309,8 +319,10 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
     }
 
     /// <summary>
-    /// TG wiki: powered crystal pulls loose items — implemented via a weak <see cref="GravityWellComponent"/>.
+    /// Updates the item pull of the supermatter using the gravity well system
     /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="sm"></param>
     private void UpdateItemPull(EntityUid uid, SharedSupermatterComponent sm)
     {
         if (sm.Delaminated || sm.Power < 1f)
@@ -321,7 +333,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         }
 
         var grav = EnsureComp<GravityWellComponent>(uid);
-        grav.MaxRange = Math.Clamp(sm.Power / 1000f, sm.MinGravRange, sm.MaxGravRange);
+        grav.MaxRange = Math.Clamp(sm.Power / sm.GravPowerScale, sm.MinGravRange, sm.MaxGravRange);
         grav.BaseRadialAcceleration = sm.GravAcceleration;
     }
 
@@ -513,7 +525,7 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
     }
 
     /// <summary>
-    /// Helper array with the offsets for around the SM
+    /// Helper array with the offsets for around the supermatter
     /// </summary>
     private static readonly Vector2i[] ShardSpawnOffsets =
     [
@@ -632,7 +644,11 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
             sm.DelamCountdown = 0f;
         }
     }
-
+    /// <summary>
+    /// Helper function to determine if the characteristics are tying for delamination choosing
+    /// </summary>
+    /// <param name="sm"></param>
+    /// <returns></returns>
     private bool HasCharacteristicTie(SharedSupermatterComponent sm)
     {
         var growth = MathF.Abs(sm.Growth);
@@ -672,7 +688,12 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         if (sm.DelamCountdown <= 0)
             ResolveDelamination(uid, sm);
     }
-
+    /// <summary>
+    /// Counts down until a delamination happens
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="sm"></param>
+    /// <param name="dt"></param>
     private void TickDelaminationCountdown(EntityUid uid, SharedSupermatterComponent sm, float dt)
     {
         sm.DelamCountdown -= dt;
@@ -687,7 +708,11 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         if (sm.DelamCountdown <= 0)
             ResolveDelamination(uid, sm);
     }
-
+    /// <summary>
+    /// Handels a supermatter delaminating.
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="sm"></param>
     private void ResolveDelamination(EntityUid uid, SharedSupermatterComponent sm)
     {
         var dominant = GetDominantCharacteristic(sm);
@@ -701,7 +726,9 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
     }
 
     /// <summary>
-    /// Delamination priority (later wiki list entries beat earlier): cascade &gt; singularity &gt; tesla &gt; default explosion.
+    /// Determines the delamination of the supermatter to be either:
+    /// cascade, singularity, tesla, and explosion.
+    /// Defaults to explosion.
     /// </summary>
     public DelamType ChooseDelamType(EntityUid uid, SharedSupermatterComponent sm)
     {
@@ -753,14 +780,6 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
         }
     }
 
-
-    /// <summary>
-    /// Percent crystal remaining (0–100), for portable test parity with historical damage-based display.
-    /// </summary>
-    public static float GetIntegrityPercent(SharedSupermatterComponent sm) => sm.IntegrityPercent;
-
-
-
     /// <summary>
     /// Gets the dominant Characteristics for delamination
     /// </summary>
@@ -803,7 +822,6 @@ public sealed partial class SupermatterSystem : SharedSupermatterSystem
     {
         var baseRadiation = sm.BaseRadiation + (sm.Power * sm.PowerRadsPercentage);
         var stabilityMultiplier = sm.MinimumRadsOutputPercentage + (sm.NeutralStability - sm.Stability)/sm.NeutralStability;
-        // Floor so nominal stability still yields measurable output (radiation source + integration tests).
         sm.CurrentRadiation = baseRadiation * stabilityMultiplier;
     }
 

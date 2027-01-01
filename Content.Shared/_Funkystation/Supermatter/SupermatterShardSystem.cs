@@ -4,8 +4,7 @@ using Content.Shared.Stacks;
 namespace Content.Shared._Funkystation.Supermatter;
 
 /// <summary>
-/// Shards are marked with <see cref="SupermatterShardComponent"/> so main-crystal systems (reproduction, anomalies)
-/// can exclude them without relying on prototype IDs.
+/// Handels the shards of the supermatter
 /// </summary>
 public sealed partial class SupermatterShardSystem : EntitySystem
 {
@@ -16,6 +15,13 @@ public sealed partial class SupermatterShardSystem : EntitySystem
 
     }
 
+    /// <summary>
+    /// Spawns a supermatter when the stack of shards becomes 100
+    /// at the position of the stack
+    /// </summary>
+    /// <param name="uid"></param>
+    /// <param name="shard"></param>
+    /// <param name="args"></param>
     private void OnStackChanged(EntityUid uid, SupermatterShardComponent shard, StackCountChangedEvent args)
     {
         if (args.NewCount < 100)

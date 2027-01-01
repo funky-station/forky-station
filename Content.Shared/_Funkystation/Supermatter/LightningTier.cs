@@ -1,5 +1,7 @@
 namespace Content.Shared._Funkystation.Supermatter;
-
+/// <summary>
+/// Type of lihgtning depending on the energy level of the supermatter
+/// </summary>
 [DataDefinition]
 [Serializable]
 public sealed partial class LightningTier
