@@ -166,3 +166,22 @@
     tags:
     - ClothMade
     - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadBase, BaseCommandContraband]
+  id: FunkyClothingHeadHatXO
+  name: executive officer's cap
+  description: A stylish cap worn by the Executive Officer. Shows paperwork who's in charge.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hats/hopcap.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hats/hopcap.rsi
+  - type: Tag
+    tags:
+    - PetWearable
+    - CorgiWearable
+    - ClothMade
+    - Recyclable
+    - HamsterWearable
+    - WhitelistChameleon

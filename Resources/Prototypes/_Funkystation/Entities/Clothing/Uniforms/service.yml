@@ -21,3 +21,113 @@
     sprite: _Funkystation/Clothing/Uniforms/Service/TwoPieceSkirt/hd.rsi
   - type: Clothing
     sprite: _Funkystation/Clothing/Uniforms/Service/TwoPieceSkirt/hd.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingJumpsuitGreenJani
+  name: janitor jumpsuit
+  description: The jumpsuit for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpsuits/jani_green.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpsuits/jani_green.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingJumpsuitOrangeJani
+  name: janitor jumpsuit
+  description: The jumpsuit for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpsuits/jani_orange.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpsuits/jani_orange.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingJumpskirtGreenJani
+  name: janitor jumpskirt
+  description: The jumpskirt for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpskirts/janiskirt_green.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpskirts/janiskirt_green.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingJumpskirtOrangeJani
+  name: janitor jumpskirt
+  description: The jumpskirt for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpskirts/janiskirt_orange.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpskirts/janiskirt_orange.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingOverallsPurpleJani
+  name: janitor overalls
+  description: The overalls for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Overalls/janioverall_purple.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Overalls/janioverall_purple.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingOverallsGreenJani
+  name: janitor overalls
+  description: The overalls for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Overalls/janioverall_green.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Overalls/janioverall_green.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingOverallsOrangeJani
+  name: janitor overalls
+  description: The overalls for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Overalls/janioverall_orange.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Overalls/janioverall_orange.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingOverallSkirtPurpleJani
+  name: janitor overall skirt
+  description: The overalls for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/OverallSkirts/janioverall_purple.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/OverallSkirts/janioverall_purple.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingOverallSkirtGreenJani
+  name: janitor overall skirt
+  description: The overalls for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/OverallSkirts/janioverall_green.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/OverallSkirts/janioverall_green.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingOverallSkirtOrangeJani
+  name: janitor overall skirt
+  description: The overalls for the poor sop with a mop.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/OverallSkirts/janioverall_orange.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/OverallSkirts/janioverall_orange.rsi

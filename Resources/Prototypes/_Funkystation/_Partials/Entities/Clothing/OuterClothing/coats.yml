@@ -1,0 +1,15 @@
+- type: entity
+  id: ClothingOuterCoatRnd
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Coats/labcoat_sci.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Coats/labcoat_sci.rsi
+
+- type: entity
+  id: ClothingOuterCoatRobo
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Coats/labcoat_robo.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Coats/labcoat_robo.rsi

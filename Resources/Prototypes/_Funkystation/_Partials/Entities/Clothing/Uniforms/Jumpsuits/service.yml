@@ -1,0 +1,115 @@
+- type: entity
+  id: ClothingUniformJumpsuitBartender
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/bartender.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/bartender.rsi
+  - type: !Remove Foldable
+  - type: !Remove FoldableClothing
+
+- type: entity
+  id: ClothingUniformJumpsuitBartenderPurple
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/bartender_purple.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/bartender_purple.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitChef
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/chef.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/chef.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitJanitor
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpsuits/jani_purple.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Janitorial/Jumpsuits/jani_purple.rsi
+  - type: !Remove Foldable
+  - type: !Remove FoldableClothing
+
+- type: entity
+  id: ClothingUniformJumpsuitLibrarian
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/librarian.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/librarian.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitCurator
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/curator.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/curator.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitReporter
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/reporter.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/reporter.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitJournalist
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/journalist.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/journalist.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitMusician
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/musician.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/musician.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitLawyerRed
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyerred.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyerred.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitLawyerBlue
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyerblue.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyerblue.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitLawyerBlack
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyerblack.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyerblack.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitLawyerPurple
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyerpurple.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyerpurple.rsi
+
+- type: entity
+  id: ClothingUniformJumpsuitLawyerGood
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyergood.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuits/Service/lawyergood.rsi

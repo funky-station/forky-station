@@ -5,6 +5,7 @@
 - type: startingGear
   id: JanitorGear
   equipment:
+    shoes: !Remove
     id: JanitorWallet
     pocket2: PouchGeneric
 

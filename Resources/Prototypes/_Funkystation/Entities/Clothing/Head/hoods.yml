@@ -1,0 +1,10 @@
+- type: entity
+  parent: ClothingHeadHatHoodWinterBase
+  id: FunkyClothingHeadHatHoodWinterXO
+  categories: [ HideSpawnMenu ]
+  name: executive officer's winter coat hood
+  components:
+  - type: Sprite
+    sprite: Clothing/Head/Hoods/Coat/hoodhop.rsi
+  - type: Clothing
+    sprite: Clothing/Head/Hoods/Coat/hoodhop.rsi

@@ -1,0 +1,3 @@
+- type: loadout # why the fuck is this here bro
+  id: WhiteShoes
+  groupBy: "shoes"

@@ -7,6 +7,7 @@
 - type: startingGear
   id: LibrarianGear
   equipment:
+    shoes: !Remove
     id: LibrarianWallet
     pocket1: FunkyPouchLibrarian
     pocket2: HandLabeler

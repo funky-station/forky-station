@@ -10,6 +10,14 @@
   loadouts:
   - WhiteShoes
   - MedicalWinterBoots
+  - BlackShoes
+  - BlueShoes
+  - FunkyLaceupShoes
+  - WinterBoots
+  - SalvageBoots
+  - CargoWinterBoots
+  - WorkBoots
+  - EngineeringWinterBoots
 
 # Chief Medical Officer
 
@@ -40,6 +48,18 @@
 - type: loadoutGroup
   id: ChiefMedicalOfficerShoes
   name: funky-loadout-group-shoes
+  loadouts:
+  - FunkyChemistRubberBoots
+  - BlueShoes
+  - BlackShoes
+  - WhiteShoes
+  - FunkyLaceupShoes
+  - WinterBoots
+  - SalvageBoots
+  - CargoWinterBoots
+  - WorkBoots
+  - EngineeringWinterBoots
+  - ScienceWinterBoots
 
 # Unused job trinket loadoutGroups go here on the off chance that upstream uncomments and uses them
 # If that happens, partial prototypes will automagically combine them!
@@ -126,3 +146,10 @@
 - type: loadoutGroup
   id: ParamedicShoes
   name: funky-loadout-group-shoes
+  loadouts:
+  - FunkyLaceupShoes
+  - WinterBoots
+  - SalvageBoots
+  - CargoWinterBoots
+  - WorkBoots
+  - EngineeringWinterBoots

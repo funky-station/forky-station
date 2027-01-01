@@ -8,6 +8,7 @@
 - type: startingGear
   id: BartenderGear
   equipment:
+    shoes: !Remove
     id: BartenderWallet
     pocket2: PouchGeneric
 

@@ -1,15 +1,27 @@
 - type: latheRecipePack
+  id: ClothingCommand
+  recipes:
+  - !Remove ClothingHeadHatHopcap
+  - !Remove ClothingUniformJumpsuitHoP
+  - !Remove ClothingUniformJumpskirtHoP
+  - FunkyClothingHeadHatXO
+  - FunkyClothingUniformJumpsuitXO
+  - FunkyClothingUniformJumpskirtXO
+
+- type: latheRecipePack
   id: ClothingEngineering
   recipes:
-    - !Remove ClothingUniformJumpskirtChiefEngineer
-    - !Remove ClothingUniformJumpsuitChiefEngineerTurtle
-    - !Remove ClothingUniformJumpskirtChiefEngineerTurtle
-    - FunkyClothingHeadHatCE
-    - FunkyClothingUniformOverallsCE
-    - FunkyClothingUniformShirtPantsCE
+  - !Remove ClothingUniformJumpskirtChiefEngineer
+  - !Remove ClothingUniformJumpsuitChiefEngineerTurtle
+  - !Remove ClothingUniformJumpskirtChiefEngineerTurtle
+  - FunkyClothingHeadHatCE
+  - FunkyClothingUniformOverallsCE
+  - FunkyClothingUniformShirtPantsCE
 
 - type: latheRecipePack
   id: WinterCoats
   recipes:
     - !Remove ClothingOuterWinterCE
+    - !Remove ClothingOuterWinterHoP
     - FunkyClothingOuterInsulatedCE
+    - FunkyClothingOuterWinterXO
