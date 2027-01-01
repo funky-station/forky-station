@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "license": "CC-BY-NC-SA-4.0",
+    "copyright": "Dogman20801",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "lightningblue",
+            "delays":[[0.1, 0.1, 0.1, 0.1, 0.1]]
+        },
+        {
+            "name": "lightningorange",
+            "delays":[[0.1, 0.1, 0.1, 0.1, 0.1]]
+        }
+    ]
+}
