@@ -515,7 +515,8 @@ public abstract partial class SharedRadioDeviceSystem : EntitySystem
             ent.Comp.Volume <= 2 ? InGameICChatType.Whisper : InGameICChatType.Speak, // funky change - adjustable volume
             ChatTransmitRange.GhostRangeLimit,
             nameOverride: name,
-            checkRadioPrefix: false);
+            checkRadioPrefix: false,
+            insistRange: true); // funky
     }
 
     #endregion

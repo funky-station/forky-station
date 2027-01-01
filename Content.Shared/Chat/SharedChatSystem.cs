@@ -411,7 +411,8 @@ public abstract partial class SharedChatSystem : EntitySystem
         bool hideLog = false,
         bool checkEmote = true,
         bool ignoreActionBlocker = false,
-        NetUserId? author = null
+        NetUserId? author = null,
+        bool insistRange = false // funky - add means to insist range for admins
         )
     { }
 
@@ -428,6 +429,7 @@ public abstract partial class SharedChatSystem : EntitySystem
     /// <param name="nameOverride">The name to use for the speaking entity. Usually this should just be modified via <see cref="TransformSpeakerNameEvent"/>. If this is set, the event will not get raised.</param>
     /// <param name="checkRadioPrefix">Whether or not <paramref name="message"/> should be parsed with consideration of radio channel prefix text at start the start.</param>
     /// <param name="ignoreActionBlocker">If set to true, action blocker will not be considered for whether an entity can send this message.</param>
+    /// <param name="insistHideChat">Respect the ChatTransmitRange even if the receiver is an admin</param>
     public virtual void TrySendInGameICMessage(
         EntityUid source,
         string message,
@@ -438,7 +440,8 @@ public abstract partial class SharedChatSystem : EntitySystem
         ICommonSession? player = null,
         string? nameOverride = null,
         bool checkRadioPrefix = true,
-        bool ignoreActionBlocker = false)
+        bool ignoreActionBlocker = false,
+        bool insistHideChat = false) // funky
     { }
 
     /// <summary>
@@ -453,6 +456,7 @@ public abstract partial class SharedChatSystem : EntitySystem
     /// <param name="player">The player doing the speaking.</param>
     /// <param name="nameOverride">The name to use for the speaking entity. Usually this should just be modified via <see cref="TransformSpeakerNameEvent"/>. If this is set, the event will not get raised.</param>
     /// <param name="ignoreActionBlocker">If set to true, action blocker will not be considered for whether an entity can send this message.</param>
+    /// <param name="insistRange">Respect the ChatTransmitRange even if the receiver is an admin</param>
     public virtual void TrySendInGameICMessage(
         EntityUid source,
         string message,
@@ -463,7 +467,8 @@ public abstract partial class SharedChatSystem : EntitySystem
         ICommonSession? player = null,
         string? nameOverride = null,
         bool checkRadioPrefix = true,
-        bool ignoreActionBlocker = false
+        bool ignoreActionBlocker = false,
+        bool insistRange = false // funky
         )
     { }
 
