@@ -1,0 +1,15 @@
+- type: latheRecipePack
+  id: ClothingCommand
+  recipes:
+  - !Remove ClothingHeadHatHopcap
+  - !Remove ClothingUniformJumpsuitHoP
+  - !Remove ClothingUniformJumpskirtHoP
+  - FunkyClothingHeadHatXO
+  - FunkyClothingUniformJumpsuitXO
+  - FunkyClothingUniformJumpskirtXO
+
+- type: latheRecipePack
+  id: WinterCoats
+  recipes:
+  - !Remove ClothingOuterWinterHoP
+  - FunkyClothingOuterWinterXO

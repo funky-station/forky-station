@@ -3,23 +3,20 @@
   name: funky-loadout-group-head
   minLimit: 0
   loadouts:
-  - HoPHead
+  - FunkyXOCap
 
 - type: loadoutGroup
   id: FunkyXOUniform
   name: funky-loadout-group-uniform
   loadouts:
-  - HoPJumpsuit
-  - HoPJumpskirt
-
-# TODO: This has gotta go bro
-- type: loadoutGroup
-  id: FunkyXONeck
-  name: funky-loadout-group-neckwear
-  minLimit: 0
-  loadouts:
-  - HoPCloak
-  - HoPMantle
+  - FunkyXOJumpsuit
+  - FunkyXOJumpskirt
+  - FunkyXOJumpsuitCoat
+  - FunkyXOJumpskirtCoat
+  - FunkyXOJumpsuitShirt
+  - FunkyXOJumpskirtShirt
+  - FunkyXOJumpsuitSweater
+  - FunkyXOJumpskirtSweater
 
 - type: loadoutGroup
   id: FunkyXOBackpack
@@ -33,7 +30,7 @@
   name: funky-loadout-group-outer-clothing
   minLimit: 0
   loadouts:
-  - HoPWintercoat
+  - FunkyXOWintercoat
 
 - type: loadoutGroup
   id: FunkyExecutiveOfficerJobTrinkets

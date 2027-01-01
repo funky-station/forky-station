@@ -4,9 +4,9 @@
   - GroupTankHarness
   - FunkyXOHead
   - FunkyEyewearDefaultUpperClass
-  - FunkyXONeck # TODO: Kill this with hammers
   - FunkyXOUniform
   - FunkyXOOuterClothing
+  - FunkyXOShoes
   - FunkyXOBackpack
   - AssistiveItems
   - Survival
@@ -21,6 +21,7 @@
   - GroupTankHarness
   - FunkyEyewearDefaultUpperClass
   - LawyerJumpsuit
+  - FunkyOfficeShoes
   - FunkyPager
   - AssistiveItems
   - Survival
@@ -36,6 +37,7 @@
   - FunkyEyewearDefaultUpperClass
   - LawyerNeck
   - LawyerJumpsuit
+  - FunkyOfficeShoes
   - FunkyPager
   - AssistiveItems
   - Survival

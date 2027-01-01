@@ -1,0 +1,7 @@
+- type: loadout
+  id: WorkBoots
+  groupBy: "boots"
+
+- type: loadout
+  id: EngineeringWinterBoots
+  groupBy: "boots"

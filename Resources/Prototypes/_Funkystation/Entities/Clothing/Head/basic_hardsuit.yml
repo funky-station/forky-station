@@ -1,0 +1,19 @@
+- type: entity
+  parent: ClothingHeadHardsuitBase
+  id: FunkyClothingHeadHelmetHardsuitBasic
+  name: basic hardsuit helmet
+  description: A basic-looking hardsuit helmet that provides minor protection against most sources of damage.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hardsuits/basic.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hardsuits/basic.rsi
+    clothingVisuals:
+      head:
+      - state: equipped-head
+  - type: HideLayerClothing
+    slots:
+    - Hair
+    - Snout
+    - HeadTop
+    - HeadSide

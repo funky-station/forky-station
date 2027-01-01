@@ -10,6 +10,7 @@
 - type: startingGear
   id: LawyerGear
   equipment:
+    shoes: !Remove
     id: LawyerWallet
     ears: ClothingHeadsetGrey
   inhand: !Clear

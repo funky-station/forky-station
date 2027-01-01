@@ -1,0 +1,7 @@
+- type: entity
+  id: ClothingHeadHatQMsoft
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Soft/qmsoft.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Soft/qmsoft.rsi

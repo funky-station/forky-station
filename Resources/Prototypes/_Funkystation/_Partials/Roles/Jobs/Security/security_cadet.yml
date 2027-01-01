@@ -14,6 +14,7 @@
 - type: startingGear
   id: SecurityCadetGear
   equipment:
+    shoes: !Remove
     eyes: !Remove
     id: SecurityCadetWallet
   storage:

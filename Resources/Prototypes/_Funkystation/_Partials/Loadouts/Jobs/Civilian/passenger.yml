@@ -29,3 +29,11 @@
 - type: loadout
   id: PassengerGloves
   effects: !Remove
+
+- type: loadout
+  id: BlackShoes
+  groupBy: "shoes"
+
+- type: loadout
+  id: WinterBoots
+  groupBy: "boots"

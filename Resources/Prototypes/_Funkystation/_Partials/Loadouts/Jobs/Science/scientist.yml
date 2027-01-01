@@ -8,6 +8,10 @@
   id: SkullBandana
   groupBy: "bandanas" # We can reuse this prototype but it has to play nicely with other bandanas
 
+- type: loadout
+  id: ScienceWinterBoots
+  groupBy: "boots"
+
 # TODO: Delete everything below this line when science gets re-uniformed
 # Jumpsuit
 - type: loadout

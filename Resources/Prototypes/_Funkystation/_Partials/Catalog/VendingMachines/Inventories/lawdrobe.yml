@@ -1,0 +1,5 @@
+- type: vendingMachineInventory
+  id: LawDrobeInventory
+  startingInventory:
+    FunkyClothingUniformCreamSuit: 1
+    FunkyClothingUniformCreamSuitSkirt: 1

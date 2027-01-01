@@ -1,0 +1,54 @@
+- type: loadoutGroup
+  id: FunkyGenericShoes
+  name: funky-loadout-group-shoes
+  loadouts:
+  - BlackShoes
+  - WhiteShoes
+  - BrownShoes
+  - FunkyLaceupShoes
+  - WinterBoots
+  - SalvageBoots
+  - CargoWinterBoots
+  - WorkBoots
+  - EngineeringWinterBoots
+
+- type: loadoutGroup
+  id: FunkyCaptainShoes
+  name: funky-loadout-group-shoes
+  loadouts:
+  - FunkyLaceupShoes
+  - ScienceWinterBoots
+
+- type: loadoutGroup
+  id: FunkyJanitorShoes
+  name: funky-loadout-group-shoes
+  loadouts:
+  - FunkyGaloshes
+  - FunkyBlueGaloshes
+  - FunkyOrangeGaloshes
+  - FunkyPurpleGaloshes
+
+- type: loadoutGroup
+  id: FunkyXOShoes
+  name: funky-loadout-group-shoes
+  loadouts:
+  - BrownShoes
+  - BlackShoes
+  - WhiteShoes
+  - FunkyLaceupShoes
+  - WinterBoots
+  - SalvageBoots
+  - CargoWinterBoots
+  - WorkBoots
+  - EngineeringWinterBoots
+  - ScienceWinterBoots
+
+- type: loadoutGroup
+  id: FunkyOfficeShoes
+  name: funky-loadout-group-shoes
+  loadouts:
+  - FunkyLaceupShoes
+  - BlackShoes
+  - WhiteShoes
+  - BrownShoes
+  - ScienceWinterBoots

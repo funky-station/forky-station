@@ -1,0 +1,208 @@
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingUniformJumpsuitStingray
+  name: cyber bartender suit
+  description: It's time to mix drinks and change lives.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/stingray.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/stingray.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformJumpskirtStingray
+  name: cyber bartender skirt
+  description: It's time to mix drinks and change lives.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/stingray.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/stingray.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingUniformNightclubSuit
+  name: nightclub suit
+  description: ID please?
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/nightclubsuit.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/nightclubsuit.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformNightclubSuitSkirt
+  name: nightclub suitskirt
+  description: ID please?
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/nightclubsuit.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/nightclubsuit.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingUniformMrSpaceWide
+  name: mr space wide suit
+  description: The unspoken attire for any hotel, motel, or branded inn activities.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/mrspacewide.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/mrspacewide.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformMrSpaceWideSkirt
+  name: mr space wide suitskirt
+  description: The unspoken attire for any hotel, motel, or branded inn activities.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/mrspacewide.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/mrspacewide.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingUniformBrownSuit
+  name: brown suit
+  description: Not even the worst coffee spills will show up on this puppy, guaranteed.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/brownsuit.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/brownsuit.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformBrownSuitSkirt
+  name: brown suitskirt
+  description: Not even the worst coffee spills will show up on this puppy, guaranteed.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/brownsuit.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/brownsuit.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingUniformCreamSuit
+  name: cream suit
+  description: A suit fit for a humble, small town gentleman with something to say.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/creamsuit.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/creamsuit.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformCreamSuitSkirt
+  name: cream suitskirt
+  description: A suit fit for a humble, small town gentleman with something to say.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/creamsuit.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/creamsuit.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingUniformSeniorBartender
+  name: senior bartender suit
+  description: But you are the bartender, you've always been the bartender.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/senior_bartender.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/senior_bartender.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformSeniorBartenderSkirt
+  name: senior bartender suitskirt
+  description: But you are the bartender, you've always been the bartender.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/senior_bartender.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/senior_bartender.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingUniformBrosBlazer
+  name: BROS blazer and jeans
+  description: BROS... Two!
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/brosblazer.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/brosblazer.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformBrosBlazerSkirt
+  name: BROS blazer and jeans skirt
+  description: BROS... Two!
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/brosblazer.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/brosblazer.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformJumpskirtReporter
+  name: reporter suitskirt
+  description: A good reporter remains a skeptic all their life.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/reporter.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/reporter.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformJumpskirtJournalist
+  name: journalist suitskirt
+  description: If journalism is good, it is controversial, by nature.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/journalist.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/journalist.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformJumpskirtBartenderPurple
+  name: purple bartender's uniform
+  description: A special purple outfit to serve drinks.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/bartender_purple.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/bartender_purple.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: FunkyClothingUniformJumpsuitChefBlue
+  name: blue chef uniform
+  description: Blue team, drop the bouillabaisse.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/chefblue.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/chefblue.rsi
+
+- type: entity
+  parent: ClothingUniformSkirtBase
+  id: FunkyClothingUniformJumpskirtChefBlue
+  name: blue chef uniform
+  description: Blue team, drop the bouillabaisse.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/chefblue.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirt/chefblue.rsi

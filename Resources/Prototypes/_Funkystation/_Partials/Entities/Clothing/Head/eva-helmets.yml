@@ -1,0 +1,23 @@
+- type: entity
+  id: ClothingHeadHelmetEVA
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Helmets/eva.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Helmets/eva.rsi
+
+- type: entity
+  id: ClothingHeadHelmetEVALarge
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Helmets/eva_large.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Helmets/eva_large.rsi
+
+- type: entity
+  id: ClothingHeadHelmetVoidParamed
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hardsuits/paramedhelm.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hardsuits/paramedhelm.rsi

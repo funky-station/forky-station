@@ -18,6 +18,7 @@
 - type: startingGear
   id: BotanistGear
   equipment:
+    shoes: !Remove
     id: BotanistWallet
     ears: ClothingHeadsetCargo
 

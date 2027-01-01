@@ -23,7 +23,6 @@
   id: FunkyMagistrateGear
   equipment:
     head: ClothingHeadHatPwig
-    shoes: ClothingShoesBootsLaceup
     id: MagistrateWallet
     ears: ClothingHeadsetMagistrate
     outerClothing: ClothingOuterRobesJudge

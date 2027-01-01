@@ -1,4 +1,49 @@
 - type: entity
+  parent: ClothingHandsBase
+  id: FunkyClothingHandsGlovesJanitorPurple
+  name: rubber gloves
+  description: High-quality rubber gloves, squeaky to do some cleaning!
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Hands/Gloves/Janitor/janitorpurple.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Hands/Gloves/Janitor/janitorpurple.rsi
+  - type: Fiber
+    fiberMaterial: fibers-rubber
+    fiberColor: fibers-purple
+  - type: FingerprintMask
+
+- type: entity
+  parent: ClothingHandsBase
+  id: FunkyClothingHandsGlovesJanitorTeal
+  name: rubber gloves
+  description: High-quality rubber gloves, squeaky to do some cleaning!
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Hands/Gloves/Janitor/janitorteal.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Hands/Gloves/Janitor/janitorteal.rsi
+  - type: Fiber
+    fiberMaterial: fibers-rubber
+    fiberColor: fibers-teal
+  - type: FingerprintMask
+
+- type: entity
+  parent: ClothingHandsBase
+  id: FunkyClothingHandsGlovesJanitorOrange
+  name: rubber gloves
+  description: High-quality rubber gloves, squeaky to do some cleaning!
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Hands/Gloves/Janitor/janitororange.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Hands/Gloves/Janitor/janitororange.rsi
+  - type: Fiber
+    fiberMaterial: fibers-rubber
+    fiberColor: fibers-orange
+  - type: FingerprintMask
+
+- type: entity
   parent: ClothingHandsGlovesJanitor
   id: FuClothingHandsGlovesJanitorInsul
   name: rubber gloves

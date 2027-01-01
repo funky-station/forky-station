@@ -1,0 +1,15 @@
+- type: entity
+  id: ClothingOuterHardsuitAtmos
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Hardsuits/atmospherics.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Hardsuits/atmospherics.rsi
+
+- type: entity
+  id: ClothingOuterHardsuitMedical
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Hardsuits/medical.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Hardsuits/medical.rsi

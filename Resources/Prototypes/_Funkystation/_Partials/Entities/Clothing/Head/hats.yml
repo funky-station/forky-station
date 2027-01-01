@@ -1,0 +1,23 @@
+- type: entity
+  id: ClothingHeadHatBeretQM
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hats/beret_qm.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hats/beret_qm.rsi
+
+- type: entity
+  id: ClothingHeadHatChef
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hats/chefhat.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hats/chefhat.rsi
+
+- type: entity
+  id: ClothingHeadHatPirateTricord
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hats/piratetricord.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hats/piratetricord.rsi
