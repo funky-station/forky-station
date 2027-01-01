@@ -1,0 +1,16 @@
+- type: job
+  id: TramDriver
+  supervisors: job-supervisors-captain # Makes the most sense as a placeholder until we figure out where to put the job, given they don't belong to any particular department
+
+- type: startingGear
+  id: TramDriverGear
+  equipment:
+    head: ClothingHeadHatTramDriver
+    jumpsuit: ClothingUniformJumpsuitTramDriver
+    id: TramDriverWallet
+    pocket2: PouchGeneric
+
+- type: chameleonOutfit
+  id: TramDriverChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

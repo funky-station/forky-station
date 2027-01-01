@@ -1,0 +1,7 @@
+- type: vendingMachineInventory
+  id: ChefDrobeInventory
+  startingInventory:
+    FunkyClothingOuterWinterChefBlue: 2
+    FunkyClothingOuterJacketChefBlue: 1
+    FunkyClothingUniformJumpsuitChefBlue: 1
+    FunkyClothingUniformJumpskirtChefBlue: 2

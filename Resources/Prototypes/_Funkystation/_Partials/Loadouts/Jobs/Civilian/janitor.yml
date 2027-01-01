@@ -1,0 +1,15 @@
+- type: loadout
+  id: JanitorJumpsuit
+  groupBy: "jumpsuits"
+
+- type: loadout
+  id: JanitorJumpskirt
+  groupBy: "jumpskirts"
+
+- type: loadout
+  id: JanitorRubberGloves
+  groupBy: "rubbergloves"
+
+- type: loadout
+  id: OrangeGloves
+  groupBy: "gloves" # We can reuse this prototype but it has to play nicely with other gloves

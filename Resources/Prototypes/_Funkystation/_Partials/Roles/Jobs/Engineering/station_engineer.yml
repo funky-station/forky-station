@@ -1,0 +1,19 @@
+- type: job
+  id: StationEngineer
+  requirements: !Clear
+  - !type:DepartmentTimeRequirement
+    department: Engineering
+    time: 4h
+  extendedAccess: !Remove
+
+
+- type: startingGear
+  id: StationEngineerGear
+  equipment:
+    id: EngineerWallet
+
+- type: chameleonOutfit
+  id: StationEngineerChameleonOutfit
+  equipment:
+    gloves: FuClothingHandsGlovesInsuls
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

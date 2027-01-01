@@ -1,0 +1,31 @@
+- type: entity
+  id: ClothingOuterBioGeneral
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Bio/general.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Bio/general.rsi
+
+- type: entity
+  id: ClothingOuterBioJanitor
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Bio/janitor.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Bio/janitor.rsi
+
+- type: entity
+  id: ClothingOuterBioScientist
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Bio/scientist.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Bio/scientist.rsi
+
+- type: entity
+  id: ClothingOuterBioSecurity
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Bio/security.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Bio/security.rsi

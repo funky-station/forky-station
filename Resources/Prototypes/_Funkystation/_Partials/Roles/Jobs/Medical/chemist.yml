@@ -1,0 +1,11 @@
+- type: startingGear
+  id: ChemistGear
+  equipment:
+    id: ChemistryWallet
+    pocket2: PouchMedical
+
+- type: chameleonOutfit
+  id: ChemistChameleonOutfit
+  equipment:
+    head: FuClothingHeadHatScrubcapBlack
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

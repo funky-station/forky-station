@@ -1,0 +1,26 @@
+# outer clothing
+
+- type: loadout
+  id: FunkyQMWindbreaker
+  equipment:
+    outerClothing: FuClothingOuterCoatWindbreakerQm
+
+- type: loadout
+  id: FunkyQMTophat
+  equipment:
+    head: FunkyClothingHeadHatQMFormal
+
+- type: loadout
+  id: FunkyQMPirateTricord
+  equipment:
+    head: ClothingHeadHatPirateTricord
+
+- type: loadout
+  id: FunkyQMFormalDress
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpskirtQMFormal
+
+- type: loadout
+  id: FunkyQMMilitarySuit
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpsuitQMMilitary

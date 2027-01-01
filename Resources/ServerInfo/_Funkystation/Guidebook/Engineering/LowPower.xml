@@ -1,0 +1,18 @@
+<Document>
+# Low Power Mode
+The station begins every shift in [color=#f9a524]low power mode[/color]. Main lighting, vendors and most other equipment are switched off, which conserves the station's [textlink="batteries" link="PowerStorage"] until an engine is running.
+
+Emergency lighting provides a low, warm light until main power is restored.
+
+## Restoring Main Power
+<Box>
+  <GuideEntityEmbed Entity="ComputerPowerMonitoring"/>
+</Box>
+
+Main power is controlled from any [textlink="power monitoring computer." link="InspectingPower"] Press [color=cyan]PWR[/color] under MAIN POWER. Engineering access is required.
+
+Confirm that an engine is running first. Without one, the batteries can run out within minutes.
+
+## Returning to Low Power
+Press [color=cyan]PWR[/color] again to return the station to low power mode. This is recommended if an engine fails, to conserve the batteries during repairs.
+</Document>

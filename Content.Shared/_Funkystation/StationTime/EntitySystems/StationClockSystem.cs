@@ -65,7 +65,10 @@ public sealed partial class StationClockSystem : EntitySystem
                     ("time", _stationTime.FormatTime(time, comp.ShowSeconds)))
                 : Loc.GetString("station-clock-examine-time",
                     ("time", _stationTime.FormatTime(time, comp.ShowSeconds))),
-            priority: 1);
+            priority: 2);
+
+        // turns out knowing how long a round has gone on for is pretty fucking important :sob:
+        args.PushMarkup(Loc.GetString("funky-station-clock-examine-shift"), priority: 1);
 
         if (!comp.ShowTemperature)
             return;

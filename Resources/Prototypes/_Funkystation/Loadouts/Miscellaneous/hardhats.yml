@@ -1,0 +1,19 @@
+- type: loadout
+  id: FunkyHardhatBlack
+  equipment:
+    head: FuClothingHeadHatHardhatBlack
+  groupBy: "hardhats"
+
+- type: loadout
+  id: FunkyHardhatOffwhite
+  equipment:
+    head: FuClothingHeadHatHardhatOffwhite
+  groupBy: "hardhats"
+
+# Technically identical to ChiefEngineerHead but that's a godawful name for a loadout so we're making our own version
+# We're only using this for Scientists anyway, Chief Engineer uses the off-white version like their Station Engineer subordinates
+- type: loadout
+  id: FunkyHardhatWhite
+  equipment:
+    head: ClothingHeadHatHardhatWhite
+  groupBy: "hardhats"

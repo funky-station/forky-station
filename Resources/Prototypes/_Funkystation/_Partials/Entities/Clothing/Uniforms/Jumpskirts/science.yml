@@ -1,0 +1,7 @@
+- type: entity
+  id: ClothingUniformJumpskirtRoboticist
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Science/roboticist.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Science/roboticist.rsi

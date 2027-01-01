@@ -46,8 +46,11 @@
         - id: Multitool
         - id: HolofanProjector
         - id: GasAnalyzer
-        - id: trayScanner
-        - id: WarningTapeRollEngineering # Funky
+        # Funky start - Can't partial container fills yet
+        #- id: trayScanner
+        - id: ClothingHeadHatWeldingMaskFlameBlue
+        - id: WarningTapeRollEngineering
+        # Funky end
 
 - type: entityTable
   id: BeltSecurityEntityTable

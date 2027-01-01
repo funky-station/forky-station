@@ -155,6 +155,7 @@
     sprite: Objects/Weapons/Guns/Shotguns/enforcer_inhands_64x.rsi
   - type: BallisticAmmoProvider
   - type: GunRequiresWield #remove when inaccuracy on spreads is fixed
+  - type: SerialNumber #funky
 
 - type: entity
   parent: WeaponShotgunEnforcer
@@ -329,4 +330,4 @@
         rolloffFactor: 1.3
     fireRate: 2
   - type: GunSpreadModifier
-    spread: 1.2
+    spread: 0.8

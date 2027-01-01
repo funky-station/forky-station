@@ -25,6 +25,15 @@
 # overalls
 
 - type: entity
+  parent: [ClothingUniformBase, BaseCommandContraband]
+  id: FunkyClothingUniformOverallsCE
+  name: chief engineer's overalls
+  description: A pair of heavier-duty durathread overalls with an black shirt.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Engineering/Overalls/ce.rsi
+
+- type: entity
   parent: ClothingUniformBase
   id: FuClothingUniformOverallsEngineering
   name: engineering overalls
@@ -47,6 +56,15 @@
     sprite: _Funkystation/Clothing/Uniforms/Engineering/Overalls/engi_grease.rsi
 
 # pants two piece sets
+
+- type: entity
+  parent: [ClothingUniformBase, BaseCommandContraband]
+  id: FunkyClothingUniformShirtPantsCE
+  name: chief engineer's dress shirt
+  description: A pair of heavier-duty durathread pants with a black button-up shirt.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Engineering/TwoPiecePants/ce.rsi
 
 - type: entity
   parent: ClothingUniformBase

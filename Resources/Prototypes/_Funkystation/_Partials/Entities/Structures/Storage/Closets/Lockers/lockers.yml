@@ -1,0 +1,6 @@
+# TODO: Deprecate this locker (and the filled variant) in favour of one or more specific supplies lockers
+- type: entity
+  id: LockerAtmospherics
+  components:
+  - type: AccessReader
+    access: !Clear [["Engineering"]]

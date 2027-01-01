@@ -20,7 +20,7 @@ using Content.Shared.Tag;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Popups;
 using Content.Shared._Funkystation.Handwriting; // funky
-using Content.Client._FunkyStation.Handwriting; // funky
+using Content.Client._Funkystation.Handwriting; // funky
 
 namespace Content.Client.Paper.UI
 {
@@ -73,6 +73,7 @@ namespace Content.Client.Paper.UI
 
         public event Action<string>? OnSaved;
         public event Action<int>? OnSignatureRequested;
+        public event Action? OnWriting; // funky, scribbles while you write
 
         private int _MaxInputLength = -1;
         public int MaxInputLength
@@ -113,6 +114,8 @@ namespace Content.Client.Paper.UI
             Input.OnTextChanged += args =>
             {
                 UpdateFillState();
+                if (Input.HasKeyboardFocus() && Input.TextLength > 0) // funky
+                    OnWriting?.Invoke();
             };
 
             SaveButton.OnPressed += _ =>
@@ -458,6 +461,7 @@ namespace Content.Client.Paper.UI
             var cancel = new Button { Text = Loc.GetString("paper-form-dialog-cancel") };
 
             editContainer.AddChild(edit);
+            edit.OnTextChanged += _ => OnWriting?.Invoke(); // funky
 
             // Handle OK button press - save the form data if text was entered
             ok.OnPressed += _ =>

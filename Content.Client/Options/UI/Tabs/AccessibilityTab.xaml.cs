@@ -22,6 +22,7 @@ public sealed partial class AccessibilityTab : Control
         Control.AddOptionCheckBox(CCVars.DisableDrunkOverlay, DisableDrunkOverlayCheckBox);
         Control.AddOptionCheckBox(CCVars.DisableFlashEffect, DisableFlashEffectCheckBox);
         Control.AddOptionCheckBox(CCVars.DisableHeatDistortion, DisableHeatDistortionCheckBox);
+        Control.AddOptionCheckBox(LightingCVars.DisableFlicker, DisableLightFlickerCheckBox); // funky
         Control.AddOptionCheckBox(CCVars.DisableNightVisionNoise, DisableNightVisionNoiseCheckBox);
         Control.AddOptionCheckBox(CCVars.DisableRainbowOverlay, DisableRainbowOverlayCheckBox);
         Control.AddOptionCheckBox(CCVars.DisableSinguloWarp, DisableSinguloWarpCheckBox);
@@ -37,6 +38,7 @@ public sealed partial class AccessibilityTab : Control
         Control.AddOptionColorSlider(CCVars.ChatHighlightsColor, HighlightsColorSlider);
 
         // funky start
+        Control.AddOptionCheckBox(InteractionOutlineCVars.UseCustomInteractionOutlineColors, UseCustomInteractionOutlineColors);
         Control.AddOptionColorSlider(InteractionOutlineCVars.ValidInteractionOutlineColor,
             ValidInteractionOutlineColorSlider);
         Control.AddOptionColorSlider(InteractionOutlineCVars.InvalidInteractionOutlineColor,

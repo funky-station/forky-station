@@ -1,0 +1,16 @@
+# Glasses
+- type: loadout
+  id: Glasses
+  groupBy: "glasses"
+
+# Jamjar
+- type: loadout
+  id: GlassesJamjar
+  effects: !Remove
+  groupBy: "glasses"
+
+# Jensen
+- type: loadout
+  id: GlassesJensen
+  effects: !Remove
+  groupBy: "glasses"

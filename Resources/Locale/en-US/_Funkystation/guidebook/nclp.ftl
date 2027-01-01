@@ -5,6 +5,9 @@ guide-entry-nclp-article-1-section-01 = Alert Levels
 guide-entry-nclp-article-1-section-02 = Procedural Regulations
 guide-entry-nclp-article-1-section-03 = Order of Succession
 
+guide-entry-nclp-protestregs = Assembly Regulations
+guide-entry-nclp-revoltregs = Revolt Suppression Protocol
+
 guide-entry-nclp-article-2 = Article 2: Corporate Law
 guide-entry-nclp-article-2-section-01 = Definitions
 guide-entry-nclp-article-2-section-02 = Searches
@@ -27,6 +30,8 @@ guide-entry-nclp-article-3-section-07 = Science SOP
 guide-entry-nclp-article-3-section-08 = Service SOP
 guide-entry-nclp-article-3-section-09 = Civilians SOP
 guide-entry-nclp-article-3-section-10 = Addendum: ASC Provisional SOP
+
+funky-guide-entry-nclp-article-4 = Article 4: Union Rights & Regulations
 
 guide-entry-nclp-article-5 = Article 5: Sentencing & Court Guidelines
 guide-entry-nclp-article-5-section-01 = Definitions

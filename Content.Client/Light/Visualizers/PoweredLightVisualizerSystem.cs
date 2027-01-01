@@ -1,8 +1,10 @@
+using Content.Shared._Funkystation.CCVar; // funky
 using Content.Shared.Light;
 using Robust.Client.Animations;
 using Robust.Client.GameObjects;
 using Robust.Shared.Animations;
 using Robust.Shared.Audio.Systems;
+using Robust.Shared.Configuration; // funky
 using Robust.Shared.Random;
 
 namespace Content.Client.Light.Visualizers;
@@ -11,12 +13,42 @@ public sealed partial class PoweredLightVisualizerSystem : VisualizerSystem<Powe
 {
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private IConfigurationManager _cfg = null!; // funky
+    [Dependency] private PointLightSystem _pointLight = null!; // funky
+    private bool _noFlicker; // funky
 
     public override void Initialize()
     {
         base.Initialize();
         SubscribeLocalEvent<PoweredLightVisualsComponent, AnimationCompletedEvent>(OnAnimationCompleted);
+        Subs.CVar(_cfg, LightingCVars.DisableFlicker, OnFlickerChanged, true); // funky
     }
+
+    // funky start - accessibility option for flickering lights
+    private void OnFlickerChanged(bool disabled)
+    {
+        _noFlicker = disabled;
+
+        var query = EntityQueryEnumerator<PoweredLightVisualsComponent, SpriteComponent>();
+        while (query.MoveNext(out var uid, out var comp, out var sprite))
+        {
+            if (!comp.IsBlinking)
+                continue;
+
+            var player = EnsureComp<AnimationPlayerComponent>(uid);
+            if (!disabled)
+            {
+                AnimationSystem.Play((uid, player), BlinkingAnimation(comp), PoweredLightVisualsComponent.BlinkingAnimationKey);
+                continue;
+            }
+
+            // might've been caught mid blink
+            AnimationSystem.Stop(uid, player, PoweredLightVisualsComponent.BlinkingAnimationKey);
+            _pointLight.SetEnabled(uid, true);
+            SpriteSystem.LayerSetRsiState((uid, sprite), PoweredLightLayers.Base, comp.SpriteStateMap[PoweredLightState.On]);
+        }
+    }
+    // funky end
 
     protected override void OnAppearanceChange(EntityUid uid, PoweredLightVisualsComponent comp, ref AppearanceChangeEvent args)
     {
@@ -56,7 +88,7 @@ public sealed partial class PoweredLightVisualizerSystem : VisualizerSystem<Powe
             return;
         if (args.Key != PoweredLightVisualsComponent.BlinkingAnimationKey)
             return;
-        if (!comp.IsBlinking)
+        if (!comp.IsBlinking || _noFlicker) // funky, no flicker
             return;
 
         AnimationSystem.Play((uid, animationPlayer), BlinkingAnimation(comp), PoweredLightVisualsComponent.BlinkingAnimationKey);
@@ -74,6 +106,9 @@ public sealed partial class PoweredLightVisualizerSystem : VisualizerSystem<Powe
         comp.IsBlinking = shouldBeBlinking;
 
         var animationPlayer = EnsureComp<AnimationPlayerComponent>(uid);
+        if (shouldBeBlinking && _noFlicker) // funky
+            return;
+
         if (shouldBeBlinking)
         {
             AnimationSystem.Play((uid, animationPlayer), BlinkingAnimation(comp), PoweredLightVisualsComponent.BlinkingAnimationKey);

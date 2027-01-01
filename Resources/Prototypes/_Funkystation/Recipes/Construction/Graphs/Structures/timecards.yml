@@ -1,0 +1,101 @@
+- type: constructionGraph
+  id: FunkyPunchClockGraph
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: frame
+      steps:
+      - material: Plastic
+        amount: 3
+        doAfter: 2
+
+  - node: frame
+    entity: FunkyPunchClockFrame
+    edges:
+    - to: start
+      completed:
+      - !type:GivePrototype
+        prototype: SheetPlastic1
+        amount: 3
+      - !type:DeleteEntity {}
+      steps:
+      - tool: Screwing
+        doAfter: 2
+    - to: wired
+      steps:
+      - material: Cable
+        amount: 2
+        doAfter: 1
+
+  - node: wired
+    entity: FunkyPunchClockFrame
+    edges:
+    - to: frame
+      completed:
+      - !type:GivePrototype
+        prototype: CableApcStack1
+        amount: 2
+      steps:
+      - tool: Cutting
+        doAfter: 1
+    - to: electronics
+      steps:
+      - tag: TimerSignalElectronics
+        name: construction-graph-tag-signal-timer-electronics
+        icon:
+          sprite: Objects/Misc/module.rsi
+          state: charger_APC
+        doAfter: 1
+
+  - node: electronics
+    entity: FunkyPunchClockFrame
+    edges:
+    - to: wired
+      completed:
+      - !type:GivePrototype
+        prototype: SignalTimerElectronics
+        amount: 1
+      steps:
+      - tool: Prying
+        doAfter: 1
+    - to: clock
+      steps:
+      - tool: Screwing
+        doAfter: 2
+
+  - node: clock
+    entity: FunkyPunchClock
+    edges:
+    - to: electronics
+      completed:
+      - !type:EmptyAllContainers # cards fall out
+      steps:
+      - tool: Screwing
+        doAfter: 4
+
+- type: constructionGraph
+  id: FunkyPunchCardRackGraph
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: rack
+      steps:
+      - material: Steel
+        amount: 2
+        doAfter: 2
+
+  - node: rack
+    entity: FunkyPunchCardRack
+    edges:
+    - to: start
+      completed:
+      - !type:GivePrototype
+        prototype: SheetSteel1
+        amount: 2
+      - !type:EmptyAllContainers
+      - !type:DeleteEntity {}
+      steps:
+      - tool: Screwing
+        doAfter: 4

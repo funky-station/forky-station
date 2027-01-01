@@ -1,0 +1,15 @@
+- type: entity
+  id: ClothingUniformJumpskirtQM
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Cargo/qm.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Cargo/qm.rsi
+
+- type: entity
+  id: ClothingUniformJumpskirtQMTurtleneck
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Cargo/qmturtleskirt.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpskirts/Cargo/qmturtleskirt.rsi

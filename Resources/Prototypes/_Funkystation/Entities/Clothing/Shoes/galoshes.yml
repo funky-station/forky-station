@@ -1,0 +1,53 @@
+- type: entity
+  parent: [ClothingShoesBase, BaseJanitorContraband]
+  id: FunkyClothingShoesBlueGaloshes
+  name: blue galoshes
+  description: BLUE rubber boots. Why are they blue? We will never know.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Specific/blue_galoshes.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Specific/blue_galoshes.rsi
+  - type: NoSlip
+  - type: SlowedOverSlippery
+    slowdownModifier: 0.7
+  - type: NoFootprints
+  - type: SpeedModifierContactCapClothing
+    maxContactSprintSlowdown: 0.7
+    maxContactWalkSlowdown: 0.7
+
+- type: entity
+  parent: [ClothingShoesBase, BaseJanitorContraband]
+  id: FunkyClothingShoesOrangeGaloshes
+  name: orange galoshes
+  description: ORANGE rubber boots. Why are they orange? We will never know.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Specific/orange_galoshes.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Specific/orange_galoshes.rsi
+  - type: NoSlip
+  - type: SlowedOverSlippery
+    slowdownModifier: 0.7
+  - type: NoFootprints
+  - type: SpeedModifierContactCapClothing
+    maxContactSprintSlowdown: 0.7
+    maxContactWalkSlowdown: 0.7
+
+- type: entity
+  parent: [ClothingShoesBase, BaseJanitorContraband]
+  id: FunkyClothingShoesPurpleGaloshes
+  name: purple galoshes
+  description: PURPLE rubber boots. Why are they purple? We will never know.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Specific/purple_galoshes.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Specific/purple_galoshes.rsi
+  - type: NoSlip
+  - type: SlowedOverSlippery
+    slowdownModifier: 0.7
+  - type: NoFootprints
+  - type: SpeedModifierContactCapClothing
+    maxContactSprintSlowdown: 0.7
+    maxContactWalkSlowdown: 0.7

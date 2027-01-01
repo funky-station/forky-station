@@ -1,3 +1,4 @@
+using System.Numerics;
 using Content.Client.Eye;
 using Content.Shared._ES.Viewcone;
 using Content.Shared._ES.Viewcone.Components;
@@ -18,6 +19,7 @@ public sealed partial class ESViewconeConeOverlay : Overlay
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private IPrototypeManager _proto = default!;
     private readonly ESViewconeAngleSystem _angle;
+    private readonly SharedTransformSystem _xformSystem; // Funky
 
     public override OverlaySpace Space => OverlaySpace.WorldSpace;
     public override bool RequestScreenTexture => true;
@@ -37,12 +39,14 @@ public sealed partial class ESViewconeConeOverlay : Overlay
     private float _coneFeather;
     private float _coneIgnoreRadius;
     private float _coneIgnoreFeather;
+    private Vector2 _playerPosition; // Funky
 
     public ESViewconeConeOverlay()
     {
         IoCManager.InjectDependencies(this);
 
         _angle = _ent.EntitySysManager.GetEntitySystem<ESViewconeAngleSystem>();
+        _xformSystem = _ent.EntitySysManager.GetEntitySystem<SharedTransformSystem>(); // Funky
 
         _viewconeShader = _proto.Index(ShaderPrototype).InstanceUnique();
         ZIndex = -6;
@@ -75,12 +79,26 @@ public sealed partial class ESViewconeConeOverlay : Overlay
             if (args.Viewport.Eye != eye.Eye)
                 continue;
 
+            // Funky start
+            var worldPosition = _xformSystem.GetWorldPosition(xform);
+
+            // There's no need to add the EyeComponent offset to worldPosition
+            // WorldToLocal already calculates it
+            _playerPosition = args.Viewport.WorldToLocal(worldPosition);
+
+            // Why: Pixels in local space are counted from the top
+            // the shader engine counts them from the bottom.
+            // Example
+            // Local: Y = 100 | Fragment: Y = Viewport.Size.Y - 100
+            _playerPosition.Y = args.Viewport.Size.Y - _playerPosition.Y;
+            // Funky end
+
             // todo dont really like that this has to get the angle twice (once here and once in the alpha overlay)
             // but its not really like its a huge inefficiency (this only has to happen twice per frame and its like a trivial event relay with no logic)
             // and i really dont want to make it stateful
             _coneAngle = _angle.GetModifiedViewconeAngle((uid, viewcone));
             _coneFeather = _coneAngle <= 0f ? 0.01f : viewcone.ConeFeather; // semi-hack to make 0-angle viewcone look correct
-            _coneIgnoreRadius = (viewcone.ConeIgnoreRadius - viewcone.ConeIgnoreFeather) * 50f;
+            _coneIgnoreRadius = (_angle.GetModifiedConeIgnoreRadius((uid, viewcone)) - viewcone.ConeIgnoreFeather) * 50f; // funky
             _coneIgnoreFeather = Math.Max(viewcone.ConeIgnoreFeather * 200f, 8f);
             _eyeEntity = (uid, eye, viewcone, xform);
             break;
@@ -106,6 +124,7 @@ public sealed partial class ESViewconeConeOverlay : Overlay
         _viewconeShader.SetParameter("ConeIgnoreFeather", _coneIgnoreFeather);
         _viewconeShader.SetParameter("GrainMult", _grainMult);
         _viewconeShader.SetParameter("DarkenAmount", _darkenAmount);
+        _viewconeShader.SetParameter("PlayerPosition", _playerPosition); // Funky
 
         worldHandle.UseShader(_viewconeShader);
         worldHandle.DrawRect(viewport, Color.White);

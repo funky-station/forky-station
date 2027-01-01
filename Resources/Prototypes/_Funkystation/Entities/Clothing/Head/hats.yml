@@ -13,6 +13,21 @@
     tags:
     - ClothMade
 
+# Chief Engineer's conductor hat
+- type: entity
+  parent: [ClothingHeadBase, BaseCommandContraband]
+  id: FunkyClothingHeadHatCE
+  name: chief engineer's conductor hat
+  description: A conductor can either mean a leader or something that large amounts of electricity course through. Chief engineers tend to be both.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hats/ce.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hats/ce.rsi
+  - type: Tag
+    tags:
+    - WhitelistChameleon
+
 # scrub caps
 - type: entity
   parent: ClothingHeadBase
@@ -117,6 +132,7 @@
   - type: Tag
     tags:
     - ClothMade
+    - WhitelistChameleon
 
 # Hospitality Director's hat
 - type: entity
@@ -149,3 +165,23 @@
   - type: Tag
     tags:
     - ClothMade
+    - WhitelistChameleon
+
+- type: entity
+  parent: [ClothingHeadBase, BaseCommandContraband]
+  id: FunkyClothingHeadHatXO
+  name: executive officer's cap
+  description: A stylish cap worn by the Executive Officer. Shows paperwork who's in charge.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hats/hopcap.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hats/hopcap.rsi
+  - type: Tag
+    tags:
+    - PetWearable
+    - CorgiWearable
+    - ClothMade
+    - Recyclable
+    - HamsterWearable
+    - WhitelistChameleon

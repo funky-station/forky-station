@@ -1,0 +1,16 @@
+- type: job
+  id: Passenger
+  name: funky-job-name-assistant
+  description: funky-job-description-assistant
+
+- type: startingGear
+  id: PassengerGear
+  equipment:
+    id: PassengerWallet
+    pocket2: PouchGeneric
+
+- type: chameleonOutfit
+  id: PassengerChameleonOutfit
+  equipment:
+    gloves: FuClothingHandsGlovesInsulsBudget
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

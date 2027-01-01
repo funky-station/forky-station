@@ -1,0 +1,18 @@
+- type: job
+  id: Bartender
+  requirements: !Remove
+  supervisors: funky-job-supervisors-hd
+  extendedAccess:
+  - !Remove Hydroponics
+
+- type: startingGear
+  id: BartenderGear
+  equipment:
+    shoes: !Remove
+    id: BartenderWallet
+    pocket2: PouchGeneric
+
+- type: chameleonOutfit
+  id: BartenderChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

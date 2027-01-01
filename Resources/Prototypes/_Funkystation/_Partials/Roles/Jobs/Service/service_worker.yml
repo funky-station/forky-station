@@ -1,0 +1,17 @@
+- type: job
+  id: ServiceWorker
+  requirements: !Remove
+  supervisors: funky-job-supervisors-hd
+  extendedAccess: !Remove
+
+- type: startingGear
+  id: ServiceWorkerGear
+  equipment:
+    shoes: !Remove
+    id: ServiceWorkerWallet
+    pocket2: PouchGeneric
+
+- type: chameleonOutfit
+  id: ServiceWorkerChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

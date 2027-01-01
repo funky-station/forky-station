@@ -23,6 +23,12 @@
     path: /Audio/_Funkystation/Lobby/the_great_message_alien_kids.ogg
 
 - type: jukebox
+  id: AlienKidsFunkmas
+  name: Interdimensional Infants - A Funkmas Song!
+  path:
+    path: /Audio/_Funkystation/Lobby/funkmas_song.ogg
+
+- type: jukebox
   id: AlienKidsAnAlienSong
   name: Alien Kids - An Alien Song
   path:

@@ -1,0 +1,13 @@
+- type: entity
+  parent: MarkerBase
+  id: SpawnMobPig
+  name: Pig Spawner
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - state: pig
+      sprite: Mobs/Animals/pig.rsi
+  - type: ConditionalSpawner
+    prototypes:
+    - MobPig
