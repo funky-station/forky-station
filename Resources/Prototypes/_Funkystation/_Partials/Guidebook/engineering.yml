@@ -1,0 +1,4 @@
+- type: guideEntry
+  id: Power
+  children:
+  - FunkyLowPower

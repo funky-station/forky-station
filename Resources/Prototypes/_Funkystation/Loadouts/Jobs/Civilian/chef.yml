@@ -1,0 +1,19 @@
+- type: loadout
+  id: FunkyChefJumpsuitBlue
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpsuitChefBlue
+
+- type: loadout
+  id: FunkyChefJumpskirtBlue
+  equipment:
+    jumpsuit: FunkyClothingUniformJumpskirtChefBlue
+
+- type: loadout
+  id: FunkyChefJacketBlue
+  equipment:
+    outerClothing: FunkyClothingOuterJacketChefBlue
+
+- type: loadout
+  id: FunkyChefWintercoatBlue
+  equipment:
+    outerClothing: FunkyClothingOuterWinterChefBlue

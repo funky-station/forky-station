@@ -1,10 +1,18 @@
 - type: job
   id: Librarian
   supervisors: funky-job-supervisors-hd
+  access:
+  - Library
 
 - type: startingGear
   id: LibrarianGear
   equipment:
+    shoes: !Remove
     id: LibrarianWallet
+    pocket1: FunkyPouchLibrarian
     pocket2: HandLabeler
-    pocket1: PouchGeneric
+
+- type: chameleonOutfit
+  id: LibrarianChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

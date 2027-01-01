@@ -1,8 +1,6 @@
-# Still currently called "head of security" whatever to avoid player facing changes
-# Will be updated later
 - type: loadoutGroup
   id: FunkyCommandantHead
-  name: loadout-group-head-of-security-head
+  name: funky-loadout-group-head
   minLimit: 0
   loadouts:
   - FunkyCommandantHat
@@ -10,7 +8,7 @@
 
 - type: loadoutGroup
   id: FunkyCommandantUniform
-  name: loadout-group-head-of-security-jumpsuit
+  name: funky-loadout-group-uniform
   loadouts:
   - FunkyCommandantService
   - FunkyCommandantDressPants
@@ -21,7 +19,7 @@
 
 - type: loadoutGroup
   id: FunkyCommandantNeck
-  name: loadout-group-head-of-security-neck
+  name: funky-loadout-group-neckwear
   minLimit: 0
   loadouts:
   - FunkyCommandantCloak
@@ -29,7 +27,7 @@
 
 - type: loadoutGroup
   id: FunkyCommandantOuterClothing
-  name: loadout-group-head-of-security-outerclothing
+  name: funky-loadout-group-outer-clothing
   loadouts:
   - FunkyCommandantCoat
   - FunkyCommandantWinterCoat
@@ -44,28 +42,15 @@
   - FunkySecurityWhistle
 
 - type: loadoutGroup
-  id: FunkyWardenNeck
-  name: funky-loadout-group-warden-neck
-  minLimit: 0
-  loadouts:
-  - FunkySecurityMessTie
-
-- type: loadoutGroup
   id: FunkySecurityGloves
-  name: funky-loadout-group-security-gloves
+  name: funky-loadout-group-gloves
   loadouts:
   - FunkyBlackGloves
   - FunkyWhiteGloves
 
 - type: loadoutGroup
   id: FunkySecurityNeck
-  name: funky-loadout-group-security-neck
+  name: funky-loadout-group-neckwear
   minLimit: 0
   loadouts:
   - FunkySecurityMessTie
-
-- type: loadoutGroup
-  id: FunkySecurityCadetHat
-  name: funky-loadout-group-security-cadet-hat
-  loadouts:
-  - FunkySecurityCadetHat

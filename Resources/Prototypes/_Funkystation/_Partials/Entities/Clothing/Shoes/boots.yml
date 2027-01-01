@@ -1,0 +1,157 @@
+- type: entity
+  id: ClothingShoesBootsWork
+  description: Lace-up work boots for the especially blue-collar.
+
+- type: entity
+  id: ClothingShoesBootsJack
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/jackboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/jackboots.rsi
+
+- type: entity
+  id: ClothingShoesBootsSalvage
+  name: steel-toed boots
+  description: Robust steel-toed boots for working in hazardous environments. Reinforced with real steel!
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/steeltoeboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/steeltoeboots.rsi
+
+- type: entity
+  id: ClothingShoesBootsCombat
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/combatboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/combatboots.rsi
+
+- type: entity
+  id: ClothingShoesHighheelBoots
+  description: Snazy boots for when you want to be stylish, yet prepared. Truly the height of fashion.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/highheelboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/highheelboots.rsi
+    clothingVisuals:
+      shoes:
+      - state: equipped-FEET
+        offset: "0, -0.03125"
+
+- type: entity
+  id: ClothingShoesBootsMerc
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/mercboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/mercboots.rsi
+
+- type: entity
+  id: ClothingShoesBootsWinter
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/winterboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/winterboots.rsi
+
+- type: entity
+  id: ClothingShoesBootsWinterCargo
+  name: insulated steel-toed boots
+  description: A pair of insulated steel-toed boots great for working in cold and otherwise hazardous environments.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/insulatedsteeltoeboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/insulatedsteeltoeboots.rsi
+
+- type: entity
+  id: ClothingShoesBootsWinterEngi
+  name: insulated boots
+  description: Insulated steel-toed boots great for protecting against the elements and not much else. Comes with weather-proof rubber soles for what it's worth.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/insulatedboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/insulatedboots.rsi
+
+- type: entity
+  id: ClothingShoesBootsWinterMed
+  name: covered boots
+  description: Plastic-covered boots that are easy to clean from any patient "accidents" that may occur. Try not to overheat in them.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/coveredboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/coveredboots.rsi
+
+- type: entity
+  id: ClothingShoesBootsWinterSci
+  name: designer winter boots
+  description: White and stylish winter boots that you just know are walking home with scuff marks.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/winterbootsdesigner.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/winterbootsdesigner.rsi
+
+- type: entity
+  id: ClothingShoesBootsWinterSec
+  name: insulated jackboots
+  description: NanoTrasen-issue Security winter boots for cold combat scenarios or cold combat situations. All cold combat, all the time.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/insulatedjackboots.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/insulatedjackboots.rsi
+
+- type: entity
+  id: ClothingShoesBootsWinterSyndicate
+  name: syndicate winter boots
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/winterbootssyndicate.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/winterbootssyndicate.rsi
+
+- type: entity
+  id: ClothingShoesBootsWinterWeb
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/winterbootsweb.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/winterbootsweb.rsi
+
+- type: entity
+  id: ClothingShoesBootsCowboyBrown
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/cowboybootsbrown.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/cowboybootsbrown.rsi
+
+- type: entity
+  id: ClothingShoesBootsCowboyBlack
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/cowboybootsblack.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/cowboybootsblack.rsi
+
+- type: entity
+  id: ClothingShoesBootsCowboyWhite
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/cowboybootswhite.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/cowboybootswhite.rsi
+
+- type: entity
+  id: ClothingShoesBootsCowboyFancy
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Shoes/Boots/cowboybootsfancy.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Shoes/Boots/cowboybootsfancy.rsi

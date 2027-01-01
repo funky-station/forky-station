@@ -52,7 +52,6 @@
   - Brig
   - Lawyer
   - Cargo
-  - Atmospherics
   - Medical
   - GenpopEnter
   - GenpopLeave
@@ -71,12 +70,10 @@
 - type: startingGear
   id: FunkyXOGear
   equipment:
-    shoes: ClothingShoesColorBrown
     id: XOPDA
     gloves: ClothingHandsGlovesHop
     ears: ClothingHeadsetAltCommand
     belt: BoxFolderClipboardThreePapers
-    eyes: ClothingEyesHudCommand
   storage:
     back:
     - Flash
@@ -86,8 +83,7 @@
   job: FunkyExecutiveOfficer
   hasMindShield: true
   equipment:
-    head: ClothingHeadHatHopcap
+    head: FunkyClothingHeadHatXO
     eyes: ClothingEyesHudCommand
     mask: ClothingMaskNeckGaiterRed
-    neck: ClothingNeckCloakHop
-    outerClothing: ClothingOuterWinterHoP
+    outerClothing: FunkyClothingOuterWinterXO

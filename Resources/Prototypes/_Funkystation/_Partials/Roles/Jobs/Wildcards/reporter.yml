@@ -8,6 +8,12 @@
 - type: startingGear
   id: ReporterGear
   equipment:
+    shoes: !Remove
     id: ReporterWallet
     ears: ClothingHeadsetGrey
     pocket2: PouchGeneric
+
+- type: chameleonOutfit
+  id: ReporterChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

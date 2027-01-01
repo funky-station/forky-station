@@ -1,0 +1,60 @@
+- type: entity
+  id: ClothingOuterWinterCE
+  suffix: Deprecated # Use FunkyClothingOuterInsulatedCE instead
+
+- type: entity
+  id: ClothingOuterWinterBar
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/bar_coat.rsi
+    layers: !Clear
+    - state: icon
+  - type: Item
+    inhandVisuals:
+      left: !Clear
+      - state: inhand-left
+      right: !Clear
+      - state: inhand-right
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/bar_coat.rsi
+    clothingVisuals:
+      outerClothing: !Clear
+      - state: equipped-OUTERCLOTHING
+
+- type: entity
+  id: ClothingOuterWinterChef
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Coats/chef_freezer_coat.rsi
+    layers: !Clear
+    - state: icon
+  - type: Item
+    inhandVisuals:
+      left: !Clear
+      - state: inhand-left
+      right: !Clear
+      - state: inhand-right
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Coats/chef_freezer_coat.rsi
+    clothingVisuals:
+      outerClothing: !Clear
+      - state: equipped-OUTERCLOTHING
+
+- type: entity
+  id: ClothingOuterWinterQM
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/qm_winter_coat.rsi
+    layers: !Clear
+    - state: icon
+  - type: Item
+    inhandVisuals:
+      left: !Clear
+      - state: inhand-left
+      right: !Clear
+      - state: inhand-right
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/qm_winter_coat.rsi
+    clothingVisuals:
+      outerClothing: !Clear
+      - state: equipped-OUTERCLOTHING

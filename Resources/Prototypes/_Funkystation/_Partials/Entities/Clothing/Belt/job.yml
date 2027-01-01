@@ -1,0 +1,23 @@
+- type: entity
+  id: ClothingBeltChiefEngineer
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Belt/ce_belt.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Belt/ce_belt.rsi
+
+- type: entity
+  id: ClothingBeltJanitor
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Belt/janitor.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Belt/janitor.rsi
+
+- type: entity
+  id: ClothingBeltChef
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Belt/chef.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Belt/chef.rsi

@@ -1,0 +1,26 @@
+- type: entity
+  parent: ClothingOuterHardsuitBase
+  id: FunkyClothingOuterHardsuitBasic
+  name: basic hardsuit
+  description: A basic, universal hardsuit that protects the wearer against the horrors of life in space. Beats not having a hardsuit, at least.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Hardsuits/basic.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Hardsuits/basic.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.90
+        Slash: 0.90
+        Piercing: 0.90
+        Caustic: 0.90
+        Radiation: 0.90
+  - type: ExplosionResistance
+    damageCoefficient: 0.9
+  - type: ClothingSpeedModifier
+    walkModifier: 0.80
+    sprintModifier: 0.80
+  - type: HeldSpeedModifier
+  - type: ToggleableClothing
+    clothingPrototype: FunkyClothingHeadHelmetHardsuitBasic

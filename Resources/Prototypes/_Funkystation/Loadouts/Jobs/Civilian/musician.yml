@@ -1,0 +1,9 @@
+- type: loadout
+  id: FunkyMusicianMrSpaceWide
+  equipment:
+    jumpsuit: FunkyClothingUniformMrSpaceWide
+
+- type: loadout
+  id: FunkyMusicianMrSpaceWideSkirt
+  equipment:
+    jumpsuit: FunkyClothingUniformMrSpaceWideSkirt

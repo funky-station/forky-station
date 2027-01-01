@@ -11,6 +11,8 @@
     time: 20h
   - !type:OverallPlaytimeRequirement
     time: 25h
+  access:
+  - !Remove Atmospherics
   special: !Clear
   - !type:AddComponentSpecial
     components:
@@ -22,9 +24,12 @@
 - type: startingGear
   id: ChiefEngineerGear
   equipment:
+    belt: !Remove # They have a better belt in their locker
     back: ClothingBackpackSatchelLeather
 
 - type: chameleonOutfit
   id: ChiefEngineerChameleonOutfit
   equipment:
-    gloves: FuClothingHandsGlovesInsuls
+    neck: ClothingNeckScarfStripedOrange # To replace the cloak
+    outerClothing: FunkyClothingOuterInsulatedCE
+    gloves: FuClothingHandsGlovesChiefEngineerInsuls

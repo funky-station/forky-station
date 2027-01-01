@@ -1,0 +1,23 @@
+- type: entity
+  id: ClothingOuterHardsuitEVA
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Suits/eva.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Suits/eva.rsi
+
+- type: entity
+  id: ClothingOuterSuitEmergency
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Suits/eva_emergency.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Suits/eva_emergency.rsi
+
+- type: entity
+  id: ClothingOuterHardsuitVoidParamed
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Hardsuits/paramed.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Hardsuits/paramed.rsi

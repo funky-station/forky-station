@@ -1,0 +1,7 @@
+- type: vendingMachineInventory
+  id: AutoDrobeInventory
+  startingInventory:
+    FunkyClothingUniformMrSpaceWide: 2
+    FunkyClothingUniformMrSpaceWideSkirt: 2
+    FunkyClothingUniformBrosBlazer: 1
+    FunkyClothingUniformBrosBlazerSkirt: 1

@@ -1,0 +1,27 @@
+# Hats
+- type: loadout
+  id: FunkyChiefEngineerConductorHat
+  equipment:
+    head: FunkyClothingHeadHatCE
+
+# Uniforms
+- type: loadout
+  id: FunkyChiefEngineerJumpsuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitChiefEngineer
+
+- type: loadout
+  id: FunkyChiefEngineerOveralls
+  equipment:
+    jumpsuit: FunkyClothingUniformOverallsCE
+
+- type: loadout
+  id: FunkyChiefEngineerShirtPants
+  equipment:
+    jumpsuit: FunkyClothingUniformShirtPantsCE
+
+# Outer clothing
+- type: loadout
+  id: FunkyChiefEngineerInsulatedCoat
+  equipment:
+    outerClothing: FunkyClothingOuterInsulatedCE

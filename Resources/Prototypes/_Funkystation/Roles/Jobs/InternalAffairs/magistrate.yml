@@ -23,7 +23,6 @@
   id: FunkyMagistrateGear
   equipment:
     head: ClothingHeadHatPwig
-    shoes: ClothingShoesBootsLaceup
     id: MagistrateWallet
     ears: ClothingHeadsetMagistrate
     outerClothing: ClothingOuterRobesJudge
@@ -38,3 +37,4 @@
   equipment:
     mask: ClothingMaskNeckGaiter
     neck: ClothingNeckScarfStripedPurple
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

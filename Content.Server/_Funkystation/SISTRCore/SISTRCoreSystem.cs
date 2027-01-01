@@ -36,6 +36,19 @@ public sealed partial class SistrCoreSystem : EntitySystem
         return false;
     }
 
+    // working or not
+    public EntityUid? GetCore(EntityUid station)
+    {
+        var query = EntityQueryEnumerator<SistrCoreComponent, TransformComponent>();
+        while (query.MoveNext(out var uid, out _, out var xform))
+        {
+            if (CompOrNull<StationMemberComponent>(xform.GridUid)?.Station == station)
+                return uid;
+        }
+
+        return null;
+    }
+
     // this is some bullshit LOL
     public bool StationHasFunctionalCore(EntityUid station)
     {

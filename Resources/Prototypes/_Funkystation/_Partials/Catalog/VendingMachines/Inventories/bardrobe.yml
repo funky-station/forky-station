@@ -3,3 +3,8 @@
   startingInventory:
     ClothingEyesHudBeer: !Remove
     ClothingEyesEyepatchHudBeer: !Remove
+    FunkyClothingUniformJumpsuitStingray: 2
+    FunkyClothingUniformJumpskirtStingray: 2
+    FunkyClothingUniformNightclubSuit: 2
+    FunkyClothingUniformNightclubSuitSkirt: 2
+    FunkyClothingOuterWinterStingray: 1

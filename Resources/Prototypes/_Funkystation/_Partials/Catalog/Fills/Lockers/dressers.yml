@@ -1,0 +1,19 @@
+- type: entity
+  id: DresserHeadOfPersonnelFilled
+  components:
+  - type: Storage
+    grid: !Clear
+    - 0,0,9,6
+  - type: EntityTableContainerFill
+    containers:
+      storagebase:
+        children: !Clear
+        - id: FunkyClothingHeadHatXO
+        - id: FunkyClothingOuterWinterXO
+        - id: ClothingEyesGlasses
+        - id: FunkyClothingUniformJumpsuitXOCoat
+        - id: FunkyClothingUniformJumpskirtXOCoat
+        - id: FunkyClothingUniformJumpsuitXOShirt
+        - id: FunkyClothingUniformJumpskirtXOShirt
+        - id: FunkyClothingUniformJumpsuitXOSweater
+        - id: FunkyClothingUniformJumpskirtXOSweater

@@ -1,5 +1,17 @@
 # Uniforms
 
+## CE
+
+- type: latheRecipe
+  parent: BaseCommandJumpsuitRecipe
+  id: FunkyClothingUniformOverallsCE
+  result: FunkyClothingUniformOverallsCE
+
+- type: latheRecipe
+  parent: BaseCommandJumpsuitRecipe
+  id: FunkyClothingUniformShirtPantsCE
+  result: FunkyClothingUniformShirtPantsCE
+
 ## HD
 
 - type: latheRecipe
@@ -11,6 +23,18 @@
   parent: BaseCommandJumpsuitRecipe
   id: FuClothingUniformShirtSkirtHd
   result: FuClothingUniformShirtSkirtHd
+
+## XO
+
+- type: latheRecipe
+  parent: BaseCommandJumpsuitRecipe
+  id: FunkyClothingUniformJumpsuitXO
+  result: FunkyClothingUniformJumpsuitXO
+
+- type: latheRecipe
+  parent: BaseCommandJumpsuitRecipe
+  id: FunkyClothingUniformJumpskirtXO
+  result: FunkyClothingUniformJumpskirtXO
 
 # Outer Clothing
 
@@ -25,8 +49,18 @@
 
 - type: latheRecipe
   parent: BaseCommandCoatRecipe
+  id: FunkyClothingOuterInsulatedCE
+  result: FunkyClothingOuterInsulatedCE
+
+- type: latheRecipe
+  parent: BaseCommandCoatRecipe
   id: FuClothingOuterWinterHd
   result: FuClothingOuterWinterHd
+
+- type: latheRecipe
+  parent: BaseCommandCoatRecipe
+  id: FunkyClothingOuterWinterXO
+  result: FunkyClothingOuterWinterXO
 
 ## Other
 
@@ -37,9 +71,23 @@
 
 # Hats
 
+## CE
+
+- type: latheRecipe
+  parent: BaseCommandHatRecipe
+  id: FunkyClothingHeadHatCE
+  result: FunkyClothingHeadHatCE
+
 ## HD
 
 - type: latheRecipe
   parent: BaseCommandHatRecipe
   id: FuClothingHeadHatHd
   result: FuClothingHeadHatHd
+
+## XO
+
+- type: latheRecipe
+  parent: BaseCommandHatRecipe
+  id: FunkyClothingHeadHatXO
+  result: FunkyClothingHeadHatXO

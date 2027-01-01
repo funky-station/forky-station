@@ -2,16 +2,16 @@
   id: JobFunkyExecutiveOfficer # Should be FunkyJobExecutiveOfficer but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
   - GroupTankHarness
-  - HoPHead
-  - HoPNeck
-  - HoPJumpsuit
+  - FunkyXOHead
+  - FunkyEyewearDefaultUpperClass
+  - FunkyXOUniform
+  - FunkyXOOuterClothing
+  - FunkyXOShoes
   - FunkyXOBackpack
-  - HoPOuterClothing
-  - FunkyPager
-  - Glasses
+  - AssistiveItems
   - Survival
   - Trinkets
-  #- HoPJobTrinkets
+  - FunkyExecutiveOfficerJobTrinkets
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
@@ -19,12 +19,14 @@
   id: JobFunkyMagistrate # Should be FunkyJobMagistrate but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
   - GroupTankHarness
+  - FunkyEyewearDefaultUpperClass
   - LawyerJumpsuit
-  - Glasses
+  - FunkyOfficeShoes
   - FunkyPager
+  - AssistiveItems
   - Survival
   - Trinkets
-  #- LawyerJobTrinkets
+  #- FunkyMagistrateJobTrinkets
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
@@ -32,12 +34,14 @@
   id: JobFunkyInternalAffairsAgent # Should be FunkyJobInternalAffairsAgent but the way the game gets roleLoadouts from jobs is hardcoded
   groups:
   - GroupTankHarness
+  - FunkyEyewearDefaultUpperClass
   - LawyerNeck
   - LawyerJumpsuit
+  - FunkyOfficeShoes
   - FunkyPager
-  - Glasses
+  - AssistiveItems
   - Survival
   - Trinkets
-  #- LawyerJobTrinkets
+  #- FunkyInternalAffairsAgentJobTrinkets
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid

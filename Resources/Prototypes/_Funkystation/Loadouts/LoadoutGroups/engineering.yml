@@ -1,6 +1,0 @@
-- type: loadoutGroup
-  id: FunkyTechnicalAssistantHead
-  name: funky-loadout-group-technical-assistant-head
-  minLimit: 1
-  loadouts:
-  - StationEngineerHardhatYellow

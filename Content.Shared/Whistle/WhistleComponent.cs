@@ -21,4 +21,17 @@ public sealed partial class WhistleComponent : Component
     /// </summary>
     [DataField]
     public float Distance = 0;
+
+    /// <summary>
+    ///     Funky - like <see cref="Sound.Components.EmitSoundOnUseComponent.Handle"/>.
+    ///     Whether to mark the interaction as handled after triggering the whistle.
+    ///     Useful if the entity has some other component with on-use functionality
+    /// </summary>
+    /// <remarks>
+    ///     If false, you should be confident that the interaction will also be handled by some other system, as
+    ///     otherwise this might enable popup spamming, as use-delays are only initiated if the interaction was
+    ///     handled.
+    /// </remarks>
+    [DataField]
+    public bool Handle = true;
 }

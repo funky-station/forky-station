@@ -9,9 +9,19 @@
     time: 40h
     inverted: true
   supervisors: funky-job-supervisors-lieutenant
-  special: !Clear
+  special: !Remove
 
 - type: startingGear
   id: SecurityCadetGear
   equipment:
+    shoes: !Remove
+    eyes: !Remove
     id: SecurityCadetWallet
+  storage:
+    back:
+    - FunkyFPTPrinter
+
+- type: chameleonOutfit
+  id: SecurityCadetChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

@@ -17,6 +17,9 @@ const highp float grainBase = 0.6;
 
 const highp float grayscaleFactor = 0.82;
 
+// Funky
+uniform highp vec2 PlayerPosition;
+
 // viewcone_occlusion_opacity. 1 is pitch black
 uniform highp float DarkenAmount;
 
@@ -27,13 +30,22 @@ void fragment(){
 
     highp float mask = 1.0;
 
+    // Funky
+    // Vector from the player to the current pixel
+    highp vec2 fromPlayer = FRAGCOORD.xy - PlayerPosition;
+    // Funky
+    // Why: zCircleGradient assumes the position where we want to draw the IgnoreRadius
+    // to be the center of the screen, which is wrong when the player is not exactly at the center.
+    // `fromPlayer` is already the distance of the current pixel from the player, so we simply add
+    // half pixelSize (half the resolution of our screen) to fix the wrong assumption in zCircleGradient
+    highp vec2 circleCoordinates = fromPlayer + pixelSize * 0.5;
+
     // IgnoreRadius pass
-    highp float radial = zCircleGradient(pixelSize, FRAGCOORD.xy, 1.0, (ConeIgnoreFeather) / 1.0, (ConeIgnoreRadius / pow(ConeIgnoreFeather, 0.85)) / Zoom, 1.0);
+    highp float radial = zCircleGradient(pixelSize, circleCoordinates, 1.0, (ConeIgnoreFeather) / 1.0, (ConeIgnoreRadius / pow(ConeIgnoreFeather, 0.85)) / Zoom, 1.0); // Funky
     mask -= radial;
 
-    // Setup for cone pass - this makes a gradient based around the angle to the center of the screen
-    highp vec2 delta = FRAGCOORD.xy - (pixelSize * 0.5);
-    highp float deltaAngle = atan(delta.x, delta.y);
+    // Setup for cone pass - this makes a gradient based around the angle to the position of the player on the screen
+    highp float deltaAngle = atan(fromPlayer.x, fromPlayer.y); // Funky
     deltaAngle += ViewAngle;
     deltaAngle = mod(deltaAngle, radians(360.0));
     deltaAngle = abs(radians(180.0) - mod(deltaAngle, radians(360.0)));

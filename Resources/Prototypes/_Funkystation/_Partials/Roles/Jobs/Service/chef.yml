@@ -1,6 +1,6 @@
 - type: job
   id: Chef
-  requirements: !Clear
+  requirements: !Remove
   supervisors: funky-job-supervisors-hd
   extendedAccess:
   - !Remove Hydroponics
@@ -8,5 +8,11 @@
 - type: startingGear
   id: ChefGear
   equipment:
+    shoes: !Remove
     id: ChefWallet
     pocket2: PouchGeneric
+
+- type: chameleonOutfit
+  id: ChefChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

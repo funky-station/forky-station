@@ -22,13 +22,14 @@
   id: FunkyLieutenantGear
   equipment:
     id: LieutenantWallet
-    eyes: ClothingEyesGlassesSunglasses
     ears: ClothingHeadsetSecurity
     pocket2: WeaponPistolMk58
   storage:
     back:
     - Flash
     - MagazinePistol
+    - FunkyBreachingCharge
+    - FunkyFPTPrinter
 
 - type: chameleonOutfit
   id: FunkyLieutenantChameleonOutfit
@@ -39,3 +40,4 @@
     mask: ClothingMaskGasSecurity
     neck: Dinkystar
     gloves: ClothingHandsGlovesColorBlack
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

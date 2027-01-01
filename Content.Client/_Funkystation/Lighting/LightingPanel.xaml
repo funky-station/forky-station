@@ -1,0 +1,18 @@
+<PanelContainer xmlns="https://spacestation14.io"
+                xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                Margin="0 12 0 0" Visible="False">
+    <PanelContainer.PanelOverride>
+        <gfx:StyleBoxFlat BackgroundColor="#111115" BorderColor="#222228" BorderThickness="1" />
+    </PanelContainer.PanelOverride>
+    <BoxContainer Orientation="Horizontal" Margin="12 8">
+        <TextureRect Name="Led" TexturePath="/Textures/Interface/NavMap/beveled_circle.png"
+                     SetSize="8 8" Stretch="KeepAspectCentered" VerticalAlignment="Center" Margin="0 0 10 0" />
+        <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalAlignment="Center">
+            <Label Text="{Loc 'funky-lighting-header'}" StyleClasses="LabelBig" />
+            <Label Name="StatusLabel" StyleClasses="LabelSubText" />
+        </BoxContainer>
+        <TextureRect Name="KeyLed" TexturePath="/Textures/Interface/NavMap/beveled_circle.png"
+                     SetSize="8 8" Stretch="KeepAspectCentered" VerticalAlignment="Center" Margin="0 0 8 0" MouseFilter="Stop" />
+        <BoxContainer Name="Keys" Orientation="Horizontal" SeparationOverride="4" VerticalAlignment="Center" />
+    </BoxContainer>
+</PanelContainer>

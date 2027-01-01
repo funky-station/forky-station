@@ -1,0 +1,9 @@
+- type: loadout
+  id: FunkyLibrarianBrownSuit
+  equipment:
+    jumpsuit: FunkyClothingUniformBrownSuit
+
+- type: loadout
+  id: FunkyLibrarianBrownSuitSkirt
+  equipment:
+    jumpsuit: FunkyClothingUniformBrownSuitSkirt

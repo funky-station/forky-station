@@ -26,11 +26,10 @@
   id: FunkyIAAGear
   equipment:
     head: ClothingHeadHatFedoraBrown
-    shoes: ClothingShoesBootsLaceup
     id: IAAWallet
-    eyes: ClothingEyesGlassesSunglasses
     ears: ClothingHeadsetInternalAffairs
     outerClothing: ClothingOuterCoatTrench
+    pocket1: FunkyFPTPrinter
     pocket2: PouchGeneric
 
 - type: chameleonOutfit
@@ -40,4 +39,5 @@
   equipment:
     mask: ClothingMaskNeckGaiterRed
     neck: ClothingNeckLawyerbadge
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.
 

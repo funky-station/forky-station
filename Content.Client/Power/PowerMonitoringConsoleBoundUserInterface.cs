@@ -1,3 +1,4 @@
+using Content.Shared._Funkystation.LowPower; // funky
 using Content.Shared.Power;
 using Robust.Client.UserInterface;
 
@@ -17,6 +18,11 @@ public sealed class PowerMonitoringConsoleBoundUserInterface : BoundUserInterfac
         _menu = this.CreateWindow<PowerMonitoringWindow>();
         _menu.SetEntity(Owner);
         _menu.SendPowerMonitoringConsoleMessageAction += SendPowerMonitoringConsoleMessage;
+
+        // funky start, main power switch
+        _menu.MainPower.SetConsole(Owner);
+        _menu.MainPower.OnFlip += () => SendMessage(new MainPowerFlipMessage());
+        // funky end
     }
 
     protected override void UpdateState(BoundUserInterfaceState state)

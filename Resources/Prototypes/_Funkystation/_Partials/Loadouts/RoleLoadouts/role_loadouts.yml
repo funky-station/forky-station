@@ -7,11 +7,13 @@
 - type: roleLoadout
   id: JobCaptain
   groups: !Clear
+  # No GroupTankHarness because they get a back slot with CaptainOuterClothing
   - CaptainHead
+  - FunkyEyewearDefaultUpperClass
   - CaptainNeck
   - CaptainJumpsuit
   - CaptainOuterClothing
-  - FunkyPager
+  - FunkyCaptainShoes
   - AssistiveItems
   - Survival
   - Trinkets
@@ -24,14 +26,14 @@
   id: JobPassenger
   groups: !Clear
   - GroupTankHarness
-  - PassengerJumpsuit
-  - PassengerNeck
+  - FunkyEyewearDefaultLowerClass
   - PassengerFace
-  - PassengerGloves
+  - PassengerNeck
+  - PassengerJumpsuit
   - PassengerOuterClothing
+  - PassengerGloves
   - PassengerShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -43,10 +45,11 @@
   groups: !Clear
   - GroupTankHarness
   - BartenderHead
+  - FunkyEyewearDefaultLowerClass
   - BartenderJumpsuit
   - BartenderOuterClothing
+  - FunkyGenericShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -58,9 +61,10 @@
   id: JobServiceWorker
   groups: !Clear
   - GroupTankHarness
+  - FunkyEyewearDefaultLowerClass
   - BartenderJumpsuit
+  - FunkyGenericShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -72,11 +76,12 @@
   groups: !Clear
   - GroupTankHarness
   - ChefHead
+  - FunkyEyewearDefaultLowerClass
   - ChefMask
   - ChefJumpsuit
   - ChefOuterClothing
+  - FunkyGenericShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -87,9 +92,10 @@
   id: JobLibrarian
   groups: !Clear
   - GroupTankHarness
+  - FunkyEyewearDefaultLowerClass
   - LibrarianJumpsuit
+  - FunkyGenericShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -100,10 +106,11 @@
   id: JobLawyer
   groups: !Clear
   - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
   - LawyerNeck
   - LawyerJumpsuit
+  - FunkyGenericShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -115,13 +122,14 @@
   groups: !Clear
   - GroupTankHarness
   - ChaplainHead
+  - FunkyEyewearDefaultMiddleClass
   - ChaplainMask
   - ChaplainNeck
   - ChaplainJumpsuit
   - ChaplainOuterClothing
-  - ChaplainBible
+  - FunkyGenericShoes
   - FunkyPager
-  - Glasses
+  - ChaplainBible
   - AssistiveItems
   - Survival
   - Trinkets
@@ -133,11 +141,12 @@
   groups: !Clear
   - GroupTankHarness
   - JanitorHead
+  - FunkyEyewearDefaultLowerClass
   - JanitorJumpsuit
-  - JanitorGloves
   - JanitorOuterClothing
+  - JanitorGloves
+  - FunkyJanitorShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -150,11 +159,12 @@
   groups: !Clear
   - GroupTankHarness
   - BotanistHead
+  - FunkyEyewearDefaultLowerClass
   - BotanistJumpsuit
   - BotanistBackpack
   - BotanistOuterClothing
+  - FunkyGenericShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -167,12 +177,12 @@
   groups: !Clear
   - GroupTankHarness
   - ClownHead
+  - FunkyEyewearDefaultLowerClass
   - ClownJumpsuit
   - ClownBackpack
   - ClownOuterClothing
   - ClownShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - SurvivalClown
   - Trinkets
@@ -184,12 +194,12 @@
   groups: !Clear
   - GroupTankHarness
   - MimeHead
+  - FunkyEyewearDefaultLowerClass
   - MimeMask
   - MimeJumpsuit
   - MimeOuterClothing
   - MimeBelt
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -200,11 +210,12 @@
   canCustomizeName: true
   groups: !Clear
   - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
   - MusicianJumpsuit
   - MusicianOuterClothing
-  - Instruments
+  - FunkyGenericShoes
   - FunkyPager
-  - Glasses
+  - Instruments
   - AssistiveItems
   - Survival
   - Trinkets
@@ -217,12 +228,11 @@
   groups: !Clear
   - GroupTankHarness
   - QuartermasterHead
-  - QuartermasterNeck
-  - QuartermasterOuterClothing
+  - FunkyEyewearDefaultUpperClass
+  - QuartermasterNeck # TODO: Kill this with hammers
   - QuartermasterJumpsuit
+  - QuartermasterOuterClothing
   - QuartermasterShoes
-  - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -235,13 +245,13 @@
   groups: !Clear
   - GroupTankHarness
   - CargoTechnicianHead
+  - FunkyEyewearDefaultLowerClass
   - FunkyLogisticsNeck
-  - CargoTechnicianOuterClothing
   - CargoTechnicianJumpsuit
-  - CargoTechnicianBackpack
+  - CargoTechnicianOuterClothing
   - CargoTechnicianShoes
+  - CargoTechnicianBackpack
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -255,10 +265,8 @@
   - GroupTankHarness
   - ChiefEngineerHead
   - ChiefEngineerJumpsuit
-  - ChiefEngineerNeck
   - ChiefEngineerOuterClothing
   - ChiefEngineerShoes
-  - FunkyPager
   - AssistiveItems
   - SurvivalExtended
   - Trinkets
@@ -270,8 +278,6 @@
   id: JobTechnicalAssistant
   groups: !Clear
   - GroupTankHarness
-  - FunkyTechnicalAssistantHead # TODO: Make this a part of the base job YAML
-  - TechnicalAssistantJumpsuit # TODO: Make this a part of the base job YAML
   - StationEngineerBackpack
   - FunkyPager
   - AssistiveItems
@@ -286,9 +292,9 @@
   - GroupTankHarness
   - StationEngineerHead
   - StationEngineerJumpsuit
-  - StationEngineerBackpack
   - StationEngineerOuterClothing
   - StationEngineerShoes
+  - StationEngineerBackpack
   - FunkyPager
   - AssistiveItems
   - SurvivalExtended
@@ -302,13 +308,12 @@
   groups: !Clear
   - GroupTankHarness
   - ResearchDirectorHead
-  - ResearchDirectorNeck
+  - FunkyEyewearDefaultUpperClass
+  - ResearchDirectorNeck # TODO: Kill this with hammers
   - ResearchDirectorJumpsuit
   - ResearchDirectorOuterClothing
   - ScientistGloves
   - ResearchDirectorShoes
-  - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -321,13 +326,13 @@
   groups: !Clear
   - GroupTankHarness
   - ScientistHead
+  - FunkyEyewearDefaultMiddleClass
   - ScientistNeck
   - ScientistJumpsuit
   - ScientistOuterClothing
   - ScientistGloves
   - ScientistShoes
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -338,9 +343,9 @@
   id: JobResearchAssistant
   groups: !Clear
   - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
   - ResearchAssistantJumpsuit
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
@@ -351,13 +356,15 @@
 - type: roleLoadout
   id: JobWarden
   groups: !Clear
+  # No GroupTankHarness because they get a back slot with WardenOuterClothing
   - WardenHead
-  - FunkyWardenNeck
-  - WardenJumpsuit
-  - SecurityBackpack
-  - SecurityBelt
+  - FunkyEyewearDefaultUpperClass
+  - FunkySecurityNeck
+  - SecurityJumpsuit
   - WardenOuterClothing
   - SecurityShoes
+  - SecurityBelt
+  - SecurityBackpack
   - FunkyPager
   - AssistiveItems
   - SurvivalSecurity
@@ -369,16 +376,18 @@
 - type: roleLoadout
   id: JobSecurityOfficer
   groups: !Clear
+  # No GroupTankHarness because they get a back slot with SecurityOuterClothing
   - SecurityHead
+  - FunkyEyewearDefaultUpperClass
   - FunkySecurityNeck
   - SecurityJumpsuit
-  - FunkySecurityGloves
-  - SecurityBackpack
   - SecurityOuterClothing
+  - FunkySecurityGloves
   - SecurityShoes
   - SecurityBelt
-  - AssistiveItems
+  - SecurityBackpack
   - FunkyPager
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - SecurityJobTrinkets
@@ -388,7 +397,9 @@
 - type: roleLoadout
   id: JobDetective
   groups: !Clear
+  # No GroupTankHarness because they get a back slot with DetectiveOuterClothing
   - DetectiveHead
+  - FunkyEyewearDefaultUpperClass
   - DetectiveNeck
   - DetectiveJumpsuit
   - DetectiveOuterClothing
@@ -404,11 +415,13 @@
 - type: roleLoadout
   id: JobSecurityCadet
   groups: !Clear
-  - FunkySecurityCadetHat
+  # No GroupTankHarness because they get a back slot with SecurityCadetGear
+  - FunkyEyewearDefaultUpperClass
   - SecurityCadetJumpsuit
   - SecurityBackpack
-  - AssistiveItems
+  - SecurityShoes
   - FunkyPager
+  - AssistiveItems
   - SurvivalSecurity
   - Trinkets
   - GroupSpeciesBreathToolSecurity
@@ -418,12 +431,13 @@
 - type: roleLoadout
   id: JobReporter
   groups: !Clear
-  - FunkyPager
   - GroupTankHarness
-  - ReporterJumpsuit
   - ReporterHead
+  - FunkyEyewearDefaultMiddleClass
+  - ReporterJumpsuit
   - ReporterOuterClothing
-  - Glasses
+  - FunkyGenericShoes
+  - FunkyPager
   - AssistiveItems
   - Survival
   - Trinkets
@@ -434,13 +448,25 @@
   id: JobPsychologist
   groups: !Clear
   - GroupTankHarness
+  - FunkyEyewearDefaultMiddleClass
   - PsychologistJumpsuit
   - FunkyPager
-  - Glasses
   - AssistiveItems
   - Survival
   - Trinkets
   - GroupSpeciesBreathTool
   - GroupBreathToolDecapoid # MACRO: Decapoid
 
-# TODO: Give tram driver a pager
+- type: roleLoadout
+  id: JobTramDriver
+  groups: !Clear
+  - GroupTankHarness
+  - FunkyEyewearDefaultLowerClass
+  - TramDriverOuterClothing
+  - TramDriverGloves
+  - FunkyPager
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid

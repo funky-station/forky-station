@@ -1,0 +1,9 @@
+- type: stealTargetGroup
+  id: ClothingShoesBootsMagAdv
+  sprite:
+    sprite: _Funkystation/Clothing/Shoes/Boots/magboots-advanced.rsi
+
+- type: stealTargetGroup
+  id: ClothingOuterHardsuitVoidParamed
+  sprite:
+    sprite: _Funkystation/Clothing/OuterClothing/Hardsuits/paramed.rsi

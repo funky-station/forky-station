@@ -25,6 +25,10 @@
                     <CheckBox Name="DisableHeatDistortionCheckBox"
                         Text="{Loc 'ui-options-disable-heat-distortion'}"
                         ToolTip="{Loc 'ui-options-disable-heat-distortion-tooltip'}" />
+                    <!-- funky flickering lights -->
+                    <CheckBox Name="DisableLightFlickerCheckBox"
+                        Text="{Loc 'funky-options-disable-light-flicker'}"
+                        ToolTip="{Loc 'funky-options-disable-light-flicker-tooltip'}" />
                     <CheckBox Name="DisableNightVisionNoiseCheckBox"
                         Text="{Loc 'ui-options-disable-nv-noise'}"
                         ToolTip="{Loc 'ui-options-disable-nv-noise-tooltip'}" />

@@ -1,0 +1,19 @@
+- type: guideEntry
+  id: FunkyWakingUp
+  name: funky-guide-entry-waking-up
+  text: "/ServerInfo/_Funkystation/Guidebook/Station/WakingUp.xml"
+
+- type: guideEntry
+  id: FunkyLeavingTheStation
+  name: funky-guide-entry-leaving-the-station
+  text: "/ServerInfo/_Funkystation/Guidebook/Station/LeavingTheStation.xml"
+
+- type: guideEntry
+  id: FunkyExecutiveOrders
+  name: funky-guide-entry-executive-orders
+  text: "/ServerInfo/_Funkystation/Guidebook/Command/ExecutiveOrders.xml"
+
+- type: guideEntry
+  id: FunkyLowPower
+  name: funky-guide-entry-low-power
+  text: "/ServerInfo/_Funkystation/Guidebook/Engineering/LowPower.xml"

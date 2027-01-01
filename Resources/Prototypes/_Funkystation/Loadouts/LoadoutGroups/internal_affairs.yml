@@ -1,6 +1,40 @@
 ﻿- type: loadoutGroup
+  id: FunkyXOHead
+  name: funky-loadout-group-head
+  minLimit: 0
+  loadouts:
+  - FunkyXOCap
+
+- type: loadoutGroup
+  id: FunkyXOUniform
+  name: funky-loadout-group-uniform
+  loadouts:
+  - FunkyXOJumpsuit
+  - FunkyXOJumpskirt
+  - FunkyXOJumpsuitCoat
+  - FunkyXOJumpskirtCoat
+  - FunkyXOJumpsuitShirt
+  - FunkyXOJumpskirtShirt
+  - FunkyXOJumpsuitSweater
+  - FunkyXOJumpskirtSweater
+
+- type: loadoutGroup
   id: FunkyXOBackpack
-  name: funky-loadout-group-xo-backpack
+  name: funky-loadout-group-bag
   loadouts:
   - FunkyLeatherSatchel
   - HoPBackpackIan
+
+- type: loadoutGroup
+  id: FunkyXOOuterClothing
+  name: funky-loadout-group-outer-clothing
+  minLimit: 0
+  loadouts:
+  - FunkyXOWintercoat
+
+- type: loadoutGroup
+  id: FunkyExecutiveOfficerJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
+  loadouts:
+  - FunkyCommandWhistle

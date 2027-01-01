@@ -1,0 +1,7 @@
+- type: entity
+  id: ClothingHandsGlovesJanitor
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Hands/Gloves/Janitor/janitoryellow.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Hands/Gloves/Janitor/janitoryellow.rsi

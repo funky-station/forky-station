@@ -3,26 +3,26 @@
 
     The station uses a tiered alert level system to indicate the level and nature of potential threats to personnel.
 
-    ## Green
+    ## GARRISON
 
         There is no threat present on the station.  Personnel are encouraged to conduct themselves as they usually would.
 
-    ## Yellow
+    ## INTEGRITY
 
         There is a considerable threat to the station's structural integrity and/or atmosphere, such as spacing across multiple parts of the station. Personnel are encouraged to:
             - Avoid damaged, spaced, superheated, supercooled, or otherwise hazardous areas.
             - Follow the guidance of any Engineering personnel present regarding the threat.
             - Maximize their suit sensors.
 
-    ## Blue
+    ## ACTIVE SWEEP
 
-        Evidence of felony-level and/or widespread criminal activity has been uncovered and is actively being pursued by the Security department. Personnel are to comply with any search orders given by Security and understand that events may be delayed or canceled while a Blue alert is active.
+        Evidence of felony-level and/or widespread criminal activity has been uncovered and is actively being pursued by the Security department. Personnel are to comply with any search orders given by Security and understand that events may be delayed or canceled while ACTIVE SWEEP is in effect.
 
         The Security department is encouraged to carry equipment proportional to the size and nature of the threat, such as long arms while pursuing a violent felon.
 
         The Internal Affairs department is encouraged to use their discretion when enforcing Standard Operating Procedure, and may overlook potential violations if enforcing them would prolong the threat.
 
-    ## Violet
+    ## BIOHAZARD
 
         There is a lethal biohazard present on the station. Personnel are to:
             - Cover their faces, if possible.
@@ -34,12 +34,12 @@
 
         The Internal Affairs department is encouraged to use their discretion when enforcing Standard Operating Procedure, and may overlook potential violations if enforcing them would prolong the threat.
 
-    ## Red
+    ## RESTORATION
 
-        There is an active, violent, and lethal threat on the station. Unless explicitly ordered to do so otherwise by the Captain and/or Security personnel, personnel are to:
+        Lawful order has broken down and martial law is in effect. Only the Captain can declare RESTORATION, and it cannot be lifted once enacted. Unless explicitly ordered to do so otherwise by the Captain and/or Security personnel, personnel are to:
             - Follow the guidance of their heads of staff regarding the threat.
             - Stay within their departments if possible. Civilians are to remain in their office or the Service area.
-            - Stay out of maintenance areas. Entering maintenance areas during a Red alert is an act of trespassing and can be charged as such.
+            - Stay out of maintenance areas. Entering maintenance areas during RESTORATION is an act of trespassing and can be charged as such.
             - Maximize their suit sensors.
             - Suspend all events and other activities.
 
