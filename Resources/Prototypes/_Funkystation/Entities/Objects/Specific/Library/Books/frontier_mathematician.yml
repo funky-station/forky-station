@@ -9,7 +9,6 @@
   description: An older book filled with mathematical scribbles.
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base
@@ -35,7 +34,6 @@
   description: An older book filled with mathematical scribbles.
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base

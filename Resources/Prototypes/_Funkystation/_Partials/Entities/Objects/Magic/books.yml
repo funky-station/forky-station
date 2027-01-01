@@ -1,0 +1,41 @@
+- type: entity
+  id: BaseSpellbook
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: WizardsGrimoire
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: ForceWallSpellbook
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: BlinkBook
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: SmiteBook
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: KnockSpellbook
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi
+
+- type: entity
+  id: FireballSpellbook
+  components:
+    - type: Sprite
+      sprite: !Clear _Funkystation/Objects/Misc/Books/generic.rsi

@@ -10,7 +10,6 @@
   description: A military thriller about an assault on a NanoTrasen station by a Syndicate Nuclear Operative.
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base
@@ -43,7 +42,6 @@
   description: A military thriller about an assault on a NanoTrasen station by a Syndicate Nuclear Operative.
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_base

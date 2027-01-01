@@ -10,7 +10,6 @@
   description: A book outlining the blueprint of Capitalism.
   components:
   - type: Sprite
-    sprite: Objects/Misc/books.rsi
     layers:
     - state: paper
     - state: cover_old
