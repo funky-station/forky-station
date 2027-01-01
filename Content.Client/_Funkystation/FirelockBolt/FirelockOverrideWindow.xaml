@@ -3,32 +3,31 @@
                       xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
                       Title="{Loc 'firelock-bolt-control-window-title'}"
                       Resizable="False"
-                      MinSize="240 480"
-                      SetSize="240 480">
+                      MinSize="384 445"
+                      SetSize="384 445">
     <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True">
-        <controls:StripeBack Margin="0 0 0 10">
-            <PanelContainer HorizontalExpand="True">
-                <RichTextLabel Name="StatusLabel" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0 6" />
-            </PanelContainer>
-        </controls:StripeBack>
-        <PanelContainer StyleClasses="WindowBackground" VerticalExpand="True" HorizontalExpand="True" Margin="10 0 10 10">
-            <LayoutContainer Name="LeverTrack" MinSize="128 320" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <PanelContainer StyleClasses="WindowBackground" VerticalExpand="True" HorizontalExpand="True">
+            <LayoutContainer Name="LeverTrack" MinSize="384 384" HorizontalAlignment="Left" VerticalAlignment="Top">
                 <TextureRect Name="TrackImage"
-                             TexturePath="/Textures/_Funkystation/Interface/firelock_track.png"
-                             MinSize="64 320"
+                             TexturePath="/Textures/_Funkystation/Interface/FirelockOverride/flp_default.png"
+                             MinSize="384 384"
                              Stretch="Scale" />
                 <TextureRect Name="LeverHandle"
-                             TexturePath="/Textures/_Funkystation/Interface/firelock_handle.png"
-                             MinSize="128 64"
+                             TexturePath="/Textures/_Funkystation/Interface/FirelockOverride/flp_lever.png"
+                             MinSize="96 39"
+                             Stretch="Scale" />
+                <TextureRect Name="BoltedImage"
+                             TexturePath="/Textures/_Funkystation/Interface/FirelockOverride/bolted_screen.png"
+                             MinSize="384 384"
+                             Visible="False"
+                             Stretch="Scale" />
+                <TextureRect Name="OverrideImage"
+                             TexturePath="/Textures/_Funkystation/Interface/FirelockOverride/override_screen.png"
+                             MinSize="384 384"
+                             Visible="False"
                              Stretch="Scale" />
             </LayoutContainer>
         </PanelContainer>
-        <Label Name="HintLabel"
-               Text="{Loc 'firelock-bolt-control-window-hint'}"
-               HorizontalAlignment="Center"
-               Align="Center"
-               Margin="10 0 10 10"
-               StyleClasses="DimNormal" />
         <PanelContainer StyleClasses="LowDivider" />
         <BoxContainer Orientation="Horizontal" Margin="10 4 10 4" VerticalAlignment="Bottom" HorizontalExpand="True">
             <Label Text="NT SECURE BYPASS-B" StyleClasses="WindowFooterText" />

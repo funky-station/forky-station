@@ -25,12 +25,15 @@ public sealed partial class FirelockOverrideWindow : FancyWindow
     // Dimensions
     private const float UiScale = 2f;
 
-    private const float ContainerWidth = 64f * UiScale;
-    private const float TrackWidth = 32f * UiScale;
-    private const float HandleWidth = 64f * UiScale;
+    private const float HandleHorizontalOffset = 135f * UiScale;
+    private const float HandleVerticalOffset = 50f * UiScale;
 
-    private const float TrackHeight = 160f * UiScale;
-    private const float HandleHeight = 32f * UiScale;
+    private const float ContainerWidth = 128f * UiScale;
+    private const float TrackWidth = 128f * UiScale;
+    private const float HandleWidth = 32f * UiScale;
+
+    private const float TrackHeight = 117f * UiScale;
+    private const float HandleHeight = 16f * UiScale;
     private const float TravelDistance = TrackHeight - HandleHeight;
     private const float CommitThreshold = 0.7f;
 
@@ -53,10 +56,8 @@ public sealed partial class FirelockOverrideWindow : FancyWindow
         LeverTrack.MouseFilter = MouseFilterMode.Stop;
 
         LeverHandle.OnKeyBindDown += OnHandleGrab;
-        LeverTrack.OnKeyBindDown += OnHandleGrab;
 
         LeverHandle.OnKeyBindUp += OnHandleRelease;
-        LeverTrack.OnKeyBindUp += OnHandleRelease;
     }
 
     public void UpdateState(FirelockOverrideBuiState state)
@@ -70,15 +71,20 @@ public sealed partial class FirelockOverrideWindow : FancyWindow
             UpdateVisual();
         }
 
-        var statusText = state.Override
-            ? Loc.GetString("firelock-bolt-control-window-status-override")
-            : state.Bolted
-                ? Loc.GetString("firelock-bolt-control-window-status-locked")
-                : Loc.GetString("firelock-bolt-control-window-status-unlocked");
-        var statusColor = state.Override ? "#e5a93b" : (state.Bolted ? "#d32f2f" : "#388e3c");
-        var msg = new FormattedMessage();
-        msg.AddMarkupOrThrow($"[color={statusColor}][bold]{statusText.ToUpper()}[/bold][/color]");
-        StatusLabel.SetMessage(msg);
+        if (state.Override)
+        {
+            OverrideImage.Visible = true;
+        }
+        else if (state.Bolted)
+        {
+            BoltedImage.Visible = true;
+            OverrideImage.Visible = false;
+        }
+        else
+        {
+            OverrideImage.Visible = false;
+            BoltedImage.Visible = false;
+        }
     }
 
     private void OnHandleGrab(GUIBoundKeyEventArgs args)
@@ -98,7 +104,7 @@ public sealed partial class FirelockOverrideWindow : FancyWindow
             return;
 
         var mouseGlobalY = UserInterfaceManager.MousePositionScaled.Position.Y;
-        var trackGlobalY = LeverTrack.GlobalPosition.Y;
+        var trackGlobalY = LeverTrack.GlobalPosition.Y + HandleVerticalOffset;
 
         var relativeY = mouseGlobalY - trackGlobalY - (HandleHeight / 2f);
         var relative = Math.Clamp(relativeY / TravelDistance, 0f, 1f);
@@ -177,12 +183,12 @@ public sealed partial class FirelockOverrideWindow : FancyWindow
 
     private void UpdateVisual()
     {
-        var y = _handlePos * TravelDistance;
+        var y = _handlePos * TravelDistance + HandleVerticalOffset;
 
         var trackX = (ContainerWidth - TrackWidth) / 2f;
         LayoutContainer.SetPosition(TrackImage, new Vector2(trackX, 0));
 
-        var handleX = (ContainerWidth - HandleWidth) / 2f;
+        var handleX = (ContainerWidth - HandleWidth + HandleHorizontalOffset) / 2f;
         LayoutContainer.SetPosition(LeverHandle, new Vector2(handleX, y));
     }
 }
