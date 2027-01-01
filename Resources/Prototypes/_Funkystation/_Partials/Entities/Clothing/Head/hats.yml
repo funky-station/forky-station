@@ -15,16 +15,6 @@
     sprite: _Funkystation/Clothing/Head/Hats/chefhat.rsi
 
 - type: entity
-  id: ClothingHeadHatHopcap
-  name: executive officer's cap
-  description: A stylish cap worn by the Executive Officer. Shows paperwork who's in charge.
-  components:
-  - type: Sprite
-    sprite: _Funkystation/Clothing/Head/Hats/hopcap.rsi
-  - type: Clothing
-    sprite: _Funkystation/Clothing/Head/Hats/hopcap.rsi
-
-- type: entity
   id: ClothingHeadHatPirateTricord
   components:
   - type: Sprite

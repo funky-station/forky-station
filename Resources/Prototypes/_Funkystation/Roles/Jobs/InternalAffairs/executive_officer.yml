@@ -83,7 +83,7 @@
   job: FunkyExecutiveOfficer
   hasMindShield: true
   equipment:
-    head: ClothingHeadHatHopcap
+    head: FunkyClothingHeadHatXO
     eyes: ClothingEyesHudCommand
     mask: ClothingMaskNeckGaiterRed
-    outerClothing: ClothingOuterWinterHoP
+    outerClothing: FunkyClothingOuterWinterXO

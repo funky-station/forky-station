@@ -37,3 +37,13 @@
   id: FunkyXOJumpskirtSweater
   equipment:
     jumpsuit: FunkyClothingUniformJumpskirtXOSweater
+
+- type: loadout
+  id: FunkyXOCap
+  equipment:
+    head: FunkyClothingHeadHatXO
+
+- type: loadout
+  id: FunkyXOWintercoat
+  equipment:
+    outerClothing: FunkyClothingOuterWinterXO

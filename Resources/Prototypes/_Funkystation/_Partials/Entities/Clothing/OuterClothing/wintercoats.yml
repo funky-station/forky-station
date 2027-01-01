@@ -37,26 +37,6 @@
       - state: equipped-OUTERCLOTHING
 
 - type: entity
-  id: ClothingOuterWinterHoP
-  name: executive officer's winter coat
-  components:
-  - type: Sprite
-    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/hop_coat.rsi
-    layers: !Clear
-    - state: icon
-  - type: Item
-    inhandVisuals:
-      left: !Clear
-      - state: inhand-left
-      right: !Clear
-      - state: inhand-right
-  - type: Clothing
-    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/hop_coat.rsi
-    clothingVisuals:
-      outerClothing: !Clear
-      - state: equipped-OUTERCLOTHING
-
-- type: entity
   id: ClothingOuterWinterQM
   components:
   - type: Sprite

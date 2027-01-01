@@ -8,8 +8,8 @@
     containers:
       storagebase:
         children: !Clear
-        - id: ClothingHeadHatHopcap
-        - id: ClothingOuterWinterHoP
+        - id: FunkyClothingHeadHatXO
+        - id: FunkyClothingOuterWinterXO
         - id: ClothingEyesGlasses
         - id: FunkyClothingUniformJumpsuitXOCoat
         - id: FunkyClothingUniformJumpskirtXOCoat

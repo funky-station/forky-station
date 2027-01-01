@@ -16,7 +16,7 @@
   parent: ClothingHeadBase
   id: FunkyClothingHeadRainHat
   name: rain hat
-  description: protecting slime people across the whole galaxy!
+  description: Protecting slime people across the whole galaxy!
   components:
   - type: Sprite
     sprite: _Funkystation/Clothing/Head/Hats/rainhat.rsi

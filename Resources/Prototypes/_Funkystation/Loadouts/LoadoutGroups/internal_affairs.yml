@@ -3,7 +3,7 @@
   name: funky-loadout-group-head
   minLimit: 0
   loadouts:
-  - HoPHead
+  - FunkyXOCap
 
 - type: loadoutGroup
   id: FunkyXOUniform
@@ -30,7 +30,7 @@
   name: funky-loadout-group-outer-clothing
   minLimit: 0
   loadouts:
-  - HoPWintercoat
+  - FunkyXOWintercoat
 
 - type: loadoutGroup
   id: FunkyExecutiveOfficerJobTrinkets

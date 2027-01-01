@@ -39,10 +39,6 @@
     sprite: _Funkystation/Clothing/Head/Hoods/rad.rsi
 
 - type: entity
-  id: ClothingHeadHatHoodWinterHOP
-  name: executive officer's winter coat hood
-
-- type: entity
   id: ClothingHeadHatHoodWinterQM
   components:
   - type: Sprite

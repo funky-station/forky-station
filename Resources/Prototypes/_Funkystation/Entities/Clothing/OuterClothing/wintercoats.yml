@@ -120,3 +120,15 @@
     sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/NoHood/hd.rsi
   - type: Clothing
     sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/NoHood/hd.rsi
+
+- type: entity
+  parent: [ClothingOuterWinterCoatToggleable, BaseCommandContraband]
+  id: FunkyClothingOuterWinterXO
+  name: executive officer's winter coat
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/hop_coat.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/OuterClothing/Wintercoats/hop_coat.rsi
+  - type: ToggleableClothing
+    clothingPrototype: FunkyClothingHeadHatHoodWinterXO
