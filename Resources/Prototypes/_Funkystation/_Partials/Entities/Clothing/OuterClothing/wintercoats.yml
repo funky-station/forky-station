@@ -1,4 +1,8 @@
 - type: entity
+  id: ClothingOuterWinterCE
+  suffix: Deprecated # Use FunkyClothingOuterInsulatedCE instead
+
+- type: entity
   id: ClothingOuterWinterBar
   components:
   - type: Sprite

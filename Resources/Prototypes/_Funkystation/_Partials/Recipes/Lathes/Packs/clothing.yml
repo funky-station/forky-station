@@ -9,7 +9,19 @@
   - FunkyClothingUniformJumpskirtXO
 
 - type: latheRecipePack
+  id: ClothingEngineering
+  recipes:
+  - !Remove ClothingUniformJumpskirtChiefEngineer
+  - !Remove ClothingUniformJumpsuitChiefEngineerTurtle
+  - !Remove ClothingUniformJumpskirtChiefEngineerTurtle
+  - FunkyClothingHeadHatCE
+  - FunkyClothingUniformOverallsCE
+  - FunkyClothingUniformShirtPantsCE
+
+- type: latheRecipePack
   id: WinterCoats
   recipes:
-  - !Remove ClothingOuterWinterHoP
-  - FunkyClothingOuterWinterXO
+    - !Remove ClothingOuterWinterCE
+    - !Remove ClothingOuterWinterHoP
+    - FunkyClothingOuterInsulatedCE
+    - FunkyClothingOuterWinterXO

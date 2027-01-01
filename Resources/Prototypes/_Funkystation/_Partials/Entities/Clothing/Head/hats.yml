@@ -1,4 +1,12 @@
 - type: entity
+  id: ClothingHeadHatBeretEngineering
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Head/Hats/engineering_beret.rsi
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Head/Hats/engineering_beret.rsi
+
+- type: entity
   id: ClothingHeadHatBeretQM
   components:
   - type: Sprite

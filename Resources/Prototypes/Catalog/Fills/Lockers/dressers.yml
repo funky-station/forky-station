@@ -24,11 +24,18 @@
     containers:
       storagebase: !type:AllSelector
         children:
-        - id: ClothingUniformJumpsuitChiefEngineerTurtle
-        - id: ClothingUniformJumpskirtChiefEngineerTurtle
-        - id: ClothingHeadHatBeretEngineering
-        - id: ClothingOuterWinterCE
-        - id: ClothingNeckCloakCe
+        # Funky start - Can't partial container fills yet
+        #- id: ClothingUniformJumpsuitChiefEngineerTurtle
+        #- id: ClothingUniformJumpskirtChiefEngineerTurtle
+        - id: ClothingUniformJumpsuitChiefEngineer
+        - id: FunkyClothingUniformOverallsCE
+        - id: FunkyClothingUniformShirtPantsCE
+        - id: FunkyClothingHeadHatCE
+        - id: ClothingHeadHatBeretEngineering # Okay except for this line literally everything else is modified by Funky
+        #- id: ClothingOuterWinterCE
+        - id: FunkyClothingOuterInsulatedCE
+        #- id: ClothingNeckCloakCe
+        # Funky end
 
 - type: entity
   id: DresserChiefMedicalOfficerFilled

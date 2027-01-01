@@ -381,19 +381,27 @@
 - type: loadoutGroup
   id: ChiefEngineerHead
   name: funky-loadout-group-head
+  loadouts: !Clear
+  - ChiefEngineerBeret
+  - FunkyChiefEngineerConductorHat
+  - StationEngineerHardhatOrange
+  - StationEngineerHardhatYellow
+  - FunkyHardhatOffwhite
+  - FunkyHardhatBlack
 
 - type: loadoutGroup
   id: ChiefEngineerJumpsuit
   name: funky-loadout-group-uniform
-
-# TODO: Delete this when the CE gets re-uniformed. No way in hell the CE will get a cloak.
-- type: loadoutGroup
-  id: ChiefEngineerNeck
-  name: funky-loadout-group-neckwear
+  loadouts: !Clear
+  - ChiefEngineerJumpsuit
+  - FunkyChiefEngineerOveralls
+  - FunkyChiefEngineerShirtPants
 
 - type: loadoutGroup
   id: ChiefEngineerOuterClothing
   name: funky-loadout-group-outer-clothing
+  loadouts: !Clear
+  - FunkyChiefEngineerInsulatedCoat
 
 - type: loadoutGroup
   id: ChiefEngineerShoes

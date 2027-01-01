@@ -1,4 +1,12 @@
 - type: loadout
+  id: StationEngineerHardhatYellow
+  groupBy: "hardhats"
+
+- type: loadout
+  id: StationEngineerHardhatOrange
+  groupBy: "hardhats"
+
+- type: loadout
   id: WorkBoots
   groupBy: "boots"
 

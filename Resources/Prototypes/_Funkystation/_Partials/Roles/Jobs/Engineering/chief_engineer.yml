@@ -24,9 +24,12 @@
 - type: startingGear
   id: ChiefEngineerGear
   equipment:
+    belt: !Remove # They have a better belt in their locker
     back: ClothingBackpackSatchelLeather
 
 - type: chameleonOutfit
   id: ChiefEngineerChameleonOutfit
   equipment:
-    gloves: FuClothingHandsGlovesInsuls
+    neck: ClothingNeckScarfStripedOrange # To replace the cloak
+    outerClothing: FunkyClothingOuterInsulatedCE
+    gloves: FuClothingHandsGlovesChiefEngineerInsuls
