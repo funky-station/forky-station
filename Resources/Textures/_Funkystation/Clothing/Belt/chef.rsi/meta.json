@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "license": "CC-BY-SA-3.0",
-  "copyright": "By AraiMaia, inhands taken from tgstation at commit https://github.com/tgstation/tgstation/commit/3fd95ab2a061459c881eeab6dbecaae5a8884f0a altered by Velcroboy",
+  "license": "CC0-1.0",
+  "copyright": "By AraiMaia for Funky Station",
   "size": {
     "x": 32,
     "y": 32
