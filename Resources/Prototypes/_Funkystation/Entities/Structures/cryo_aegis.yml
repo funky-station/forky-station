@@ -5,6 +5,8 @@
   description: Property of AEGIS Security Consolidated.
   suffix: Spawner, Security
   components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/cryostorage_aegis.rsi
   - type: ReservedFor
     department: Security
   - type: PointLight

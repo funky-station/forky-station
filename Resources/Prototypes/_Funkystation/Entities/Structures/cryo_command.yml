@@ -5,6 +5,8 @@
   description: Has a nutrient drip, lumbar support, and a tiny little TV. How fancy!
   suffix: Spawner, Command
   components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/cryostorage_command.rsi
   - type: ReservedFor
     department: Command
   - type: ComfyCryoPod
