@@ -1,6 +1,6 @@
-﻿- type: loadoutGroup
-  id: XOBackpack
-  name: loadout-group-xo-backpack
+- type: loadoutGroup
+  id: FunkyCorporateLiaisonJobTrinkets
+  name: loadout-group-jobtrinkets
+  minLimit: 0
   loadouts:
-  - LeatherSatchel
-  - HoPBackpackIan
+  - FunkyCommandWhistle

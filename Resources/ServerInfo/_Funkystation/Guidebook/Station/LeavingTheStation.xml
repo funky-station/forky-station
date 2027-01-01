@@ -1,0 +1,21 @@
+<Document>
+# Leaving the Station
+A shift concludes at the end of the work period, or when the Captain orders the station scuttled.
+
+## End of the Work Period
+SIS/TR will announce when the work period has concluded.
+Personnel then have [color=cyan]10 minutes[/color] to finish their affairs before clocking out.
+
+## Scuttle
+If the station can no longer be operated safely, the Captain can order the station to be scuttled from the [textlink="SIS/TR core." link="FunkyExecutiveOrders"]
+The alert level will change to [color=#EB2D3A][bold]SCUTTLE[/bold][/color]. Stop what you are doing and proceed to the nearest escape pod.
+
+## Escape Pods
+<Box>
+  <GuideEntityEmbed Entity="FunkyPodLaunchButton"/>
+</Box>
+
+Escape pods are fueled once a scuttle has been ordered. SIS/TR will announce when fueling is complete.
+
+Each pod has a [color=cyan]launch button[/color] inside, which unlocks after fueling and requires Command access. Please be seated before launch.
+</Document>

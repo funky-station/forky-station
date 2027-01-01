@@ -1,0 +1,17 @@
+- type: job
+  id: Detective
+  requiresNda: Security
+  supervisors: funky-job-supervisors-commandant
+  special: !Remove
+
+- type: startingGear
+  id: DetectiveGear
+  equipment:
+    eyes: !Remove
+    id: DetectiveWallet
+    back: ClothingBackpackSatchelLeather
+
+- type: chameleonOutfit
+  id: DetectiveChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

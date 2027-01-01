@@ -1,0 +1,83 @@
+- type: entity
+  parent: BaseItem
+  id: FunkyLockerKey
+  name: locker key
+  description: A small key on a numbered tag. Your personal locker should be around here somewhere...
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/locker_key.rsi
+    state: icon
+  - type: Item
+    size: Tiny
+  - type: EmitSoundOnPickup
+    sound:
+      collection: FunkyKeys
+      params:
+        volume: -4
+  - type: EmitSoundOnDrop
+    sound:
+      collection: FunkyKeys
+      params:
+        volume: -4
+  - type: EmitSoundOnLand
+    sound:
+      collection: FunkyKeys
+      params:
+        volume: -4
+  - type: LockerKey
+
+- type: entity
+  parent: BaseItem
+  id: FunkyLockerMasterKey
+  name: locker master key
+  description: Opens every crew locker on the station. With great power, yadda yadda.
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Objects/Misc/locker_key.rsi
+    state: master
+  - type: Item
+    size: Tiny
+  - type: EmitSoundOnPickup
+    sound:
+      collection: FunkyKeys
+      params:
+        volume: -4
+  - type: EmitSoundOnDrop
+    sound:
+      collection: FunkyKeys
+      params:
+        volume: -4
+  - type: EmitSoundOnLand
+    sound:
+      collection: FunkyKeys
+      params:
+        volume: -4
+  - type: LockerMasterKey
+
+- type: entity
+  parent: BaseItem
+  id: FunkySlopToken
+  name: meal token
+  description: Redeemable for one cup of nutrient paste. Yay...
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Machines/slop_dispenser.rsi
+    state: token
+  - type: Item
+    size: Tiny
+  - type: EmitSoundOnPickup
+    sound:
+      collection: Coin
+      params:
+        volume: -6
+  - type: EmitSoundOnDrop
+    sound:
+      collection: Coin
+      params:
+        volume: -6
+  - type: EmitSoundOnLand
+    sound:
+      collection: Coin
+      params:
+        volume: -6
+  - type: SlopToken

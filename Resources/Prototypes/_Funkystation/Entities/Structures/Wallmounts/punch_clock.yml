@@ -1,0 +1,131 @@
+- type: entity
+  parent: [ BaseWallmountMachine, StructureHealthMachineWeak ]
+  id: FunkyPunchClock # PUP REMEMBER YOUR INK IDEA OK :yum:
+  name: punch clock
+  description: A plastic punch clock. Looks thoroughly worn. The clock part still works.
+  components:
+  - type: PunchClock
+  - type: Construction
+    graph: FunkyPunchClockGraph
+    node: clock
+  - type: StationClock
+    enabled: false
+    showDate: false
+  - type: UntoggleableClock
+  - type: AmbientOnPowered
+  - type: AmbientSound
+    enabled: false
+    volume: -5
+    range: 5
+    sound:
+      path: /Audio/_Funkystation/Machines/clock_ticking.ogg
+  - type: Sprite
+    sprite: _Funkystation/Structures/Wallmounts/punch_clock.rsi
+    offset: 0, -0.25
+    layers:
+    - state: clock
+    - state: card
+      map: [ "card" ]
+      visible: false
+    - state: punch
+      map: [ "punch" ]
+      visible: false
+    - state: unshaded
+      shader: unshaded
+      map: [ "enum.PowerDeviceVisualLayers.Powered" ]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        enum.PowerDeviceVisualLayers.Powered:
+          True: { visible: true }
+          False: { visible: false }
+      enum.PunchClockVisuals.Card:
+        card:
+          True: { visible: true }
+          False: { visible: false }
+      enum.PunchClockVisuals.Punching:
+        punch:
+          True: { visible: true }
+          False: { visible: false }
+  - type: ApcPowerReceiver
+    powerLoad: 20
+  - type: ItemSlots
+    slots:
+      card:
+        name: funky-punch-clock-slot
+        swap: false
+        ejectOnBreak: true
+        insertSound: /Audio/_Funkystation/Items/Handling/paper_drop.ogg
+        ejectSound: /Audio/_Funkystation/Items/Handling/paper_pickup.ogg
+        whitelist:
+          tags:
+          - FunkyTimecard
+  - type: ContainerContainer
+    containers:
+      card: !type:ContainerSlot
+
+- type: entity
+  parent: [ BaseWallmountMetallic, StructureHealthMachineWeak ]
+  id: FunkyPunchClockFrame
+  name: punch clock frame
+  description: A punch clock with no clock in it. So... just a punch?
+  components:
+  - type: Construction
+    graph: FunkyPunchClockGraph
+    node: frame
+  - type: Sprite
+    sprite: _Funkystation/Structures/Wallmounts/punch_clock.rsi
+    offset: 0, -0.25
+    state: frame
+
+- type: entity
+  parent: [ BaseWallmountMetallic, StructureHealthMachineWeak ]
+  id: FunkyPunchCardRack
+  name: timecard rack
+  description: Holds the timecards of everyone on shift.
+  components:
+  - type: PunchCardRack
+  - type: Construction
+    graph: FunkyPunchCardRackGraph
+    node: rack
+  - type: Sprite
+    sprite: _Funkystation/Structures/Wallmounts/punch_card_rack.rsi
+    offset: 0, -0.25
+    layers:
+    - state: rack
+    - state: fill-1
+      map: [ "fill" ]
+      visible: false
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.PunchClockVisuals.Fill:
+        fill:
+          0: { visible: false }
+          1: { visible: true, state: fill-1 }
+          2: { visible: true, state: fill-2 }
+          3: { visible: true, state: fill-3 }
+          4: { visible: true, state: fill-4 }
+  - type: ActivatableUI
+    key: enum.PunchClockUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.PunchClockUiKey.Key:
+        type: PunchClockBoundUserInterface
+  - type: ContainerContainer
+    containers:
+      cards: !type:Container
+        ents: []
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:EmptyAllContainersBehaviour
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]

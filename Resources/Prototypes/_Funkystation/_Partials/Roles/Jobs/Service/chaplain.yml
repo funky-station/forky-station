@@ -1,0 +1,14 @@
+- type: job
+  id: Chaplain
+  supervisors: funky-job-supervisors-hd
+
+- type: startingGear
+  id: ChaplainGear
+  equipment:
+    id: ChaplainWallet
+    pocket2: PouchGeneric
+
+- type: chameleonOutfit
+  id: ChaplainChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

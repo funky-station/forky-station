@@ -132,6 +132,7 @@
   - type: Tag
     tags:
     - ClothMade
+    - WhitelistChameleon
 
 # Hospitality Director's hat
 - type: entity
@@ -164,3 +165,4 @@
   - type: Tag
     tags:
     - ClothMade
+    - WhitelistChameleon

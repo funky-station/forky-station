@@ -1,7 +1,5 @@
-using System.Linq;
 using Content.Client._RMC14.Chat; // Persistence: Chat stacking from RMC14 - pull/7587
 using Content.Client.UserInterface.ControlExtensions;
-using Content.Client.UserInterface.Controls;
 using Content.Client.UserInterface.RichText;
 using Content.Client.UserInterface.Systems.Chat.Controls;
 using Content.Shared.Chat;
@@ -75,7 +73,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
 
         var color = msg.MessageColorOverride ?? msg.Channel.TextColor();
 
-        AddLine(msg.WrappedMessage, color, msg.SenderEntity, msg.Message, msg.Channel, msg.RepeatCheckSender); // Persistence: Chat stacking from RMC14 - pull/7587
+        AddLine(msg.WrappedMessage, color, msg.SenderEntity, msg.SenderKey, msg.Message, msg.Channel, msg.RepeatCheckSender); // Persistence: Chat stacking from RMC14 - pull/7587
     }
 
     private void OnHighlightsUpdated(string highlights)
@@ -119,7 +117,7 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
         _controller.UpdateHighlights(highlighs);
     }
 
-    public void AddLine(string message, Color color, NetEntity sender, string unwrapped, ChatChannel channel, bool repeatCheckSender) // Persistence: Chat stacking from RMC14 - pull/7587
+    public void AddLine(string message, Color color, NetEntity sender, int? senderKey, string unwrapped, ChatChannel channel, bool repeatCheckSender) // Persistence: Chat stacking from RMC14 - pull/7587
     {
         var formatted = new FormattedMessage(3);
         formatted.PushColor(color);
@@ -127,21 +125,10 @@ public partial class ChatBox : UIWidget, IEntityLinkClickHandler
         formatted.Pop();
 
         // Persistence: Chat stacking from RMC14 - pull/7587
-        if (_cmChatSystem.TryRepetition(this, Contents, formatted, sender, unwrapped, channel, repeatCheckSender))
-        {
-            // funky
-            // we can get away with getting the last TextLinkLabel in the OutputPanel's contents because i'm pretty sure
-            // whenever a message with tags that get parsed into controls gets added or modified, those new controls are always
-            // sent to the bottom of the tree
-            // also, we can only do this after the message has been parsed which is partly why it happens separately from TryRepetition
-            _cmChatSystem.UpdateTextLinkLabel(this, Contents.GetControlOfType<TextLinkLabel>().LastOrDefault(), sender, unwrapped, channel, repeatCheckSender);
+        if (_cmChatSystem.TryRepetition(this, Contents, formatted, sender, senderKey, unwrapped, channel, repeatCheckSender))
             return;
-        }
 
         Contents.AddMessage(formatted, tagsAllowed: null);
-        // funky - if there's a new text link label, attach it to the new message in the repeat message queue
-        // we can only do this after the message has been parsed which is why it happens separately from TryRepetition
-        _cmChatSystem.AddTextLinkLabel(this, Contents.GetControlOfType<TextLinkLabel>().LastOrDefault());
     }
 
     public void Focus(ChatSelectChannel? channel = null)

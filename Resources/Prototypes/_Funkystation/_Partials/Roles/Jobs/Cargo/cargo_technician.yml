@@ -1,0 +1,14 @@
+- type: job
+  id: CargoTechnician
+  extendedAccess:
+  - Hydroponics
+
+- type: startingGear
+  id: CargoTechGear
+  equipment:
+    id: CargoWallet
+
+- type: chameleonOutfit
+  id: CargoTechnicianChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

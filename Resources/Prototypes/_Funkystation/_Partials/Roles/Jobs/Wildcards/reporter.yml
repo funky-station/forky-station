@@ -1,0 +1,18 @@
+- type: job
+  id: Reporter
+  supervisors: funky-job-supervisors-audience
+  access:
+  - !Remove Service
+  - Newsroom
+
+- type: startingGear
+  id: ReporterGear
+  equipment:
+    id: ReporterWallet
+    ears: ClothingHeadsetGrey
+    pocket2: PouchGeneric
+
+- type: chameleonOutfit
+  id: ReporterChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

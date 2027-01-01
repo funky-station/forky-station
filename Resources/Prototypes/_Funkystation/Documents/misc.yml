@@ -5,3 +5,14 @@
   category: DocCatMisc
   paperPrototype: Paper
   contentFileName: test.txt # TODO: Change this
+
+# Replacement timecard
+- type: document
+  id: FunkyDocTimecard
+  name: funky-doc-timecard-name
+  description: funky-doc-timecard-desc
+  category: DocCatMisc
+  paperPrototype: FunkyTimecard
+  contentFileName: blank_timecard.txt
+  access:
+    - Command

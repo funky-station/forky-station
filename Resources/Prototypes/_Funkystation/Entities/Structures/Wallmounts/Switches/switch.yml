@@ -423,14 +423,6 @@
 
 - type: entity
   parent: LockableButtonAlt1
-  id: LockableButtonAtmosphericsAlt1
-  suffix: Atmospherics, Left
-  components:
-    - type: AccessReader
-      access: [["Atmospherics"]]
-
-- type: entity
-  parent: LockableButtonAlt1
   id: LockableButtonCentcommAlt1
   suffix: CentComm, Left
   components:
@@ -704,19 +696,23 @@
 
 - type: entity
   parent: LockableButtonAlt2
-  id: LockableButtonAtmosphericsAlt2
-  suffix: Atmospherics, Right
-  components:
-    - type: AccessReader
-      access: [["Atmospherics"]]
-
-- type: entity
-  parent: LockableButtonAlt2
   id: LockableButtonCentcommAlt2
   suffix: CentComm, Right
   components:
     - type: AccessReader
       access: [["CentralCommand"]]
+
+# switch frames
+
+- type: entity
+  id: ButtonFrameCommand
+  parent: ButtonFrame
+  suffix: command
+  components:
+  - type: Sprite
+    drawdepth: SmallObjects
+    sprite: _Funkystation/Structures/Wallmounts/switch-frame.rsi
+    state: command
 
 # switch frames alt offset
 - type: entity
@@ -774,6 +770,15 @@
     state: janitor
 
 - type: entity
+  id: ButtonFrameCommandAlt1
+  parent: ButtonFrameGreyAlt1
+  suffix: command, Left
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Wallmounts/switch-frame.rsi
+    state: command
+
+- type: entity
   parent: StructureHealthFurnitureWeak
   id: ButtonFrameGreyAlt2
   suffix: Right
@@ -826,3 +831,12 @@
   components:
   - type: Sprite
     state: janitor
+
+- type: entity
+  id: ButtonFrameCommandAlt2
+  parent: ButtonFrameGreyAlt2
+  suffix: command, Right
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Structures/Wallmounts/switch-frame.rsi
+    state: command

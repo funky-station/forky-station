@@ -21,7 +21,8 @@ public sealed partial class SprintStaminaSystem : EntitySystem
 
             // _Stardrift: Drain stamina while sprinting using upstream config.
             var drain = stam.SprintDrainPerSecond * frameTime;
-            _stamina.TakeStaminaDamage(uid, drain, component: stam, visual: false);
+            // funky, no logging
+            _stamina.TakeStaminaDamage(uid, drain, component: stam, visual: false, log: false);
         }
     }
 }

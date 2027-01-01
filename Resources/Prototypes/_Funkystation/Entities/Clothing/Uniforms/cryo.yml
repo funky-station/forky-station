@@ -1,0 +1,29 @@
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: FunkyClothingUniformJumpsuitCryo
+  name: cryo jumpsuit
+  description: Thin, soft cotton. Slightly damp...
+  components:
+  - type: Sprite
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/color.rsi
+    layers:
+    - state: icon
+      color: "#cfe3ea"
+    - state: trinkets-icon
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: inhand-left
+        color: "#cfe3ea"
+      - state: trinkets-inhand-left
+      right:
+      - state: inhand-right
+        color: "#cfe3ea"
+      - state: trinkets-inhand-right
+  - type: Clothing
+    sprite: _Funkystation/Clothing/Uniforms/Jumpsuit/color.rsi
+    clothingVisuals:
+      jumpsuit:
+      - state: equipped-INNERCLOTHING
+        color: "#cfe3ea"
+      - state: trinkets-equipped-INNERCLOTHING

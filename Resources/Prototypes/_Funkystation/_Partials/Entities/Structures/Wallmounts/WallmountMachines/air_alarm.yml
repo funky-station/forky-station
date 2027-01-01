@@ -1,0 +1,5 @@
+- type: entity
+  id: AirAlarm
+  components:
+  - type: AccessReader
+    access: !Clear [["Engineering"]]

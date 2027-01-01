@@ -1,0 +1,16 @@
+- type: roleLoadout
+  id: JobFunkyHospitalityDirector # Should be FunkyJobHospitalityDirector but the way the game gets roleLoadouts from jobs is hardcoded
+  groups:
+  - GroupTankHarness
+  - FunkyHDHead
+  - FunkyEyewearDefaultUpperClass
+  - FunkyHDUniform
+  - FunkyHDOuterClothing
+  - FunkyHDGloves
+  - FunkyHDShoes
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - FunkyHospitalityDirectorJobTrinkets
+  - GroupSpeciesBreathTool
+  - GroupBreathToolDecapoid # MACRO: Decapoid

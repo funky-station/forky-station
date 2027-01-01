@@ -137,10 +137,12 @@
       "name": "syndicate_card"
     },
     {
-      "name": "paper-inhand-left"
+      "name": "paper-inhand-left",
+      "directions": 4
     },
     {
-      "name": "paper-inhand-right"
+      "name": "paper-inhand-right",
+      "directions": 4
     },
     {
       "name": "envelope-inhand-right",

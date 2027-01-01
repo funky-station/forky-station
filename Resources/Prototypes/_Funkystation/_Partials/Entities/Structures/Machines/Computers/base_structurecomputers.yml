@@ -1,0 +1,11 @@
+- type: entity
+  id: BaseComputer
+  components:
+  - type: WritingSound
+    delay: 1
+    sound:
+      collection: Keyboard
+      params:
+        volume: -1
+        variation: 0.10
+        pitch: 1.10

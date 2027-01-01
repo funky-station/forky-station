@@ -1,0 +1,22 @@
+- type: job
+  id: Lawyer
+  requirements: !Clear
+  - !type:OverallPlaytimeRequirement
+    time: 2h
+  supervisors: job-supervisors-hire
+  access:
+  - !Remove Service
+
+- type: startingGear
+  id: LawyerGear
+  equipment:
+    id: LawyerWallet
+    ears: ClothingHeadsetGrey
+  inhand: !Clear
+  - FunkyBriefcaseLawyerFilled
+  storage: !Remove
+
+- type: chameleonOutfit
+  id: LawyerChameleonOutfit
+  equipment:
+    id: PassengerPDA # Default appearance. If the chameleon PDA tries to imitate a wallet it bugs out.

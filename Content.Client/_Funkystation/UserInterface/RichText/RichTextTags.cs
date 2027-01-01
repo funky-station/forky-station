@@ -29,6 +29,7 @@ public static class RichTextTags
         typeof(ColorTag),
         typeof(HeadingTag),
         typeof(ItalicTag),
-        typeof(RadioChannelColorTag)
+        typeof(RadioChannelColorTag),
+        typeof(ShiftTimeTag)
     ];
 }
