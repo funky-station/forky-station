@@ -2,7 +2,7 @@
   id: WeaponRifleAk
   components:
   - type: SerialNumber
-    prefix: "Serial Number: "
+    prefix: serial-number-generic-prefix
     startNumber: 11111
     endNumber: 9999999
 
@@ -15,5 +15,5 @@
   id: WeaponRifleEstoc
   components:
   - type: SerialNumber
-    prefix: "Serial Number: S- "
+    prefix: serial-number-syndicate-prefix
     randomRemovedChance: 99

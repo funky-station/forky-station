@@ -19,8 +19,8 @@
           True: {state: "icon_open"}
           False: {state: "icon"}
   - type: SerialNumber
-    prefix: "Carvalho Home Solutions, Lot:# "
-    suffix: ". Do not mix with ammonia based cleaners."
+    prefix: serial-number-bleach-prefix
+    suffix: serial-number-bleach-suffix
     startNumber: 11111
     endNumber: 99999
     canBeRemoved: false
@@ -51,8 +51,8 @@
           True: {state: "icon_open"}
           False: {state: "icon"}
   - type: SerialNumber
-    prefix: "Carvalho Home Solutions, Lot:# "
-    suffix: ". Not rather for plumbing."
+    prefix: serial-number-drain-cleaner-prefix
+    suffix: serial-number-drain-cleaner-suffix
     startNumber: 11111
     endNumber: 99999
     canBeRemoved: false
@@ -83,8 +83,8 @@
           True: {state: "icon_open"}
           False: {state: "icon"}
   - type: SerialNumber
-    prefix: "Carvalho Home Solutions, Lot:# "
-    suffix: ". Do not mix."
+    prefix: serial-number-pool-chlorine-prefix
+    suffix: serial-number-pool-chlorine-suffix
     startNumber: 11111
     endNumber: 99999
     canBeRemoved: false
@@ -115,8 +115,8 @@
           True: {state: "icon_open"}
           False: {state: "icon"}
   - type: SerialNumber
-    prefix: "Carvalho Home Solutions, Lot:# "
-    suffix: ". Avoid contact with eyes."
+    prefix: serial-number-washing-soda-prefix
+    suffix: serial-number-washing-soda-suffix
     startNumber: 11111
     endNumber: 99999
     canBeRemoved: false
@@ -177,7 +177,7 @@
           True: {state: "icon_open"}
           False: {state: "icon"}
   - type: SerialNumber
-    prefix: "For external use only."
+    prefix: serial-number-fluoride-toothpaste-prefix
     noNumber: true
   - type: Edible
     edible: Food
@@ -240,7 +240,7 @@
           True: {state: "icon_open"}
           False: {state: "icon"}
   - type: SerialNumber
-    prefix: "For external use only."
+    prefix: serial-number-fluoride-toothpaste-prefix
     noNumber: true
   - type: Edible
     edible: Food
@@ -370,8 +370,8 @@
           True: {state: "icon_open"}
           False: {state: "icon"}
   - type: SerialNumber
-    prefix: "Carvalho Home Solutions, Lot:# "
-    suffix: ". Highly Flammable."
+    prefix: serial-number-nail-polish-remover-prefix
+    suffix: serial-number-nail-polish-remover-suffix
     startNumber: 11111
     endNumber: 99999
     canBeRemoved: false
@@ -721,8 +721,8 @@
         id: FoodMothball
         amount: 9
   - type: SerialNumber
-    prefix: "Carvalho Home Solutions, Lot:# "
-    suffix: ". Toxic."
+    prefix: serial-number-mothballs-prefix
+    suffix: serial-number-mothballs-suffix
     startNumber: 11111
     endNumber: 99999
     canBeRemoved: false
@@ -753,7 +753,7 @@
       - ReagentId: Phenol
         Quantity: 120
   - type: SerialNumber
-    prefix: "HANDLE WITH CARE"
+    prefix: serial-number-specimen-jar-prefix
     noNumber: true
   - type: Destructible
     thresholds:

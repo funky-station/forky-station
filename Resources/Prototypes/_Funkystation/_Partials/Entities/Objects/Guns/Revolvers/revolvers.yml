@@ -2,7 +2,7 @@
   id: WeaponRevolverInspector
   components:
   - type: SerialNumber
-    prefix: "Serial Number: "
+    prefix: serial-number-generic-prefix
     randomRemovedChance: 1
 
 - type: entity
@@ -14,5 +14,5 @@
   id: WeaponRevolverPython
   components:
   - type: SerialNumber
-    prefix: "Serial Number: S- "
+    prefix: serial-number-syndicate-prefix
     randomRemovedChance: 99

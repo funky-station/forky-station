@@ -2,7 +2,7 @@
   id: WeaponShotgunBulldog
   components:
   - type: SerialNumber
-    prefix: "Serial Number: S- "
+    prefix: serial-number-syndicate-prefix
     randomRemovedChance: 99
 
 - type: entity
@@ -19,5 +19,5 @@
   id: WeaponShotgunHushpup
   components:
   - type: SerialNumber
-    prefix: "Serial Number: S- "
+    prefix: serial-number-syndicate-prefix
     randomRemovedChance: 99

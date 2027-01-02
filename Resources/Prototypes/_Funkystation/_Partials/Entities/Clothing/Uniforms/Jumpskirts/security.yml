@@ -2,12 +2,12 @@
   id: ClothingUniformJumpskirtPrisoner
   components:
   - type: SerialNumber
-    prefix: "Prisoner number: "
-    suffix: " Highly Flammable."
+    prefix: serial-number-prisoner-jumpsuit-prefix
+    suffix: serial-number-prisoner-jumpsuit-suffix
     startNumber: 11
     endNumber: 999999
     toolRequired: Shearing
-    removedText: "The ID number has been cut off the uniform"
+    removedText: serial-number-prisoner-jumpsuit-removed
     removalTime: 1
     removeSound:
       params:

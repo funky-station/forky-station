@@ -2,5 +2,5 @@
   id: WeaponLightMachineGunL6
   components:
   - type: SerialNumber
-    prefix: "Manufactured by Waffle Corp SN: WC-"
+    prefix: serial-number-waffle-prefix
     randomRemovedChance: 89

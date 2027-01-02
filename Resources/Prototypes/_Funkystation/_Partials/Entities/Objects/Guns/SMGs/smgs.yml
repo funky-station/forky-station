@@ -2,7 +2,7 @@
   id: WeaponSubMachineGunC20r
   components:
   - type: SerialNumber
-    prefix: "Manufactured by Waffle Corp SN: WC-"
+    prefix: serial-number-waffle-prefix
     randomRemovedChance: 89
 
 - type: entity

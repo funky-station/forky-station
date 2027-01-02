@@ -5,3 +5,9 @@
     containers:
       storage: !type:Container
         ents: []
+  - type: SerialNumber
+    prefix: serial-number-cryosleep-prefix
+    suffix: serial-number-cryosleep-suffix
+    startNumber: 25
+    endNumber: 84
+    randomRemovedChance: 2
