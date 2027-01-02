@@ -39,7 +39,7 @@
           True: {state: bolt-open}
           False: {state: base}
   - type: SerialNumber
-    prefix: "Serial Number: "
+    prefix: serial-number-generic-prefix
     startNumber: 11111
     endNumber: 9999999
   - type: Gun
