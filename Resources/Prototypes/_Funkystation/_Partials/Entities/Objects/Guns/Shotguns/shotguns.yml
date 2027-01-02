@@ -1,0 +1,23 @@
+- type: entity
+  id: WeaponShotgunBulldog
+  components:
+  - type: SerialNumber
+    prefix: serial-number-syndicate-prefix
+    randomRemovedChance: 99
+
+- type: entity
+  id: WeaponShotgunEnforcer
+  components:
+  - type: SerialNumber
+
+- type: entity
+  id: WeaponShotgunKammerer
+  components:
+  - type: SerialNumber
+
+- type: entity
+  id: WeaponShotgunHushpup
+  components:
+  - type: SerialNumber
+    prefix: serial-number-syndicate-prefix
+    randomRemovedChance: 99

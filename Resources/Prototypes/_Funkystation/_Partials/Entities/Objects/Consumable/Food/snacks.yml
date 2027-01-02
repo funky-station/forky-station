@@ -1,0 +1,58 @@
+- type: entity
+  id: FoodSnackChips
+  components:
+  - type: SerialNumber
+    prefix: serial-number-chips-prefix
+    startNumber: 1
+    endNumber: 29
+    suffix: serial-number-chips-suffix
+
+- type: entity
+  id: FoodSnackChocolate
+  components:
+  - type: SerialNumber
+    prefix: serial-number-chocolate-prefix
+    noNumber: True
+
+- type: entity
+  id: FoodSnackPistachios
+  components:
+  - type: SerialNumber
+    prefix: serial-number-pistachios-prefix
+    startNumber: 1
+    endNumber: 29
+    suffix: serial-number-pistachios-suffix
+
+- type: entity
+  id: FoodSnackRaisins
+  components:
+  - type: SerialNumber
+    prefix: serial-number-raisins-prefix
+    startNumber: 1
+    endNumber: 29
+    suffix: serial-number-raisins-suffix
+
+- type: entity
+  id: FoodSnackSemki
+  components:
+  - type: SerialNumber
+    prefix: serial-number-smeki-prefix
+    startNumber: 1
+    endNumber: 29
+    suffix: serial-number-smeki-suffix
+
+- type: entity
+  id: FoodSnackSus
+  components:
+  - type: SerialNumber
+    prefix: serial-number-sus-snack-prefix
+    noNumber: true
+
+- type: entity
+  id: FoodSnackNutribrick
+  components:
+  - type: SerialNumber
+    prefix: serial-number-nutribrick-prefix
+    startNumber: 1
+    endNumber: 29
+    suffix: serial-number-nutribrick-suffix

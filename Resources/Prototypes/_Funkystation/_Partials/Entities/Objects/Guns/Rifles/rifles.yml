@@ -1,0 +1,19 @@
+- type: entity
+  id: WeaponRifleAk
+  components:
+  - type: SerialNumber
+    prefix: serial-number-generic-prefix
+    startNumber: 11111
+    endNumber: 9999999
+
+- type: entity
+  id: WeaponRifleLecter
+  components:
+  - type: SerialNumber
+
+- type: entity
+  id: WeaponRifleEstoc
+  components:
+  - type: SerialNumber
+    prefix: serial-number-syndicate-prefix
+    randomRemovedChance: 99

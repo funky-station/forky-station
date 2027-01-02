@@ -1,0 +1,16 @@
+- type: entity
+  id: WeaponSniperMosin
+  description: A true relic, the Kardashev-Mosin has served in nearly every armed conflict since its creation 670 years ago. The bolt-action design of the rifle remains virtually identical to its original design, whether used for hunting, sniping, or endless trench warfare. Loads 10 rounds of .30 rifle.
+  suffix: Deprecated # Funky - Use FuWeaponSniperMosin instead.
+  components:
+  - type: SerialNumber
+    prefix: serial-number-generic-prefix
+    startNumber: 11111
+    endNumber: 9999999
+
+- type: entity
+  id: WeaponSniperHristov
+  components:
+  - type: SerialNumber
+    prefix: serial-number-syndicate-prefix
+    randomRemovedChance: 99

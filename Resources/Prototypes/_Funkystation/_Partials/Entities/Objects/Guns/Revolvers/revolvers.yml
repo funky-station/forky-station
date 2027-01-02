@@ -1,0 +1,18 @@
+- type: entity
+  id: WeaponRevolverInspector
+  components:
+  - type: SerialNumber
+    prefix: serial-number-generic-prefix
+    randomRemovedChance: 1
+
+- type: entity
+  id: WeaponRevolverMateba
+  components:
+  - type: SerialNumber
+
+- type: entity
+  id: WeaponRevolverPython
+  components:
+  - type: SerialNumber
+    prefix: serial-number-syndicate-prefix
+    randomRemovedChance: 99

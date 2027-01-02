@@ -1,0 +1,16 @@
+- type: entity
+  id: ClothingUniformJumpskirtPrisoner
+  components:
+  - type: SerialNumber
+    prefix: serial-number-prisoner-jumpsuit-prefix
+    suffix: serial-number-prisoner-jumpsuit-suffix
+    startNumber: 11
+    endNumber: 999999
+    toolRequired: Shearing
+    removedText: serial-number-prisoner-jumpsuit-removed
+    removalTime: 1
+    removeSound:
+      params:
+        volume: 2
+        rolloffFactor: 2
+      path: /Audio/Items/scissors.ogg

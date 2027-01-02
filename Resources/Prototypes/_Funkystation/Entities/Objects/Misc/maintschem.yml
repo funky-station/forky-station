@@ -18,6 +18,12 @@
         enum.OpenableVisuals.Layer:
           True: {state: "icon_open"}
           False: {state: "icon"}
+  - type: SerialNumber
+    prefix: serial-number-bleach-prefix
+    suffix: serial-number-bleach-suffix
+    startNumber: 11111
+    endNumber: 99999
+    canBeRemoved: false
   - type: Edible
     edible: Drink
   - type: Solution
@@ -44,6 +50,12 @@
         enum.OpenableVisuals.Layer:
           True: {state: "icon_open"}
           False: {state: "icon"}
+  - type: SerialNumber
+    prefix: serial-number-drain-cleaner-prefix
+    suffix: serial-number-drain-cleaner-suffix
+    startNumber: 11111
+    endNumber: 99999
+    canBeRemoved: false
   - type: Edible
     edible: Drink
   - type: Solution
@@ -70,6 +82,12 @@
         enum.OpenableVisuals.Layer:
           True: {state: "icon_open"}
           False: {state: "icon"}
+  - type: SerialNumber
+    prefix: serial-number-pool-chlorine-prefix
+    suffix: serial-number-pool-chlorine-suffix
+    startNumber: 11111
+    endNumber: 99999
+    canBeRemoved: false
   - type: Edible
     edible: Drink
   - type: Solution
@@ -96,6 +114,12 @@
         enum.OpenableVisuals.Layer:
           True: {state: "icon_open"}
           False: {state: "icon"}
+  - type: SerialNumber
+    prefix: serial-number-washing-soda-prefix
+    suffix: serial-number-washing-soda-suffix
+    startNumber: 11111
+    endNumber: 99999
+    canBeRemoved: false
   - type: Edible
     edible: Food
   - type: Solution
@@ -152,6 +176,9 @@
         enum.OpenableVisuals.Layer:
           True: {state: "icon_open"}
           False: {state: "icon"}
+  - type: SerialNumber
+    prefix: serial-number-fluoride-toothpaste-prefix
+    noNumber: true
   - type: Edible
     edible: Food
   - type: Solution
@@ -212,6 +239,9 @@
         enum.OpenableVisuals.Layer:
           True: {state: "icon_open"}
           False: {state: "icon"}
+  - type: SerialNumber
+    prefix: serial-number-fluoride-toothpaste-prefix
+    noNumber: true
   - type: Edible
     edible: Food
   - type: Healing
@@ -339,6 +369,12 @@
         enum.OpenableVisuals.Layer:
           True: {state: "icon_open"}
           False: {state: "icon"}
+  - type: SerialNumber
+    prefix: serial-number-nail-polish-remover-prefix
+    suffix: serial-number-nail-polish-remover-suffix
+    startNumber: 11111
+    endNumber: 99999
+    canBeRemoved: false
   - type: Edible
     edible: Drink
   - type: Solution
@@ -684,6 +720,12 @@
       storagebase:
         id: FoodMothball
         amount: 9
+  - type: SerialNumber
+    prefix: serial-number-mothballs-prefix
+    suffix: serial-number-mothballs-suffix
+    startNumber: 11111
+    endNumber: 99999
+    canBeRemoved: false
 
 # breakables
 
@@ -710,6 +752,9 @@
         Quantity: 120
       - ReagentId: Phenol
         Quantity: 120
+  - type: SerialNumber
+    prefix: serial-number-specimen-jar-prefix
+    noNumber: true
   - type: Destructible
     thresholds:
     - trigger:

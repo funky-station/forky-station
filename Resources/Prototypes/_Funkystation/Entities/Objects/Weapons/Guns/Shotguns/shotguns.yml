@@ -67,6 +67,7 @@
     fireRate: 1
   - type: GunSpreadModifier
     spread: 0.6
+  - type: SerialNumber
   - type: Tag
     tags:
     - WeaponShotgunKammerer

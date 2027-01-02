@@ -38,6 +38,10 @@
         enum.BreechVisuals.Open:
           True: {state: bolt-open}
           False: {state: base}
+  - type: SerialNumber
+    prefix: serial-number-generic-prefix
+    startNumber: 11111
+    endNumber: 9999999
   - type: Gun
     fireRate: 1.5 # Funky Buffed to make more fun with bolt action
     selectedMode: SemiAuto

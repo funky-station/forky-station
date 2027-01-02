@@ -1,0 +1,6 @@
+- type: entity
+  id: WeaponLightMachineGunL6
+  components:
+  - type: SerialNumber
+    prefix: serial-number-waffle-prefix
+    randomRemovedChance: 89

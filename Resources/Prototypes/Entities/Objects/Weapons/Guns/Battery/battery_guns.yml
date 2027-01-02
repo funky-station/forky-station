@@ -281,8 +281,6 @@
   parent: [BaseLaserRifle, BaseGunWieldable, BaseSecurityContraband]
   id: WeaponLaserCarbine
   description: Favoured by Nanotrasen Security for being cheap and easy to use.
-  components: #funky
-  - type: SerialNumber
 
 - type: entity
   name: practice laser carbine
@@ -296,7 +294,6 @@
     proto: RedLaserPractice
     fireCost: 62.5
   - type: PacifismAllowedGun
-  - type: SerialNumber #funky
 
 - type: entity
   name: pulse pistol
